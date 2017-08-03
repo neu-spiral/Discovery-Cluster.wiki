@@ -1,0 +1,31 @@
+# Running Spark on the Discovery Cluster
+
+* [Overview](#overview)
+* [Spark Execution Quick Reference](#spark-execution-quick-reference)  
+* [Additional Resources](#additional-resources)
+
+## Overview
+
+[Apache Spark](http://spark.apache.org/) comes as a module on the discovery cluster. You can currently run Spark on Discovery either in [local mode](spark-local-mode) or [standalone-mode](spark-standalone-mode).  In local mode, spark jobs run on a single machine, and are executed in parallel using *multi-threading*: this restricts parallelism to (at most) the number of cores in your machine.
+
+By launching a standalone cluster, you can run your jobs over multiple machines simultaneously.  However, configuring a standalone cluster requires a bit more effort than running spark in local mode: local mode runs practically "out-of-the-box" in Discovery, while launching a standalone cluster requires installing a few extra scripts. Both methods are covered below; if you wish to *only run spark in local mode*, you can ignore the second bullet.
+
+* [Running Spark in Local Mode](spark-local-mode)
+* [Launching a Standalone Cluster](spark-standalone-mode)
+
+## Spark Execution Quick Reference
+
+|            |   **Local Mode** |  **Cluster Mode**   |  
+| :------ | :------: | :------: | 
+|  *Parameters* |  `N`: number of CPU cores, e.g., 10 | `MASTER_IP`: IP address of cluster master, e.g., 10.100.8.52|
+|  *Interpreter*  |  `pyspark --master local[N]`    | `pyspark --master spark://MASTER_IP:7077`|   
+|  *Run* `mycript.py`  |  `spark-submit --master local[N] myscript.py`    | `spark-submit --master spark://MASTER_IP:7077 myscript.py`       |
+## Additional Resources
+* [Learning Spark](http://onesearch.northeastern.edu/NU:NEU_ALMA51225375080001401&tabs=viewOnlineTab): Online book available at NEU library. 
+* [Spark documentation](http://spark.apache.org/docs/latest/) and [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
+* [Application submission guide](http://spark.apache.org/docs/latest/submitting-applications.html): Guide for submitting applications to a cluster.
+* [Cluster mode overview](http://spark.apache.org/docs/latest/cluster-overview.html): Main components of a cluster
+* [Discovery Cluster](discovery-cluster): overview of the Discovery cluster
+* [Interactive mode](interactive-mode): instructions on how to reserve a node in discovery in interactive mode. 
+## Links
+[Back](discovery-cluster) to the Discovery Cluster page
