@@ -108,7 +108,7 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 | :------ | :------: | :-------- | :------|:---:|:---:|:------|
 |  *ioannidis* |  8 | `compute-3-096` to `compute-3-103` |10.100.9.162-10.100.9.169  | 40| 128GB| Intel Xeon CPU E5-2680 2.8GHz |
 | *ioannidis2*| 8 | `compute-3-120` to `compute-3-127`|10.100.9.77-10.100.9.84| 56| 500GB| Intel Xeon CPU E5-2680 2.8GHz|
-
+| *danabrooks*| 1 | `compute--4-021` | 10.100.9.182| 96| 256GB| Intel(R) Xeon(R) CPU E7-4830 2.1 GHz|
 ## Special Topics
 
 * Running [Python](python) on the Discovery cluster.
