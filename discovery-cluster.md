@@ -130,6 +130,17 @@ For even faster I/O, you can also use the `/tmp/` folder in each compute node. T
 
 More information on hard disk I/O and on different storage options on the discovery cluster can be found [here](http://nuweb12.neu.edu/rc/?page_id=22). Information on how to use the `/tmp/` folder can be found [here](http://nuweb12.neu.edu/rc/?page_id=18#serialjobs).
 
+### Aliases
+
+You'll soon realize you need to write the same commands over and over while using discovery cluster. Defining aliases for such commands can speed up your workflow. You need to define aliases in your `~/.bashrc` file. Structure looks like this:
+```bash
+alias aliasname='commands'
+```
+So whenever you call `aliasname`, `commands` will be executed. Some useful examples are:
+```bash
+alias sq="squeue -l -u ($username)"
+alias si="sinfo -Nle"
+```   
 ## Additional Resources 
 
 * Discovery Cluster [main page](http://nuweb12.neu.edu/rc/?page_id=27)
