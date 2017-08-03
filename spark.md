@@ -28,4 +28,4 @@ By launching a standalone cluster, you can run your jobs over multiple machines 
 * [Discovery Cluster](discovery-cluster): overview of the Discovery cluster
 * [Interactive mode](interactive-mode): instructions on how to reserve a node in discovery in interactive mode. 
 ## Links
-[Back](discovery-cluster) to the Discovery Cluster page
+[Back](home) to the Discovery Cluster page
