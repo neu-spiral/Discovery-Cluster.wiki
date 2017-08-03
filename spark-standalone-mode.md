@@ -143,7 +143,7 @@ sbatch -N 9 -p ser-par-10g-3 spark-workers.slurm spark://10.100.8.52:7077
 which will make the master interface look like this:
 
 ---
-![master_with_11_workers](/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
+![master_with_11_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
 ---
 
 
