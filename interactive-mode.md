@@ -80,4 +80,4 @@ Where the `job_id` is the job-id that was provided to you by `salloc` (`217744` 
 > commands faster (e.g., `salloc -N 1 --exclusive` is the same as `sa`).
 
 ## Links
-[Back](discovery-cluster) to the Discovery Cluster page
+[Back](home) to the Discovery Cluster page
