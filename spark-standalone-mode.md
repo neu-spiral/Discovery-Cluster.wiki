@@ -9,8 +9,7 @@
 * [Submitting Jobs](#submitting-jobs)
   * [Running the `pyspark` shell](#running-the-pyspark-shell)
   * [Running a program with `spark-submit`](#running-a-program-with-spark-submit)  
-  * [Running a program using `python`](#running-a-program-using-python)
-  
+  * [Running a program using `python`](#running-a-program-using-python)  
 * [Additional Resources`](#additional-resources)
 
 ## Overview
