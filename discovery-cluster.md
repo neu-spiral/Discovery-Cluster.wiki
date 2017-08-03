@@ -96,7 +96,7 @@ Information on Discovery Cluster partitions can be found [here](http://nuweb12.n
 
 
 |  **Partition Name**          |   **Machines** |  **Name Range**   |  **IP Range**  | **CPUs per Machine** |  **RAM**  | **CPU** |  
-| :------ | :------: | :-------- | :------|:---:|:---:|:------|
+| :------ | :------: | :--------: | :------:|:---:|:---:|:------|
 | *ser-par-10g* | 59|`compute-0-001` to `compute-0-003` and `compute-0-008` to `compute-0-063` | 10.100.8.41-10.100.8.43 and 10.100.8.48-10.100.8.103|? | 128GB |?|
 |  *ser-par-10g-2* |  29 | `compute-0-066` to `compute-0-095`| 10.100.8.234-10.100.9.29 | 40| 64GB| Intel Xeon CPU E5-2680 2.8GHz|
 | *ser-par-10g-3*|48| `compute-0-096` to `compute-0-143`|10.100.9.53-10.100.9.100|40|128GB|Intel Xeon CPU E5-2680 2.8GHz|
