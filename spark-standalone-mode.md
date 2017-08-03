@@ -95,7 +95,7 @@ traceroute to compute-0-012 (10.100.8.52), 30 hops max, 60 byte packets
 The parentheses next to the node name contain the node's IP address. If you within the northeastern network, you can paste the IP address (here, `10.100.8.52`) to your browser along with the port number 8080-that is, paste `10.100.8.52:8080` to the URL field of your browser, with `10.100.8.52` replaced by the IP address of the machine on which you launched the master. You should be able to see something like the image below indicating that the master is ready to receive workers.
 
 ---
-![master](/uploads/e0ae1ae96b65fe3f591b9c04d605e8c1/master.png)
+![master](https://gitlab.com/DNAL/Computing-Resources/uploads/e0ae1ae96b65fe3f591b9c04d605e8c1/master.png)
 ---
 
 
