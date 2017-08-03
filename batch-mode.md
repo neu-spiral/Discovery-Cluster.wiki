@@ -1,0 +1,181 @@
+# Batch Mode
+* [Overview](#overview)
+  * [Creating a script](#creating-a-script)
+  * [Running your script](#running-your-script)
+  * [Monitoring and terminating jobs](#monitoring-and-terminating-jobs)
+* [Example 1](#example-1)
+* [Example 2](#example-2)
+* [Additional Resources](#additional-resources)
+
+## Overview
+To submit multiple non interactive jobs simultaneously, it is best to use `sbatch`. To  do so, you first need to create an **sbatch script**, and then execute it using `sbatch`
+
+
+### Creating a script
+ An `sbatch` script is a file that has the following form:
+```
+#!/bin/bash
+
+#SBATCH (... sbatch options) 
+
+module load (... load modules that you wish to use when running the script)
+
+srun (...run main job in the script)
+```
+Lines in this script preceded by `#SBATCH` should be used to select certain options that will always be run with this script.  Examples include
+```
+#SBATCH --job-name=my_nice_job                    (sets the job name)
+#SBATCH --exclusive                                                  (reserves a machine for exclusive use)
+#SBATCH -n 3                                                                 (reserves 3 cores)
+#SBATCH -N 5                                                                (reserves 5 machines)
+#SBATCH -w   compute-0-033                                 (reserves a specific machine)
+#SBATCH -p my_partition                                        (requests that the job is executed in partition my partition)
+#SBATCH --output=my_nice_job.%j.out           (sets the standard output to be stored in file my_nice_job.%j.out, where %j is the job id)
+#SBATCH --error=my_nice_job.%j.err                (sets the standard error to be stored in file my_nice_job.%j.err, where %j is the job id)
+```
+More options can be found by typing `man sbatch`. 
+
+The sbatch script **must** load any modules it needs; your .bashrc is not automatically loaded when running this file. For example, to run a python command in the sbatch file, you need to add 
+```
+module load python-2.7.5
+```
+inside your sbatch script. Finally, the job (or jobs, if there are many jobs to be executed) can be listed at the end of the script, preceded by `srun`. For example, to run a python program called `my_program.py` you need to add:
+```
+srun python my_program.py
+```
+### Running your script
+
+Once you have created your script, you can run it by calling
+
+```
+sbatch myscript
+```
+
+This submits your script to the default partition (or the partition specified in the script through an `#SBATCH -p` setting. Any parameter that can be set inside the script can also be set by passing it directly to `sbatch`. For example:
+
+```
+sbatch -p ser-par-10g-3 -w compute-0-097 -n 1 myscript
+```   
+executes the script on compute-0-097, reserving only one core, while 
+```
+sbatch -p ser-par-10g-3 -w compute-0-097 --exclusive myscript
+```  
+reserves the node for exclusive use (no other job can be submitted in the same time at compute-0-097).
+
+> 
+**Tip**: The examples above illustrate that options specified in an sbatch script can also be passed outside the script when calling `sbatch`.  If you expect that all executions of the script will use the  same parameter (e.g., partition, name, number of cores etc), write these directly in the script. If you expect these to vary from one execution to the next, leave 
+these to be determined outside the script, once you run `sbatch`. In any case, options passed to `sbatch` from the command line override options inside the `sbatch` script.
+>
+
+### Monitoring and terminating jobs
+
+To monitor whether your script was submitted succesfully, you can run:
+```
+squeue -u $USER 
+``` 
+where `$USER` is your user id.  This will show you information on your script, including its job id,  whether it is pending (P) or running (R), as well as the machine it is running on.  You can terminate your script by typing:
+```
+scancel jobid
+```
+where `jobid` is its id.
+
+>
+**Tip**: On most partitions, jobs submitted have a time limit of 24 hours. 
+>
+
+
+
+## Example 1
+
+Suppose that you have written a python program called `my_program.py`that reads a text file  (say `myfile`) provided by the command line, removes all  spaces, and prints it in the standard output. Normally (e.g., in interactive mode) you would execute this as:
+
+```
+python  my_program.py myfile
+ ```
+
+and the result would be printed right below.
+
+You have 100 files in a  directory called `input/`, and would like all of them to be processed  by this program *in parallel*. To do so, you can create the following script, called, e.g. `my_script` 
+```
+#!/bin/bash
+#SBATCH --job-name=my_script
+#SBATCH -n 1
+#SBATCH --output=my_script.%j.out
+#SBATCH --error=my_script.%j.err
+
+module load python-2.7.5
+
+srun python  my-program.py $1
+```
+The `$1` above refers to the first [command line argument](http://www.shellscript.sh/variables2.html) passed to the script. Then, calling:
+```
+sbatch -p partition my_script my_file
+```
+will execute `my_script` over `my_file` on a machine on partition `partition`. This will occupy exactly one core (due to the `-n 1` option), and any output printed in either the standard error and standard output will be appropriately directed to the files specified in the batch comments. In particular, if the job created by this is 27773, the text without spaces will be stored in `my_script.27773.out`.
+
+Processing all files in directory `input` in parallel can be done by using a [bash for loop](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_01.html) as follows:
+
+```
+for file in `ls input`; do sbatch -p partition my_script $file; done
+```
+
+## Example 2
+### Example 
+If I want to calculate the function value f(alpha,beta,gamma) for 'alpha' ranges from 0 to 10, 'beta' be either "0.001" "0.004" or "0.007", 'gamma' ranges from 0 to 10.
+Now we can use .bash file to submit batch jobs.
+main.bash file:
+```
+#!/bin/bash
+for alpha in `seq 0 1 10`
+do 
+    for beta in "0.001" "0.004" "0.007" 
+    do 
+        for gamma in `seq 0 1 10`
+        do
+            work=/gss_gpfs_scratch/username/file/
+            cd $work
+            sbatch execute.bash $alpha $beta $gamma
+        done
+    done
+done 
+```
+The execute.bash is as below:
+```
+#!/bin/bash
+#set a job name 
+#SBATCH --job-name=run1
+#a file for job output, you can check job progress
+#SBATCH --output=run1.out
+# a file for errors from the job
+#SBATCH --error=run1.err
+#time you think you need: default is one day 
+#in minutes in this case, hh:mm:ss
+#SBATCH --time=24:00:00
+#number of tasks you are requesting 
+#SBATCH -n 1
+#partition to use 
+#SBATCH --partition=ser-par-10g-4
+#number of nodes to distribute n tasks across
+
+python main.py $1 $2 $3
+```
+According to the discover cluster usage policy, total number of jobs per user each time on one public partition(ser-par-10g-4 etc) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
+For the public node, the time limit is 24 hours. For the private faculty node there is no time limit. 
+in the python file:
+```
+import sys
+alpha= float(sys.argv[1])
+beta=float(sys.argv[2])
+gamma=float(sys.argv[3])
+```
+You can submit batch jobs by run:
+```
+./main.bash
+```
+
+## Additional Resources
+
+To learn more about general bash scripts you can have a look at this [tutorial](http://www.shellscript.sh/). More on `sbatch` can be found [here](http://slurm.schedmd.com/quickstart.html).
+.
+## Links
+[Back](discovery-cluster) to the Discovery Cluster page
