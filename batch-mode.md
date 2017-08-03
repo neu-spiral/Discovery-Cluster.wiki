@@ -178,4 +178,4 @@ You can submit batch jobs by run:
 To learn more about general bash scripts you can have a look at this [tutorial](http://www.shellscript.sh/). More on `sbatch` can be found [here](http://slurm.schedmd.com/quickstart.html).
 .
 ## Links
-[Back](discovery-cluster) to the Discovery Cluster page
+[Back](home) to the Discovery Cluster page
