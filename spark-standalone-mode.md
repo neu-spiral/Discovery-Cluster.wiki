@@ -133,7 +133,7 @@ sbatch -N 2 spark-workers.slurm spark://10.100.8.52:7077
 You can confirm this succeeded by typing `squeue -u $USER` as above, but also by going to the web interface of the master at  ``10.100.8.52:8080`, which will now look like this:
 
 ---
-![master_with_two_workers](/uploads/7c716a04b855557bab376fd9734cf57f/master_with_two_workers.png)
+![master_with_two_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/7c716a04b855557bab376fd9734cf57f/master_with_two_workers.png)
 ---
 
 To add another 9 nodes from partition `ser-par-10g-3` you can type:
