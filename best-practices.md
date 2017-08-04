@@ -1,6 +1,10 @@
 # Best Practices
 
-## Do not run jobs on the gateways!!!
+* [Do NOT Run Jobs on the Gateways!!!](do-not-run-jubs-on-the-gateways!!!)
+* [Home Directories and Alternatives](home-directories-and-alternatives)
+* [Aliases](aliases)
+
+## Do NOT Run Jobs on the Gateways!!!
 
  **Never** run jobs on the gateways (`discovery2`,`discovery4`). Always either reserve an interactive node, or submit your jobs through batch scripts, as described below.
 
