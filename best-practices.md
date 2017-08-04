@@ -1,8 +1,8 @@
 # Best Practices
 
-* [Do NOT Run Jobs on the Gateways!!!](do-not-run-jubs-on-the-gateways!!!)
-* [Home Directories and Alternatives](home-directories-and-alternatives)
-* [Aliases](aliases)
+* [Do NOT Run Jobs on the Gateways!!!](#do-not-run-jubs-on-the-gateways!!!)
+* [Home Directories and Alternatives](#home-directories-and-alternatives)
+* [Aliases](#aliases)
 
 ## Do NOT Run Jobs on the Gateways!!!
 
