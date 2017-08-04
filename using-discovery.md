@@ -29,8 +29,7 @@ You should **never run jobs** on the gateways (`discovery2`,`discovery4`). All j
 
 Machine reservation and job submission to compute nodes is managed by the Simple Linux Utility for Resource Management (a.k.a. [SLURM](http://slurm.schedmd.com/)). In short, jobs you submit to the cluster can (and must) reserve available resources-in particular, CPU cores-from specific compute nodes. These resources are taken from cluster [partitions](partitions), namely, groups of machines with similar hardware. 
 
-> [*Click here for two-page SLURM cheatsheet.*](http://slurm.schedmd.com/pdfs/summary.pdf)
->
+
 
 There are two main ways for submitting jobs to the discovery cluster:
 * In **[interactive mode](interactive-mode)**, and 
@@ -54,4 +53,5 @@ A few useful commands:
 > **Tip.** Useful short names (i.e., aliases) for several of the above SLURM commands are provided in the 
 > default  [`.bashrc`](bashrc-spark-localmode) file.
 
-Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage guidelines. An overview of SLURM can be found [here](http://slurm.schedmd.com/). A detailed description can also be found in the Discovery cluster [website](http://www.northeastern.edu/rc/?page_id=18); many computing centers use SLURM as a manager, and also maintain websites containing information on how to use SLURM; though tailored to their own clusters, these can also be useful (see a list in the [resources](additional-resources) section). 
+Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage guidelines. An overview of SLURM can be found [here](http://slurm.schedmd.com/). A detailed description can also be found in the Discovery cluster [website](http://www.northeastern.edu/rc/?page_id=18); many computing centers use SLURM as a manager, and also maintain websites containing information on how to use SLURM; though tailored to their own clusters, these can also be useful (see a list in the [resources](additional-resources) section). A two-page SLURM cheatsheet can be found [here](http://slurm.schedmd.com/pdfs/summary.pdf).
+
