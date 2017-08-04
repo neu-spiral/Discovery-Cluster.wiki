@@ -23,6 +23,6 @@ To transfer files to and from the cluster you can use `scp` or `rsync`. Type `ma
 
 
 
-The operating system on the cluster is Linux. If you are unfamiliar with Unix-like systems, spend some time looking at the [additional resources](home#additional-resources), especially this [tutorial](http://www.tutorialspoint.com/unix/index.htm).
+The operating system on the cluster is Linux. If you are unfamiliar with Unix-like systems, spend some time looking at the [additional resources](additional-resources), especially this [tutorial](http://www.tutorialspoint.com/unix/index.htm).
 
 
