@@ -3,8 +3,7 @@
   * [Creating a script](#creating-a-script)
   * [Running your script](#running-your-script)
   * [Monitoring and terminating jobs](#monitoring-and-terminating-jobs)
-* [Example 1](#example-1)
-* [Example 2](#example-2)
+* [Examples](#examples)
 * [Additional Resources](#additional-resources)
 
 ## Overview
@@ -85,7 +84,9 @@ where `jobid` is its id.
 
 
 
-## Example 1
+## Examples
+
+### Example 1 
 
 Suppose that you have written a python program called `my_program.py`that reads a text file  (say `myfile`) provided by the command line, removes all  spaces, and prints it in the standard output. Normally (e.g., in interactive mode) you would execute this as:
 
@@ -119,8 +120,8 @@ Processing all files in directory `input` in parallel can be done by using a [ba
 for file in `ls input`; do sbatch -p partition my_script $file; done
 ```
 
-## Example 2
-### Example 
+### Example 2
+
 If I want to calculate the function value f(alpha,beta,gamma) for 'alpha' ranges from 0 to 10, 'beta' be either "0.001" "0.004" or "0.007", 'gamma' ranges from 0 to 10.
 Now we can use .bash file to submit batch jobs.
 main.bash file:
