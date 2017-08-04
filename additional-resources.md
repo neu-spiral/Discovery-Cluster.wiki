@@ -3,6 +3,7 @@
 * Discovery Cluster [main page](http://nuweb12.neu.edu/rc/?page_id=27)
 * [Unix Tutorial](https://www.tutorialspoint.com/unix/): A good tutorial for Unix/Linux beginners.
 * [Linux Tutorial](http://nuweb12.neu.edu/rc/wp-content/uploads/2013/08/LinuxTutorial.pdf): A more detailed tutorial for Linux.
+* [Linux Cheatsheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
 * [SSH](http://www.openssh.com/manual.html) manual.
 * [SCP](http://www.hypexr.org/linux_scp_help.php) examples, [SCP](https://en.wikipedia.org/wiki/Secure_copy) and [RSYNC](https://en.wikipedia.org/wiki/Rsync) overview.
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
