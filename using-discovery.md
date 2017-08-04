@@ -1,0 +1,55 @@
+# Using the Discovery Cluster
+
+* [Software Modules](#software-modules)
+* [Running Jobs](#running-jobs)
+
+## Available Software Modules
+
+Software on the Discovery cluster comes in modules. For example, to use the python module you can execute: 
+
+```
+module load python-2.7.5 
+```
+
+and python will be available from the command prompt. To see all modules available, type: 
+
+```
+module avail 
+```
+
+Use `man module`, as well as the information [here](http://nuweb12.neu.edu/rc/?page_id=16) to see information about specific modules.
+
+You can also install programs directly to your home directory in a gateway server (e.g., you can install your own `python` or `spark` distribution if you want). These home directories are shared with compute servers, and any software or data you have stored there will be immediately be available to an interactive job.
+
+If there are some programs that you use often, it makes sense to pre-load the corresponding modules every time you log in to the cluster. You can make this happen by adding these lines to your `.bashrc` file; an example can be found [here](bashrc-spark-localmode).  
+
+## Running Jobs
+
+You should **never run jobs** on the gateways (`discovery2`,`discovery4`). All jobs you run must be executed on one of Discovery's *compute nodes*. To use these machines, you need to first *reserve* them.
+
+Machine reservation and job submission to compute nodes is managed by the Simple Linux Utility for Resource Management (a.k.a. [SLURM](http://slurm.schedmd.com/)). In short, jobs you submit to the cluster can (and must) reserve available resources-in particular, CPU cores-from specific compute nodes. These resources are taken from cluster [partitions](#partitions), namely, groups of machines with similar hardware. 
+
+
+There are two main ways for submitting jobs to the discovery cluster:
+* In **[interactive mode](interactive-mode)**, and 
+* in **[batch mode](batch-mode)**. 
+
+Each of these are described in detail in the above links. In [interactive-mode](interactive-mode), you can reserve a compute node, connect to it, and run your jobs interactively, by typing appropriate commands. [Batch mode](batch-mode) allows you to submit and execute scripts non interactively, without logging in to machines first.
+
+A few useful commands:
+* `sinfo`: shows the partitions in the cluster and their usage. This is particularly useful to find compute nodes that are idle, and can therefore be used to run your jobs.
+* `salloc`: allocates a machine to run jobs in interactive mode, described in detail [here](interactive-mode).
+* `sbatch`: runs a slurm script in [batch mode](batch-mode).
+* `scancel`: kills running jobs.
+* `squeue`: shows all jobs running in the cluster. 
+
+
+> **Tip** use `squeue -u $USER` where `$USER` is 
+> your user id to see only your own jobs. You can use 
+> this to find which compute nodes you have currently reserved.
+
+
+> **Tip.** Useful short names (i.e., aliases) for several of the above SLURM commands are provided in the 
+> default  [`.bashrc`](bashrc-spark-localmode) file.
+
+Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage guidelines. An overview of SLURM can be found [here](http://slurm.schedmd.com/). A detailed description can also be found in the Discovery cluster [website](http://nuweb12.neu.edu/rc/?page_id=18); many computing centers use SLURM as a manager, and also maintain websites containing information on how to use SLURM; though tailored to their own clusters, these can also be useful (see a list in the [resources](home#resources) section). A two-page cheatsheet can be found [here](http://slurm.schedmd.com/pdfs/summary.pdf).
