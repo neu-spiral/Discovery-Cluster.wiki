@@ -1,7 +1,7 @@
 # Discovery Cluster Partitions 
 
 
-Information on Discovery Cluster partitions can be found [here](http://nuweb12.neu.edu/rc/?page_id=14). Current usage and node availability can be displayed by typing `sinfo`. A summary of a few commonly used partitions is below:
+Information on Discovery Cluster partitions can be found [here](http://www.northestern.edu/rc/?page_id=14). Current usage and node availability can be displayed by typing `sinfo`. A summary of a few commonly used partitions is below:
 
 
 
