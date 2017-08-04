@@ -1,6 +1,7 @@
 # Discovery Cluster
 
 * [Overview](#overview)
+* [Main Topics](#main-topics)
 * [Getting an Account](#getting-an-account)
 * [Connecting Remotely](#connecting-remotely)
 * [Available Software Modules](#available-software-modules)
@@ -13,6 +14,18 @@
 ## Overview
 
 The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. This document gives an overview of how to obtain an account on the cluster and run jobs on it.
+
+## Main Topics
+
+* [Getting Started](getting-started)
+* [Using the Discovery Cluster](using-discovery)
+* [Cluster Partitions](partitions)
+* [Best Practices](best-practices)
+
+## Special Topics
+
+* [Python](python)
+* [Spark](spark)
 
 ## Getting an Account
 
