@@ -23,7 +23,7 @@ This wiki provides useful information on the cluster. Use the links below or the
 
 ## Special Topics
 
-* Running [Python](python) on the Discovery cluster.
-* Running [Spark](spark) on the Discovery cluster.
+* [Running Python](python) 
+* [Running Spark](spark) 
 
 
