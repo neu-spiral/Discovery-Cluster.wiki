@@ -1,4 +1,6 @@
-## Main Topics
+## [Home](home)
+
+### Main Topics
 
 * [Getting Started](getting-started)
 * [Using the Discovery Cluster](using-discovery)
@@ -6,7 +8,7 @@
 * [Best Practices](best-practices)
 * [Additional Resources](additional-resources)
 
-## Special Topics
+### Special Topics
 
 * [Running Python](python) 
 * [Running Spark](spark) 
