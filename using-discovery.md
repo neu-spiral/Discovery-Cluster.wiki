@@ -17,7 +17,7 @@ and python will be available from the command prompt. To see all modules availab
 module avail 
 ```
 
-Use `man module`, as well as the information [here](http://nuweb12.neu.edu/rc/?page_id=16) to see information about specific modules.
+Use `man module`, as well as the information [here](http://www.northeastern.edu/rc/?page_id=16) to see information about specific modules.
 
 You can also install programs directly to your home directory in a gateway server (e.g., you can install your own `python` or `spark` distribution if you want). These home directories are shared with compute servers, and any software or data you have stored there will be immediately be available to an interactive job.
 
