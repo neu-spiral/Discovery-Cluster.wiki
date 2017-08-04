@@ -1,4 +1,4 @@
-#Getting Started
+# Getting Started
 
 * [Getting an Account](#getting-an-account)
 * [Connecting Remotely](#connecting-remotely)
