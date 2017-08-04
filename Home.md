@@ -141,7 +141,7 @@ So whenever you call `aliasname`, `commands` will be executed. Some useful examp
 alias sq="squeue -l -u ($username)"
 alias si="sinfo -Nle"
 ```   
-More examples of useful aliases can be found in the [.bashrc example](bashrc-spark-localmode) . 
+More examples of useful aliases can be found in the [.bashrc file example](bashrc-spark-localmode) . 
 
 ## Additional Resources 
 
