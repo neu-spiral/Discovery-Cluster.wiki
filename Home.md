@@ -21,7 +21,7 @@ This wiki provides useful information on the cluster. Use the links below or the
 * [Best Practices](best-practices)
 * [Additional Resources](additional-resources)
 
-# Special Topics
+## Special Topics
 
 * Running [Python](python) on the Discovery cluster.
 * Running [Spark](spark) on the Discovery cluster.
