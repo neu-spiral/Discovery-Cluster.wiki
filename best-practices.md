@@ -16,7 +16,7 @@ A better alternative is to use the `/gss_gpfs_scratch/` folder: this is globally
 
 For even faster I/O, you can also use the `/tmp/` folder in each compute node. This is local: it is not accessible from other compute nodes other than the machine that you are presently logged into. It is also about  400-500GB, and cannot be used to store larger datasets. 
 
-More information on hard disk I/O and on different storage options on the discovery cluster can be found [here](http://nuweb12.neu.edu/rc/?page_id=22). Information on how to use the `/tmp/` folder can be found [here](http://nuweb12.neu.edu/rc/?page_id=18#serialjobs).
+More information on hard disk I/O and on different storage options on the discovery cluster can be found [here](http://www.northeastern.edu/rc/?page_id=22). Information on how to use the `/tmp/` folder can be found [here](http://www.northeastern.edu/rc/?page_id=18#serialjobs).
 
 ## Aliases
 
