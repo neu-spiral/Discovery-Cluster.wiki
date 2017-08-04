@@ -7,7 +7,7 @@
 
 ## Getting an Account
 
-To get an account on the discovery cluster, you need to fill out the form provided [here](http://nuweb12.neu.edu/rc/?page_id=20). If you are a student, give your advisor/course instructor as a sponsor. If your advisor's group owns a partition on this cluster, you can also use this form to request access to it.
+To get an account on the discovery cluster, you need to fill out the form provided [here](http://www.northeastern.edu/rc/?page_id=20). If you are a student, give your advisor/course instructor as a sponsor. If your advisor's group owns a partition on this cluster, you can also use this form to request access to it.
 
 ## Connecting Remotely
 
