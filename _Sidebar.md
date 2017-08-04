@@ -8,6 +8,6 @@
 
 ## Special Topics
 
-* Running [Python](python) on the Discovery cluster.
-* Running [Spark](spark) on the Discovery cluster.
+* [Running Python](python) 
+* [Running Spark](spark) 
 
