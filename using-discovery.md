@@ -29,7 +29,7 @@ You should **never run jobs** on the gateways (`discovery2`,`discovery4`). All j
 
 Machine reservation and job submission to compute nodes is managed by the Simple Linux Utility for Resource Management (a.k.a. [SLURM](http://slurm.schedmd.com/)). In short, jobs you submit to the cluster can (and must) reserve available resources-in particular, CPU cores-from specific compute nodes. These resources are taken from cluster [partitions](partitions), namely, groups of machines with similar hardware. 
 
-> *A two-page SLURM cheatsheet can be found [here](http://slurm.schedmd.com/pdfs/summary.pdf).
+> [*Click here for two-page SLURM cheatsheet.*](http://slurm.schedmd.com/pdfs/summary.pdf)
 >
 
 There are two main ways for submitting jobs to the discovery cluster:
