@@ -3,7 +3,7 @@
 * [Software Modules](#software-modules)
 * [Running Jobs](#running-jobs)
 
-## Available Software Modules
+## Software Modules
 
 Software on the Discovery cluster comes in modules. For example, to use the python module you can execute: 
 
