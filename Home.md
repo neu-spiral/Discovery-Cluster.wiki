@@ -7,10 +7,13 @@
 
 
 ## Overview
-![MGHPCC](http://www.mghpcc.org/wp-content/uploads/2014/09/dt-common-streams-streamserver-cls_.jpg)
+
+
 The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. This document gives an overview of how to obtain an account on the cluster and run jobs on it.
 
 This wiki provides useful information on the cluster. Use the links below or the menu on the right to navigate it.
+
+![MGHPCC](http://www.mghpcc.org/wp-content/uploads/2014/09/dt-common-streams-streamserver-cls_.jpg)
 
 
 ## Main Topics
