@@ -4,7 +4,7 @@
 * [Spark Execution Quick Reference](#spark-execution-quick-reference)  
 * [Additional Resources](#additional-resources)
 
-![spark](https://spark.apache.org/images/spark-logo-trademark.png)
+<img src="https://spark.apache.org/images/spark-logo-trademark.png" alt="spark" style="width:50;height:25">
 
 ## Overview
 
