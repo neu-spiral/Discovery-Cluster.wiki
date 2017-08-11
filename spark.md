@@ -4,6 +4,8 @@
 * [Spark Execution Quick Reference](#spark-execution-quick-reference)  
 * [Additional Resources](#additional-resources)
 
+![spark](https://spark.apache.org/images/spark-logo-trademark.png)
+
 ## Overview
 
 [Apache Spark](http://spark.apache.org/) comes as a module on the discovery cluster. You can currently run Spark on Discovery either in [local mode](spark-local-mode) or [standalone-mode](spark-standalone-mode).  In local mode, spark jobs run on a single machine, and are executed in parallel using *multi-threading*: this restricts parallelism to (at most) the number of cores in your machine.
