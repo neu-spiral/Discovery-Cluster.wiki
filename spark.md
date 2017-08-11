@@ -1,10 +1,11 @@
-# Running Spark on the Discovery Cluster
+# Running <img src="https://spark.apache.org/images/spark-logo-trademark.png" alt="spark" width="90"> on the Discovery Cluster         
 
 * [Overview](#overview)
 * [Spark Execution Quick Reference](#spark-execution-quick-reference)  
 * [Additional Resources](#additional-resources)
 
-![](https://spark.apache.org/images/spark-logo-trademark.png) <!-- .element height="50%" width="50%" --> 
+
+
 
 ## Overview
 
