@@ -43,6 +43,11 @@ A few useful commands:
 * `sbatch`: runs a slurm script in [batch mode](batch-mode).
 * `scancel`: kills running jobs.
 * `squeue`: shows all jobs running in the cluster. 
+* `sacct`: Report accounting information by individual job and job step
+* `sstat`: Report accounting information about currently running jobs and job steps
+(more detailed than sacct)
+* `sreport`: Report resources usage by cluster, partition, user, account, etc.
+* `sview`: Show graphic indicating cluster usage/reservations etc. (requires X11 forwarding).
 
 
 > **Tip** use `squeue -u $USER` where `$USER` is 
