@@ -1,5 +1,9 @@
 # Interactive Mode
 
+* [Using `salloc`](#using-salloc)
+* [Using `srun`](#using-srun)
+
+## Using `salloc`
 To use the discovery cluster in interactive mode, you must reserve a machine exclusively to your own use. To do this, you need to 
 1. **[Step 1](#step-1):** Find an idle machine.
 2.  **[Step 2](#step-2):** Ask for it to be allocated to you.
@@ -79,5 +83,14 @@ Where the `job_id` is the job-id that was provided to you by `salloc` (`217744` 
 > default `.bashrc` file, provided [here](bashrc-spark-localmode). Installing this file will allow you to call these 
 > commands faster (e.g., `salloc -N 1 --exclusive` is the same as `sa`).
 
-## Links
-[Back](home) to the Discovery Cluster page
+## Using `srun`
+
+An alternative way for reserving an interactive node is via `srun`. This consists of the following three steps
+
+1. Find an idle machine using `sinfo`, as in [Step 1](#step-1) above.
+2. Reserve the machine and run an interactive shell on it by typing:
+```
+srun -N 1 --exclusive -p PARTITION -w WORKER  --pty bash
+```
+where `PARTITION` is the partition and `WORKER` is the machine (e.g., `compute-3-098`) you wish to reserve.
+3. If the allocation succeeds, you should see a new prompt indicating you have connected to the machine you requested. You should also see the allocation by typing `squeue`. Typing `ctrl-D` will terminate the bash session, and also simultaneously release the allocation (no need to use `scancel`).
