@@ -15,5 +15,4 @@
 * Bash and Bash scripts: 
    * http://www.shellscript.sh/ 
    * http://www.tldp.org/LDP/Bash-Beginners-Guide/html/
-* Python Resources:
-   * http: //https://docs.python.org/2.0/tut/tut.html
+* [Python Resources](python#additional-resources)
