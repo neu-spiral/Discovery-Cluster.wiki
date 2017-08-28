@@ -17,6 +17,11 @@ and python will be available from the command prompt. To see all modules availab
 ```
 module avail 
 ```
+while the command:
+```
+module list
+``` 
+will show you the currently loaded modules.
 
 Use `man module`, as well as the information [here](http://www.northeastern.edu/rc/?page_id=16) to see information about specific modules.
 
