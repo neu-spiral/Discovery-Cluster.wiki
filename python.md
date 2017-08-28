@@ -2,6 +2,7 @@
 
 * [Including the Python Module](#including-the-python-Module)
 * [Launching the Interpreter & Running a Script](#launching-the-interpreter--running-a-script)
+* [Additional Resources](#additional-resources)
 
 ## Including the Python Module
 To load the python [module](using-discovery#software-modules) for python 2.7.5, type 
@@ -27,7 +28,8 @@ python main.py
 Make sure you run your scripts on compute nodes only, either in [interactive](interactive-mode) or [batch](batch-mode) mode.
 
 
-## Additional Resources:
+## Additional Resources
+
 * [Python Documentation](https://docs.python.org/2/)
 * [Python Tutorial](https://docs.python.org/2/tutorial/index.html)
 * [Python Library Reference](https://docs.python.org/2/library/index.html)
