@@ -90,7 +90,7 @@ If you use `sbatch`, you submit your job and it is handled by SLURM; you can dis
 
 A:  A feature that is available to `sbatch` and not to `srun` is job arrrays. As `srun` can be used within an sbatch script, there is nothing that you cannot do with `sbatch`. [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters)
 
-### How do parameters like `-N`, `--ntasks`, `-p`, etc., differ for `srun` vs. `sbatch`?
+### Q: How do parameters like `-N`, `--ntasks`, `-p`, etc., differ for `srun` vs. `sbatch`?
 
 A:  All the parameters  such as `--ntasks`, `--nodes`, `--cpus-per-task`, `--ntasks-per-node` have the same meaning in both commands. That is true for nearly all parameters, with the notable exception of `--exclusive`. [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters)
 
