@@ -16,3 +16,4 @@
    * http://www.shellscript.sh/ 
    * http://www.tldp.org/LDP/Bash-Beginners-Guide/html/
 * [Python Resources](python#additional-resources)
+* [Spark Resources](spark#additional-resources)
