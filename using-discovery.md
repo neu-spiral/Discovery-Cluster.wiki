@@ -2,6 +2,7 @@
 
 * [Software Modules](#software-modules)
 * [Running Jobs](#running-jobs)
+* [SLURM FAQ](#slurm-faq)
 
 ## Software Modules
 
@@ -60,3 +61,45 @@ A few useful commands:
 
 Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage guidelines. An overview of SLURM can be found [here](http://slurm.schedmd.com/). A detailed description can also be found in the Discovery cluster [website](http://www.northeastern.edu/rc/?page_id=18); many computing centers use SLURM as a manager, and also maintain websites containing information on how to use SLURM; though tailored to their own clusters, these can also be useful (see a list in the [resources](additional-resources) section). A two-page SLURM cheatsheet can be found [here](http://slurm.schedmd.com/pdfs/summary.pdf).
 
+## FAQ
+
+### Q: What are `salloc`,`srun`, and `sbatch`, and how do they interact with each other?
+
+A: [(source)](https://groups.google.com/forum/#!msg/slurm-devel/wKaUEOzuQq4/oTTjHPWiybgJ) In a nutshell, `sbatch` and `salloc` allocate resources to the job, while `srun` launches parallel tasks across those resources.  When invoked within a job allocation, `srun` will launch parallel tasks across some or all of the allocated resources.  In that case, `srun` inherits by default the pertinent options of the `sbatch` or `salloc` which it runs under.  You can then (usually) provide `srun` different options which will override what it receives by default.  Each invocation of `srun` within a job is known as a job step.
+
+`srun` can also be invoked outside of a job allocation.  In that case, `srun` requests resources, and when those resources are granted, launches tasks across those resources as a single job and job step.
+
+### Q: What is the difference between `srun` and `sbatch`?
+
+A: [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters)
+
+The documentation says
+
+> `srun` is used to submit a job for execution in real time
+
+while
+
+> `sbatch` is used to submit a job script for later execution.
+
+They both accept practically the same set of parameters. The main difference is that `srun` is interactive and blocking (you get the result in your terminal and you cannot write other commands until it is finished), while `sbatch` is batch processing and non-blocking (results are written to a file and you can submit other commands right away).
+
+If you use `srun` in the background with the & sign, then you remove the 'blocking' feature of `srun`, which becomes interactive but non-blocking. It is still interactive though, meaning that the output will clutter your terminal, and the `srun` processes are linked to your terminal. If you disconnect, you will loose control over them, or they might be killed (depending on whether they use  stdout or not basically). And they will be killed if the machine to which you connect to submit jobs is rebooted.
+
+If you use `sbatch`, you submit your job and it is handled by SLURM; you can disconnect, kill your terminal, etc. with no consequence. Your job is no longer linked to a running process.
+
+### Q: What are some things that I can do with one that I cannot do with the other, and why?
+
+A: [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters) A feature that is available to `sbatch` and not to `srun` is job arrrays. As `srun` can be used within an sbatch script, there is nothing that you cannot do with `sbatch`.
+
+### How are parameters related to each other, and how do they differ for `srun` vs. `sbatch`?
+
+A: [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters) All the parameters `--ntasks`, `--nodes`, `--cpus-per-task`, `--ntasks-per-node` have the same meaning in both commands. That is true for nearly all parameters, with the notable exception of `--exclusive`.
+
+
+### Q: How do `sbatch` and `srun` interact with each other, and what is the "canonical" use case for each?
+
+A: [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters) You typically use `sbatch` to submit a job and `srun` in the submission script to create job steps as SLURM calls them. `srun` is used to launch the processes. If your program is a parallel MPI program,  `srun` takes care of creating all the MPI processes. If not, `srun` will run your program as many times as specified by the `--ntasks` option. There are many use cases depending on whether your program is paralleled or not, has a long running time or not, is composed of a single executable or not, etc. Unless otherwise specified, `srun` inherits by default the pertinent options of the `sbatch` or `salloc` which it runs under.
+
+### Q: Would I ever use `srun` by itself?
+
+A: [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters) Other than for small tests, no. A common use is `srun --pty bash` to get a shell on a compute node.
