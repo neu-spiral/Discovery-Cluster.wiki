@@ -50,8 +50,8 @@ alias sb="sbatch"
 alias sa="salloc -N 1 --exclusive"
 ```
 
-If you want to edit your `.bashrc`, you can use the vi editor, e.g., via:
+If you want to edit your `.bashrc`, you can use the [vim](http://www.vim.org) or [emacs](https://www.gnu.org/s/emacs/) editor, e.g., as follows:
 ```
 cd ~
-vi .bashrc
+vim .bashrc
 ```
