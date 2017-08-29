@@ -9,11 +9,7 @@ cp /gss_gpfs_scratch/EECE5698/.bashrc ./
 ```
 
 You then need to log out and log back in to the cluster for the file to take effect.
-Alternatively, if you already have your own `.bashrc` file, you can copy the contents  below to it.  To launch a spark standalone cluster, you need to modify this `.bashrc` file as discussed [here](spark-standalone-mode). You can also use the command below:
-```
-cd ~
-vi .bashrc
-```
+Alternatively, if you already have your own `.bashrc` file, you can copy the contents  below to it.  To launch a spark standalone cluster, you need to modify this `.bashrc` file as discussed [here](spark-standalone-mode). 
 
 ``` bash
 # .bashrc
@@ -52,4 +48,10 @@ alias sq="squeue -u $USER"
 alias sc="scancel" 
 alias sb="sbatch" 
 alias sa="salloc -N 1 --exclusive"
+```
+
+If you want to edit your `.bashrc`, you can use the vi editor, e.g., via:
+```
+cd ~
+vi .bashrc
 ```
