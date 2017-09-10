@@ -30,7 +30,7 @@ To learn more about ssh, have a look at:
 The operating system on the cluster is Linux. If you are unfamiliar with Unix-like systems, spend some time looking at these resources:
 * [Single-Page Cheatsheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
 * [Unix Tutorial](https://www.tutorialspoint.com/unix/): A good tutorial for Unix/Linux beginners.
-* [Linux Tutorial](http://nuweb12.neu.edu/rc/wp-content/uploads/2013/08/LinuxTutorial.pdf): A more detailed tutorial for Linux.
+* [Linux Tutorial](https://www.tutorialspoint.com/listtutorials/linux/1): A more detailed tutorial for Linux.
  
 
 ## Transferring Files
