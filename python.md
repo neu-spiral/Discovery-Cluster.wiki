@@ -21,7 +21,7 @@ python-3.5.2
 You can also add the appropriate module load command in your [bashrc](Bashrc-spark-localmode) file.
 
 ## Launching the Interpreter & Running a Script
- You can launch python interpreter by typing `python` run a python script by typing "python myprogram.py" for example:
+ You can launch the python interpreter by typing `python` run a python script by typing "python myprogram.py" for example:
 ```
 python main.py
 ```
