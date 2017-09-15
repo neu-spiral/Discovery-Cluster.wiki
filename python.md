@@ -27,7 +27,7 @@ python main.py
 ```
 Make sure you run your scripts on compute nodes only, either in [interactive](interactive-mode) or [batch](batch-mode) mode.
 
-## Editing Files Remotely Using Pycharm
+## Editing Files Remotely Using PyCharm
 
 Files may be transferred to and from Discovery using SFTP. The Python IDE [PyCharm](https://www.jetbrains.com/pycharm/) includes built-in SFTP support and allows automatic syncing.
 
