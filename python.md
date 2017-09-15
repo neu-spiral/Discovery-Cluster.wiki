@@ -21,12 +21,19 @@ python-3.5.2
 You can also add the appropriate module load command in your [bashrc](Bashrc-spark-localmode) file.
 
 ## Launching the Interpreter & Running a Script
- You can launch the python interpreter by typing `python` run a python script by typing "python myprogram.py" for example:
+ You can launch the python interpreter by typing `python` and run a python script by typing "python myprogram.py" for example:
 ```
 python main.py
 ```
 Make sure you run your scripts on compute nodes only, either in [interactive](interactive-mode) or [batch](batch-mode) mode.
 
+## Editing Files Remotely Using Pycharm
+
+Files may be transferred to and from Discovery using SFTP. The Python IDE PyCharm includes built-in SFTP support and allows automatic syncing.
+
+To use SFTP, you need the Professional version of PyCharm, which is free for students. Apply for a student account [here](https://www.jetbrains.com/student/), then download and install PyCharm.
+
+In Progress
 
 ## Additional Resources
 
