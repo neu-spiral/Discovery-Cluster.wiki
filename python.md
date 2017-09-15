@@ -33,7 +33,20 @@ Files may be transferred to and from Discovery using SFTP. The Python IDE PyChar
 
 To use SFTP, you need the Professional version of PyCharm, which is free for students. Apply for a student account [here](https://www.jetbrains.com/student/), then download and install PyCharm.
 
-In Progress
+Code in PyCharm is organized into Projects. PyCharm will ask you to create one when opened for the first time.
+
+Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to Tools > Deployment > Configuration, and click the green plus sign to add a server. Name it "Discovery" and under Type select SFTP. Click OK.
+
+In the configuration screen that appears, for SFTP host type:
+```
+discovery.neu.edu
+```
+Enter your NEU username and password, and check the box marked "Save password" if you don't want to enter it every time you restart PyCharm. Click OK.
+
+Now click on Tools > Deployment > Browse Remote Host and you should see the Discovery file structure. From here you can create and edit files remotely.
+
+
+
 
 ## Additional Resources
 
