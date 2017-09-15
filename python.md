@@ -35,16 +35,16 @@ To use SFTP, you need the Professional version of PyCharm, which is free for stu
 
 Code in PyCharm is organized into Projects. PyCharm will ask you to create one when opened for the first time.
 
-Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to `Tools > Deployment > Configuration`, and click the green plus sign to add a server. Name it "Discovery" and for "Type" select SFTP. Click OK.
+Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to `Tools > Deployment > Configuration`, and click the green plus sign to add a server. Name it `Discovery` and for Type select SFTP. Click OK.
 
 In the configuration screen that appears, for SFTP host type `discovery.neu.edu`.
-Enter your NEU username and password, and check the box marked "Save password" if you don't want to enter it every time you restart PyCharm. Click OK.
+Enter your myNEU username and password, and check the box marked "Save password" if you don't want to enter it every time you restart PyCharm. Click OK.
 
-Now click on Tools > Deployment > Browse Remote Host and you should see the Discovery file structure. From here you can create and edit files remotely.
+Now click on `Tools > Deployment > Browse Remote Host` and you should see the Discovery file structure. From here you can create and edit files remotely.
 
-PyCharm also provides the ability to sync a project with a folder on Discovery. Go to Tools > Deployment > Configuration, then click the Mappings tab. For "Deployment path on server 'Discovery'," enter the folder in which you want to put your project on Discovery, e.g. "/gss_gpfs_scratch/YourUserName/YourProject". You can now upload and download your project files to and from Discovery, compare your local and remote files, or automatically upload your local files to Discovery upon saving changes, all from the Tools > Deployment menu.
+PyCharm also provides the ability to sync a project with a folder on Discovery. Go to `Tools > Deployment > Configuration`, then click the Mappings tab. For `Deployment path on server 'Discovery'`, enter the folder in which you want to put your project on Discovery, e.g. `/gss_gpfs_scratch/myNEUid/YourProject`, where `myNEUid` is your myNEU username. You can now upload and download your project files to and from Discovery, compare your local and remote files, or automatically upload your local files to Discovery upon saving changes, all from the `Tools > Deployment` menu.
 
-In Tools > Deployment > Configuration, you can change "Root path" if you'd like a specific folder opened by default in the remote host browser panel. For example, you could set "Root path" to "/gss_gpfs_scratch/YourUsername" or "/home/YourUsername". Note that this path is relative to the "Root path" in the Connection tab.
+In `Tools > Deployment > Configuration`, you can change "Root path" if you'd like a specific folder opened by default in the remote host browser panel. For example, you could set "Root path" to `/gss_gpfs_scratch/myNEUid` or `/home/myNEUid`. Note that this path is relative to the "Root path" in the Connection tab.
 
 
 ## Additional Resources
