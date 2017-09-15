@@ -46,6 +46,8 @@ PyCharm also provides the ability to sync a project with a folder on Discovery. 
 
 In `Tools > Deployment > Configuration`, you can change "Root path" if you'd like a specific folder opened by default in the remote host browser panel. For example, you could set "Root path" to `/gss_gpfs_scratch/myNEUid` or `/home/myNEUid`. Note that the "Deployment path on server 'Discovery'" in the Mappings tab is relative to the "Root path" in the Connection tab.
 
+Also note that you must still run your code from a compute node via SSH and not directly from PyCharm.
+
 
 ## Additional Resources
 
