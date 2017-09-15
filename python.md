@@ -37,7 +37,7 @@ Code in PyCharm is organized into Projects. PyCharm will ask you to create one w
 
 Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to `Tools > Deployment > Configuration`, and click the green plus sign to add a server. Name it `Discovery` and for Type select SFTP. Click OK.
 
-In the configuration screen that appears, for SFTP host type `discovery.neu.edu`.
+In the configuration screen that appears, in the Connection tab, for "SFTP host" enter `discovery.neu.edu`.
 Enter your myNEU username and password, and check the box marked "Save password" if you don't want to enter it every time you restart PyCharm. Click OK.
 
 Now click on `Tools > Deployment > Browse Remote Host` and you should see the Discovery file structure. From here you can create and edit files remotely.
