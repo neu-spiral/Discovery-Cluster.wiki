@@ -45,7 +45,7 @@ Enter your NEU username and password, and check the box marked "Save password" i
 
 Now click on Tools > Deployment > Browse Remote Host and you should see the Discovery file structure. From here you can create and edit files remotely.
 
-
+PyCharm also provides the ability to sync a project with a folder on Discovery. Go to Tools > Deployment > Configuration, then click the Mappings tab. Enter the folder that you want to put your project in on Discovery, e.g. "/gss_gpfs_scratch/YourUserName/YourProject". You can now upload and download your project files to and from Discovery, compare your local and remote files, or automatically upload your local files to Discovery upon saving changes, all from the Tools > Deployment menu.
 
 
 ## Additional Resources
