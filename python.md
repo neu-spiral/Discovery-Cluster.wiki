@@ -35,7 +35,7 @@ To use SFTP, you need the Professional version of PyCharm, which is free for stu
 
 Code in PyCharm is organized into Projects. PyCharm will ask you to create one when opened for the first time.
 
-Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to Tools > Deployment > Configuration, and click the green plus sign to add a server. Name it "Discovery" and under Type select SFTP. Click OK.
+Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to Tools > Deployment > Configuration, and click the green plus sign to add a server. Name it "Discovery" and for "Type" select SFTP. Click OK.
 
 In the configuration screen that appears, for SFTP host type:
 ```
