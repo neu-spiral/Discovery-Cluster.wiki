@@ -29,7 +29,7 @@ Make sure you run your scripts on compute nodes only, either in [interactive](in
 
 ## Editing Files Remotely Using Pycharm
 
-Files may be transferred to and from Discovery using SFTP. The Python IDE PyCharm includes built-in SFTP support and allows automatic syncing.
+Files may be transferred to and from Discovery using SFTP. The Python IDE [PyCharm](https://www.jetbrains.com/pycharm/) includes built-in SFTP support and allows automatic syncing.
 
 To use SFTP, you need the Professional version of PyCharm, which is free for students. Apply for a student account [here](https://www.jetbrains.com/student/), then download and install PyCharm.
 
