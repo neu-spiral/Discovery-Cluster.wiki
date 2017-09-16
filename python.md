@@ -2,6 +2,7 @@
 
 * [Including the Python Module](#including-the-python-Module)
 * [Launching the Interpreter & Running a Script](#launching-the-interpreter--running-a-script)
+* [Editing Files Remotely Using PyCharm](#editing-files-remotely-using-pycharm)
 * [Additional Resources](#additional-resources)
 
 ## Including the Python Module
@@ -21,7 +22,7 @@ python-3.5.2
 You can also add the appropriate module load command in your [bashrc](Bashrc-spark-localmode) file.
 
 ## Launching the Interpreter & Running a Script
- You can launch the python interpreter by typing `python` and run a python script by typing "python myprogram.py" for example:
+ You can launch the python interpreter by typing `python`. Press `Ctrl-D` to exit the interpreter. You can run a python script by typing, for example:
 ```
 python main.py
 ```
