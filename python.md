@@ -30,20 +30,27 @@ Make sure you run your scripts on compute nodes only, either in [interactive](in
 
 ## Editing Files Remotely Using PyCharm
 
-Files may be transferred to and from Discovery using SFTP. The Python IDE [PyCharm](https://www.jetbrains.com/pycharm/) includes built-in SFTP support and allows automatic syncing.
+There are several ways of transferring files to and from the discovery cluster, described in detail [here](getting-started#transferring-files). 
+Specifically for python scripts, the Python IDE [PyCharm](https://www.jetbrains.com/pycharm/) includes built-in SFTP support and allows automatic syncing.
 
 To use SFTP, you need the Professional version of PyCharm, which is free for students and teachers. Apply for an education account [here](https://www.jetbrains.com/student/), then download and install PyCharm.
 
 Code in PyCharm is organized into Projects. PyCharm will ask you to create one when opened for the first time.
+Once you have created a project, you can connect to Discovery over SFTP: 
 
-Once you have created a project, you can connect to Discovery over SFTP. In PyCharm, go to `Tools > Deployment > Configuration`, and click the green plus sign to add a server. Name it `Discovery` and for Type select SFTP. Click OK.
+ * In PyCharm, go to `Tools > Deployment > Configuration`, and click the green plus sign to add a server. Name it `Discovery` and for Type select SFTP. Click OK.
 
-In the configuration screen that appears, in the Connection tab, for "SFTP host" enter `discovery.neu.edu`.
+ * In the configuration screen that appears, in the Connection tab, for "SFTP host" enter `discovery.neu.edu`.
 Enter your myNEU username and password, and check the box marked "Save password" if you don't want to enter it every time you restart PyCharm. Click OK.
 
-Now click on `Tools > Deployment > Browse Remote Host` and you should see the Discovery file structure. From here you can create and edit files remotely.
+* Now click on `Tools > Deployment > Browse Remote Host` and you should see the Discovery file structure. From here you can create and edit files remotely.
 
-PyCharm also provides the ability to sync a project with a folder on Discovery. Go to `Tools > Deployment > Configuration`, then click the Mappings tab. For "Deployment path on server 'Discovery'", enter the folder in which you want to put your project on Discovery, e.g. `/gss_gpfs_scratch/myNEUid/myProject`, where `myNEUid` is your myNEU username and `myProject` is anything you want. You can now upload and download your project files to and from Discovery, compare your local and remote files, or automatically upload your local files to Discovery upon saving changes, all from the `Tools > Deployment` menu.
+PyCharm also provides the ability to sync a project with a folder on Discovery. 
+
+ * Go to `Tools > Deployment > Configuration`, then click the Mappings tab. 
+ * For "Deployment path on server 'Discovery'", enter the folder in which you want to put your project on Discovery, e.g. `/gss_gpfs_scratch/myNEUid/myProject`, where `myNEUid` is your myNEU username and `myProject` is anything you want. 
+
+You can now upload and download your project files to and from Discovery, compare your local and remote files, or automatically upload your local files to Discovery upon saving changes, all from the `Tools > Deployment` menu.
 
 In `Tools > Deployment > Configuration`, you can change "Root path" if you'd like a specific folder opened by default in the remote host browser panel. For example, you could set "Root path" to `/gss_gpfs_scratch/myNEUid` or `/home/myNEUid`. Note that the "Deployment path on server 'Discovery'" in the Mappings tab is relative to the "Root path" in the Connection tab.
 
@@ -56,4 +63,5 @@ Also note that you must still run your code from a compute node via SSH and not 
 * [Python Tutorial](https://docs.python.org/2/tutorial/index.html)
 * [Python Library Reference](https://docs.python.org/2/library/index.html)
 * [Python Package Index](https://pypi.python.org/pypi)
+* [Transferring Files](getting-started#transferring-files)
  
