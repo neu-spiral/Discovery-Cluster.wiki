@@ -27,7 +27,7 @@ By launching a standalone cluster, you can run your jobs over multiple machines 
 
 ## Spark GUI
 
-Both local and standalone modes in spark offer a graphical user interface (GUI), from which you can monitor execution. You can see the IP address from which the GUI in the initial messages shown when you execute spark. Look for the line that looks like:
+Both local and standalone modes in spark offer a graphical user interface (GUI), from which you can monitor execution. You can see the IP address of the machine hosting the GUI (typically, the one running your client) in the initial messages shown when you execute spark. Look for the line that looks like:
 
 ```
 17/10/03 13:17:32 INFO SparkUI: Started SparkUI at http://129.10.0.27:4040
