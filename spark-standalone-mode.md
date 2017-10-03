@@ -25,7 +25,7 @@ The text below describes how to configure your environment in Discovery to launc
 > (i.e., you will be able to run spark **both** in local **and** cluster mode if you follow the instructions below).
 
 
-> **Tip.** You can ssh to discovery and launch a cluster from home, but the master's web interface (GUI) is only accessible when you 
+> **Tip.** You can ssh to discovery and launch a cluster from home, but the master's graphical user interface (GUI) is only accessible when you 
 > are logged within Northeastern's university network. If you want to access the web interface from home, 
 > you can do so by connecting to NEU through a VPN. Instructions on how to do so 
 >can be found [here](vpn).
