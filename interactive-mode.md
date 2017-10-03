@@ -93,4 +93,5 @@ An alternative way for reserving an interactive node is via `srun`. This consist
 srun -N 1 --exclusive -p PARTITION -w WORKER  --pty bash
 ```
 where `PARTITION` is the partition and `WORKER` is the machine (e.g., `compute-3-098`) you wish to reserve.
+
 3. If the allocation succeeds, you should see a new prompt indicating you have connected to the machine you requested. You should also see the allocation by typing `squeue`. Typing `ctrl-D` will terminate the bash session, and also simultaneously release the allocation (no need to use `scancel`).
