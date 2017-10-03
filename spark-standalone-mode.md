@@ -24,6 +24,13 @@ The text below describes how to configure your environment in Discovery to launc
 > **Tip.** Configuring spark to launch a cluster involving multiple machines is also compatible with running spark in local mode 
 > (i.e., you will be able to run spark **both** in local **and** cluster mode if you follow the instructions below).
 
+
+> **Tip.** You can ssh to discovery and launch a cluster from home, but the master's web interface (GUI) is only accessible when you 
+> are logged within Northeastern's university network. If you want to access the web interface from home, 
+> you can do so by connecting to NEU through a VPN. Instructions on how to do so 
+>can be found [here](vpn).
+
+
 ## Configuration
 
 To be able to launch a standalone cluster on Discovery, you fist need to complete the following preparation steps. It is best to do all three from an [interactive node](interactive-mode) (i.e., after reserving a machine and logging into it), rather than from a gateway. Make sure that you have followed these steps below before you attempt to launch a cluster.
@@ -172,11 +179,6 @@ The row with name `master` indicates the master node, while rows with name `work
 
 Again, the IP address of the master can be found through traceroute; the web interface is, by default, at port 8080.
 
-> **Tip.** You can ssh to discovery and launch a cluster from home, but the master's web interface is only accessible when you 
-> are logged within Northeastern's university network. If you want to access the web interface from home, 
-> you can do so by connecting to NEU through a VPN. Instructions on how to do so 
->can be found [here](http://www.northeastern.edu/its/services/vpn/).
-
 To terminate a cluster, use `scancel`. In particular, in the above example, you would terminate the worker jobs first and then the master job by typing:
 ```
 scancel 843444
@@ -203,7 +205,7 @@ As in [local mode](spark-local-mode), there are three ways of running Spark jobs
 > **Tip.** There is a 24-hour limit on all jobs submitted on discovery. After this limit, all your jobs (as well as the SLURM jobs running
 > your master and worker nodes) will automatically terminate.
 
-To run spark as described below you should first (a) reserve a machine in [interactive mode](interactive-mode) and connect to it (b) launch a [master node](#launching-a-master-node)  and connect [worker nodes](#add-workers-to-your-cluster) to it, as described above. The steps below describe how run a *spark client* and connect it to the master node of your cluster. **Never** run spark in local *or* standalone mode from a gateway. All instructions below presume that you have completed first steps (a) and (b).
+To run spark as described below you should first (a) reserve a machine in [interactive mode](interactive-mode) and connect to it (b) launch a [master node](#launching-a-master-node)  and connect [worker nodes](#add-workers-to-your-cluster) to it, as described above. The steps below describe how run a *spark client* and connect it to the master node of your cluster. **Never** run spark in local *or* standalone mode from a gateway. All instructions below presume that you have completed first steps (a) and (b). In all cases, the client you run will have its own [GUI](spark#spark-gui), which you can use to monitor the progress of the task. 
 
 
 ### Running  the `pyspark` shell
