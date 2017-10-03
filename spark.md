@@ -2,6 +2,7 @@
 
 * [Overview](#overview)
 * [Spark Execution Quick Reference](#spark-execution-quick-reference)  
+* [Spark GUI](#spark-gui)
 * [Additional Resources](#additional-resources)
 
 
@@ -23,6 +24,18 @@ By launching a standalone cluster, you can run your jobs over multiple machines 
 |  *Parameters* |  `N`: number of CPU cores, e.g., 10 | `MASTER_IP`: IP address of cluster master, e.g., 10.100.8.52|
 |  *Interpreter*  |  `pyspark --master local[N]`    | `pyspark --master spark://MASTER_IP:7077`|   
 |  *Run* `mycript.py`  |  `spark-submit --master local[N] myscript.py`    | `spark-submit --master spark://MASTER_IP:7077 myscript.py`       |
+
+## Spark GUI
+
+Both local and standalone modes in spark offer a graphical user interface (GUI), from which you can monitor execution. You can see the IP address from which the GUI in the initial messages shown when you execute spark. Look for the line that looks like:
+
+```
+17/10/03 13:17:32 INFO SparkUI: Started SparkUI at http://129.10.0.22:4040
+```
+
+Cutting and pasting the URL (here `http://129.10.0.22:4040`) to a web browser will show you the GUI. You need to either be within Northeastern's network or using a [VPN](vpn) to access this. 
+
+
 ## Additional Resources
 * [Learning Spark](http://onesearch.northeastern.edu/NU:NEU_ALMA51225375080001401&tabs=viewOnlineTab): Online book available at NEU library. 
 * [Spark documentation](http://spark.apache.org/docs/latest/) and [programming guide](http://spark.apache.org/docs/latest/programming-guide.html)
