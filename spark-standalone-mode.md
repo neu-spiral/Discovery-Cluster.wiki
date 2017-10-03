@@ -164,10 +164,10 @@ At any point in time, you should be able to see the master  and worker nodes you
 |  843441  | ser-par-1    |workers   |username  |  R     |    19:15   |  2         |   compute-0-[020-021]           |
 |  843438  | ser-par-1    |master     |username  |  R     |     37:57  |   1        |      compute-0-012                 |
 
-The row with name `master` indicates the master node, while rows with name `workers` indicate the compute nodes used as workers. The same information can be found by accessing the web interface of the master, which in this case looks like this:
+The row with name `master` indicates the master node, while rows with name `workers` indicate the compute nodes used as workers. The same information can be found by accessing the web interface of the master (on port 8080), which in this case looks like this:
 
 ---
-![master_with_11_workers](/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
+![master_with_11_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
 ---
 
 Again, the IP address of the master can be found through traceroute; the web interface is, by default, at port 8080.
