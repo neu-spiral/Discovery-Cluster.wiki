@@ -28,6 +28,6 @@ This wiki provides useful information on the cluster. Use the links below or the
 
 * [Running Python](python) 
 * [Running Spark](spark) 
-* [VPN access](vpn)
+* [VPN Access](vpn)
 
 
