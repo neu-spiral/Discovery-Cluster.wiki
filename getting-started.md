@@ -2,8 +2,8 @@
 
 * [Getting an Account](#getting-an-account)
 * [Connecting Remotely](#connecting-remotely)
-* [Operating System](#Operating-System)
-* [Transferring Files](#Transferring-Files)
+* [Operating System](#operating-system)
+* [Transferring Files](#transferring-files)
 
 ## Getting an Account
 
