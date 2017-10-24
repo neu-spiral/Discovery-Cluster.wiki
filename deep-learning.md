@@ -1,0 +1,29 @@
+# Deep Learning with GPU
+
+On discovery cluster, you can use [tensorflow](https://www.tensorflow.org/) or [keras](https://keras.io/) (tensorflow backend) with GPU. To use either package, you need to install [tensorflow](https://www.tensorflow.org/). Currently, we do not how to use [theano](http://deeplearning.net/software/theano/) with GPU on discovery cluster.
+
+## Installation
+
+Please download linux version miniconda installer from [here](https://conda.io/miniconda.html), and upload the installer to discovery cluster.
+
+Log in to discovery cluster, and change the current directory to the folder containing miniconda installer that you upload to.
+
+To make the installer executable, type:
+```
+chmod +x Miniconda2-latest-Linux-x86_64.sh
+```
+You can install miniconda by typing:
+```
+./Miniconda2-latest-Linux-x86_64.sh
+```
+After installation of miniconda, you can use miniconda to install python packages. For example, to install tensorflow, please type:
+```
+conda install tensorflow
+```
+You can use `conda install` to install the packages that you need. For example, you can install [keras](https://keras.io/) by typing `conda install keras`. Note that you can only install packages on gateways. Please remember do not run jobs on the gateways!!!
+
+## Using GPU
+
+If a [tensorflow](https://www.tensorflow.org/) operation has both CPU and GPU implementations, the GPU devices will be given priority.
+
+If you are using [keras](https://keras.io/) with tensorflow backend, your code will automatically run on GPU if any available GPU is detected.
