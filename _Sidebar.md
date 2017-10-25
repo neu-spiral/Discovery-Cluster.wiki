@@ -14,5 +14,5 @@
 * [Running Python](python) 
 * [Running Spark](spark) 
 * [VPN Access](vpn)
-* [Deep Learning with GPU](deep-learning)
+* [Deep Learning Using GPU](deep-learning)
 
