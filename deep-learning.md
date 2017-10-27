@@ -1,4 +1,4 @@
-# Deep Learning Using GPU
+# Deep Learning Using Keras
 
 * [Installation](#installation)
 * [Using GPU](#using-gpu)
