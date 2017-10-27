@@ -34,6 +34,20 @@ vim .keras/keras.json
 To edit this file, press I. Then, set "backend" = "tensorflow". You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
 To save and quit the json file: press Esc, type :wq! and press Enter.
 
+To test if the installation went correctly, please run the following test code. First, reserve a compute node as described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/interactive-mode). After you connect to the compute node, type:
+```
+python
+```
+to launch the python interpreter. Then, run the following test file:
+```
+from keras import backend
+print(backend._BACKEND)
+```
+The output should be:
+```
+tensorflow
+```
+
 ## Using GPU
 
 If a [tensorflow](https://www.tensorflow.org/) operation has both CPU and GPU implementations, the GPU devices will be given priority.
