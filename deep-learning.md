@@ -31,7 +31,7 @@ First of all, you should set the backend of keras as tensorflow. Login to Discov
 ```
 vim .keras/keras.json
 ```
-To edit this file, press I. Then, set "backend" = "tensorflow". You can find the details about other variables in this file [here] (https://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
+To edit this file, press I. Then, set "backend" = "tensorflow". You can find the details about other variables in this file [here] (http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
 To save and quit the json file: press Esc, type :wq! and press Enter.
 
 ## Using GPU
