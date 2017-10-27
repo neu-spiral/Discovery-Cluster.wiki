@@ -47,6 +47,7 @@ The output should be:
 ```
 tensorflow
 ```
+If you are using Keras for the first time, [this tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/) implements and tests a simple neural network and may be a good reference for starters.
 
 ## Using GPU
 
