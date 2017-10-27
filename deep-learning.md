@@ -24,7 +24,15 @@ After installation of miniconda, you can use miniconda to install python package
 conda install tensorflow
 conda install keras
 ```
-You can use `conda install` to install the packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. Please remember do not run jobs on the gateways!!!
+You can use `conda install` to install the packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
+
+## Using Keras
+First of all, you should set the backend of keras as tensorflow. Login to Discovery Cluster and open keras.json file by typing:
+```
+vim .keras/keras.json
+```
+To edit this file, press I. Then, set "backend" = "tensorflow". You can find the details about other variables in this file [here] (https://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
+To save and quit the json file: press Esc, type :wq! and press Enter.
 
 ## Using GPU
 
