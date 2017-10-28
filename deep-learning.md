@@ -31,8 +31,8 @@ First of all, you should set the backend of keras as tensorflow. Login to Discov
 ```
 vim .keras/keras.json
 ```
-To edit this file, press I. Then, set "backend" = "tensorflow". You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
-To save and quit the json file: press Esc, type :wq! and press Enter.
+To edit this file, press `i`. Then, set `"backend" = "tensorflow"`. You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
+To save and quit the json file: press Esc, type `:wq!` and press Enter.
 
 To test if the installation went correctly, please run the following test code. First, reserve a compute node as described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/interactive-mode). After you connect to the compute node, type:
 ```
