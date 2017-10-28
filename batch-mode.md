@@ -157,6 +157,8 @@ done
 #partition to use 
 #SBATCH --partition=ser-par-10g-4
 
+module load python-2.7.5
+
 python main.py $1 $2 $3
 ```
 According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (ser-par-10g-4 etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
