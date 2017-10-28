@@ -33,7 +33,7 @@ Both local and standalone modes in spark offer a graphical user interface (GUI),
 17/10/03 13:17:32 INFO SparkUI: Started SparkUI at http://129.10.0.27:4040
 ```
 
-Cutting and pasting the URL (here, `http://129.10.0.27:4040`) to a web browser will show you the webpage containing the GUI. You need to either be within Northeastern's network to access this. Alternative, if you are off-campus, you can set up a [VPN](vpn) to access the webpage containing the GUI. 
+Cutting and pasting the URL (here, `http://129.10.0.27:4040`) to a web browser will show you the webpage containing the GUI. You need to either be within Northeastern's network to access this. Alternatively, if you are off-campus, you can set up a [VPN](vpn) to access the webpage containing the GUI. 
 
 
 ## Additional Resources
