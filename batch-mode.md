@@ -122,10 +122,10 @@ for file in `ls input`; do sbatch -p partition my_script $file; done
 
 ### Example 2
 
-If I want to calculate the function value f(alpha,beta,gamma) for 'alpha' ranges from 0 to 10, 'beta' be either "0.001" "0.004" or "0.007", 'gamma' ranges from 0 to 10.
-Now we can use .bash file to submit batch jobs.
-main.bash file:
-```
+Suppose you want to calculate the function value `f(alpha,beta,gamma)` for `alpha` ranging from 0 to 10, `beta` be either "0.001" "0.004" or "0.007", and 'gamma' ranging from 0 to 10.
+You can create a bash script that performs all these computations in parallel. The bash script, called
+`main.bash` file, looks like this:
+``` bash
 #!/bin/bash
 for alpha in `seq 0 1 10`
 do 
