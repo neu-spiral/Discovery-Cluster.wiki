@@ -29,7 +29,7 @@ This wiki provides useful information on the cluster. Use the links below or the
 
 * [Running Python](python) 
 * [Running Spark](spark) 
-* [VPN Access](vpn)
 * [Deep Learning Using Keras](deep-learning)
+* [VPN Access](vpn)
 * [How To Edit This Wiki](edit)
 
