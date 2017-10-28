@@ -21,6 +21,7 @@ This wiki provides useful information on the cluster. Use the links below or the
 * [Getting Started](getting-started)
 * [Using the Discovery Cluster](using-discovery)
 * [Cluster Partitions](partitions)
+* [Home Directories and Disk Storage](disks)
 * [Best Practices](best-practices)
 * [Additional Resources](additional-resources)
 
