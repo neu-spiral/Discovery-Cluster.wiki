@@ -1,6 +1,6 @@
 # Best Practices
 
-* [Do NOT Run Jobs on the Gateways!!!](#do-not-run-jubs-on-the-gateways!!!)
+* [Do NOT Run Jobs on the Gateways!!!](#do-not-run-jubs-on-the-gateways)
 * [Storage](#storage)
 * [Aliases](#aliases)
 
