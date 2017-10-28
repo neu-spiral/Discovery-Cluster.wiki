@@ -22,7 +22,7 @@ module load (... load modules that you wish to use when running the script)
 srun (...run main job in the script)
 ```
 Lines in this script preceded by `#SBATCH` should be used to select certain options that will always be run with this script.  Examples include
-```
+``` bash
 #SBATCH --job-name=my_nice_job                    (sets the job name)
 #SBATCH --exclusive                                                  (reserves a machine for exclusive use)
 #SBATCH -n 3                                                                 (reserves 3 cores)
@@ -97,7 +97,7 @@ python  my_program.py myfile
 and the result would be printed right below.
 
 You have 100 files in a  directory called `input/`, and would like all of them to be processed  by this program *in parallel*. To do so, you can create the following script, called, e.g. `my_script` 
-```
+``` bash
 #!/bin/bash
 #SBATCH --job-name=my_script
 #SBATCH -n 1
@@ -123,8 +123,8 @@ for file in `ls input`; do sbatch -p partition my_script $file; done
 ### Example 2
 
 Suppose you want to calculate the function value `f(alpha,beta,gamma)` for `alpha` ranging from 0 to 10, `beta` be either "0.001" "0.004" or "0.007", and 'gamma' ranging from 0 to 10.
-You can create a bash script that performs all these computations in parallel. The bash script, called
-`main.bash` file, looks like this:
+You can create a bash script that performs all these computations in parallel. The min bash script, called
+`main.bash`, looks like this:
 ``` bash
 #!/bin/bash
 for alpha in `seq 0 1 10`
@@ -140,8 +140,8 @@ do
     done
 done 
 ```
-The execute.bash is as below:
-```
+`main.bash` calls `execute.bash`, which includes this sbatch script:
+``` bash
 #!/bin/bash
 #set a job name 
 #SBATCH --job-name=run1
@@ -159,10 +159,10 @@ The execute.bash is as below:
 
 python main.py $1 $2 $3
 ```
-According to the discovery cluster usage policy, total number of jobs per user each time on one public partition(ser-par-10g-4 etc) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
-For the public node, the time limit is 24 hours. For the private faculty node there is no time limit. 
+According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (ser-par-10g-4 etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
+For public node, the execution time limit is 24 hours. For the private faculty node there is no time limit. 
 
-An example python file is:
+An example python file `main.py` is:
 ``` python
 import sys
 
@@ -175,7 +175,7 @@ if __name__=="__main__":
     beta=float(sys.argv[2])
     gamma=float(sys.argv[3])
 
-    print f(alpha,beta,gamma)
+    print alpha,'+',beta,'+',gamma,'=',f(alpha,beta,gamma)
 ```
 
 You can submit these batch jobs by running:
