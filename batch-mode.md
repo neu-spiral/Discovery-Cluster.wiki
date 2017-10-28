@@ -162,18 +162,23 @@ python main.py $1 $2 $3
 According to the discovery cluster usage policy, total number of jobs per user each time on one public partition(ser-par-10g-4 etc) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
 For the public node, the time limit is 24 hours. For the private faculty node there is no time limit. 
 
-in the python file:
+An example python file is:
 ``` python
 import sys
-alpha= float(sys.argv[1])
-beta=float(sys.argv[2])
-gamma=float(sys.argv[3])
+
 
 def f(a,b,c):
     return a+b+c
-print f(alpha,beta,gamma)
+
+if __name__=="__main__":
+    alpha= float(sys.argv[1])
+    beta=float(sys.argv[2])
+    gamma=float(sys.argv[3])
+
+    print f(alpha,beta,gamma)
 ```
-You can submit batch jobs by running:
+
+You can submit these batch jobs by running:
 ```
 ./main.bash
 ```
