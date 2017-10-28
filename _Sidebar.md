@@ -6,6 +6,7 @@
 * [Getting Started](getting-started)
 * [Using the Discovery Cluster](using-discovery)
 * [Cluster Partitions](partitions)
+* [Disk Storage](disks)
 * [Best Practices](best-practices)
 * [Additional Resources](additional-resources)
 
