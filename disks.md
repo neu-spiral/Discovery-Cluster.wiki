@@ -1,4 +1,4 @@
-# Home Directories and Disk Storage
+# Disk Storage
 
 * [Home directories](#home-directories)
 * [Scratch](#scratch)
