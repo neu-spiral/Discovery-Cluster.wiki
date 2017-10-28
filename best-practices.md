@@ -18,6 +18,11 @@ For even faster I/O, you can also use the `/tmp/` folder in each compute node. T
 
 More information on hard disk I/O and on different storage options on the discovery cluster can be found [here](http://www.northeastern.edu/rc/?page_id=22). Information on how to use the `/tmp/` folder can be found [here](http://www.northeastern.edu/rc/?page_id=18#serialjobs).
 
+## Access to Scratch
+
+Access to `/gss_gpfs_scratch` is sometimes lost when accessed from a gateway (`discovery1` or `discovery2`). The recommended thing to do is (a) reserve a node in [interactive mode](interactive-mode), and (b) then access anything in `/gss_gpfs_scratch`.
+
+
 ## Aliases
 
 You'll soon realize you need to write the same commands over and over while using discovery cluster. Defining aliases for such commands can speed up your workflow. You need to define aliases in your `~/.bashrc` file. Structure looks like this:
