@@ -2,7 +2,7 @@
 
 * [Home directories](#home-directories)
 * [Scratch](#scratch)
-* [Temporary Folder](#temporary-foder)
+* [Temporary Folder](#temporary-folder)
 * [Additional Information](#additional-information)
 
 ## Home directories 
