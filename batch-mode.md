@@ -146,9 +146,9 @@ The execute.bash is as below:
 #set a job name 
 #SBATCH --job-name=run1
 #a file for job output, you can check job progress
-#SBATCH --output=run1.out
+#SBATCH --output=run1_%j.out
 # a file for errors from the job
-#SBATCH --error=run1.err
+#SBATCH --error=run1_%j.err
 #time you think you need: default is one day 
 #in minutes in this case, hh:mm:ss
 #SBATCH --time=24:00:00
@@ -156,20 +156,24 @@ The execute.bash is as below:
 #SBATCH -n 1
 #partition to use 
 #SBATCH --partition=ser-par-10g-4
-#number of nodes to distribute n tasks across
 
 python main.py $1 $2 $3
 ```
-According to the discover cluster usage policy, total number of jobs per user each time on one public partition(ser-par-10g-4 etc) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
+According to the discovery cluster usage policy, total number of jobs per user each time on one public partition(ser-par-10g-4 etc) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
 For the public node, the time limit is 24 hours. For the private faculty node there is no time limit. 
+
 in the python file:
-```
+``` python
 import sys
 alpha= float(sys.argv[1])
 beta=float(sys.argv[2])
 gamma=float(sys.argv[3])
+
+def f(a,b,c):
+    return a+b+c
+print f(alpha,beta,gamma)
 ```
-You can submit batch jobs by run:
+You can submit batch jobs by running:
 ```
 ./main.bash
 ```
