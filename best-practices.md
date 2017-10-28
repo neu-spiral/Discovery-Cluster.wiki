@@ -7,6 +7,10 @@
 
  **Never** run jobs on the gateways (`discovery2`,`discovery4`). Always either reserve an interactive node, or submit your jobs through batch scripts, as described below.
 
+## Storage
+
+Avoid running disk I/O heavy jobs from your home directory. Additional options can be found in [disk storage](disks).
+
 
 ## Aliases
 
