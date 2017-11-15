@@ -14,6 +14,7 @@
 
 * [Running Python](python) 
 * [Running Spark](spark) 
+* [Running MPI](mpi)
 * [Deep Learning Using Keras](deep-learning)
 * [VPN Access](vpn)
 * [How To Edit This Wiki](edit)
