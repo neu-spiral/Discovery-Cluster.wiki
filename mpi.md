@@ -84,13 +84,13 @@ make run
 ```
 
 ## Running MPI on SBATCH
-For this example, we will use the script named submit.bash. Read and understand what this script is doing. Notice this script will use the run.sbatch script as well. Execute it by running the following command and following the prompt:
+For this example, we will use the script named `submit.bash`. Read and understand what this script is doing. Notice this script will use the run.sbatch script as well. Execute it by running the following command and following the prompt:
 ```bash
 ./submit.bash
 ```
 
-Once the job has completed, it will generate 2 files, a <job_name>.out and a <job_name>.err.
-Check that the file .err is completely empty. If there are errors, try to fix them.
+Once the job has completed, it will generate 2 files, a `<job_name>.out` and a `<job_name>.err`.
+Check that the file `.err` is completely empty. If there are errors, try to fix them.
 If not, check for the output on the .out file. Example of this execution run is as follows:
  
 Now that you have tried it out, implement your own code using this guideline and hopefully everything should work fine. Feel free to modify the scripts to suite your needs.
