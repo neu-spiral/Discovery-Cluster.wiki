@@ -3,7 +3,6 @@
 * [Overview](#overview)
 * [Main Topics](#main-topics)
 * [Special Topics](#special-topics)
-* [Best Practices](#best-practices)
 
 
 ## Overview
