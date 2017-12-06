@@ -1,9 +1,9 @@
 # Deep Learning Using Keras
 
 * [Installation](#installation)
-* [Using GPU](#using-gpu)
+* [Using KerasU](#uUsing Keras)
 
-On discovery cluster, you can use GPU with [tensorflow](https://www.tensorflow.org/) or [keras](https://keras.io/) (tensorflow backend). To use either package, you need to install [tensorflow](https://www.tensorflow.org/). Currently, we are not able to use GPU with [theano](http://deeplearning.net/software/theano/) on discovery cluster.
+On discovery cluster, you can use GPU with [tensorflow-gpu (version 1.0.1)](https://www.tensorflow.org/) or [keras](https://keras.io/) (tensorflow backend). To use either package, you need to install [tensorflow-gpu (version 1.0.1)](https://www.tensorflow.org/). Currently, we are not able to use GPU with [theano](http://deeplearning.net/software/theano/) on discovery cluster.
 
 ## Installation
 
@@ -19,12 +19,35 @@ You can install miniconda by typing:
 ```
 ./Miniconda2-latest-Linux-x86_64.sh
 ```
-After installation of miniconda, you can use miniconda to install python packages. For example, to install tensorflow and keras, please type:
+
+You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
 ```
-conda install tensorflow
-conda install keras
+conda install cudatoolkit=7.5
+conda install cudnn=5.1
+```
+
+After installation of cuda related packages, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
+```
+conda install tensorflow-gpu=1.01
+conda install keras-gpu
 ```
 You can use `conda install` to install the packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
+
+To verify you can run jobs on GPU, please reserve and log in to a GPU node (par-gpu or par-gpu-2), and type the following command:
+```
+python
+import tensorflow as tf
+sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))
+```
+If you observed the following libraries are successfully opened, then you can running jobs using GPU.
+```
+I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcublas.so.7.5 locally
+I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcudnn.so.5 locally
+I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcufft.so.7.5 locally
+I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcuda.so.1 locally
+I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcurand.so.7.5 locally
+>>> 
+``` 
 
 ## Using Keras
 First of all, you should set the backend of keras as tensorflow. Login to Discovery Cluster and open keras.json file by typing:
@@ -48,9 +71,3 @@ The output should be:
 tensorflow
 ```
 If you are using Keras for the first time, [this tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/) implements and tests a simple neural network and may be a good reference for starters.
-
-## Using GPU
-
-If a [tensorflow](https://www.tensorflow.org/) operation has both CPU and GPU implementations, the GPU devices will be given priority.
-
-If you are using [keras](https://keras.io/) with tensorflow backend, your code will automatically run on GPU if any available GPU is detected.
