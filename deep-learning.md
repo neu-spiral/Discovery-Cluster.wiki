@@ -28,7 +28,7 @@ conda install cudnn=5.1
 
 After installation of cuda related packages, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
 ```
-conda install tensorflow-gpu=1.01
+conda install tensorflow-gpu=1.0.1
 conda install keras-gpu
 ```
 You can use `conda install` to install the packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
