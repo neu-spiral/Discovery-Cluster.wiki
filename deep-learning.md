@@ -37,7 +37,6 @@ To verify you can run jobs on GPU, please reserve and log in to a GPU node (par-
 ```
 python
 import tensorflow as tf
-sess = tf.Session(config=tf.ConfigProto(log_device_placement=True))
 ```
 If you observed the following libraries are successfully opened, then you can running jobs using GPU.
 ```
