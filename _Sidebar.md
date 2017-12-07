@@ -7,8 +7,10 @@
 * [Using the Discovery Cluster](using-discovery)
 * [Cluster Partitions](partitions)
 * [Disk Storage](disks)
+* [VPN Access](vpn)
 * [Best Practices](best-practices)
 * [Additional Resources](additional-resources)
+* [How To Edit This Wiki](edit)
 
 ### Special Topics
 
@@ -17,6 +19,5 @@
 * [Running MPI](mpi)
 * [Running CUDA](cuda)
 * [Deep Learning Using Keras](deep-learning)
-* [VPN Access](vpn)
-* [How To Edit This Wiki](edit)
+
 
