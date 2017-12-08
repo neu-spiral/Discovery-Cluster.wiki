@@ -18,6 +18,6 @@
 * [Running Spark](spark) 
 * [Running MPI](mpi)
 * [Running CUDA](cuda)
-* [Deep Learning Using Keras](deep-learning)
+* [Running Keras](keras)
 
 
