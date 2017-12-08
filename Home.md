@@ -32,6 +32,6 @@ This wiki provides useful information on the cluster. Use the links below or the
 * [Running Spark](spark) 
 * [Running MPI](mpi)
 * [Running CUDA](cuda)
-* [Deep Learning Using Keras](deep-learning)
+* [Running Keras](deep-learning)
 
 
