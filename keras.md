@@ -1,4 +1,4 @@
-# Deep Learning Using Keras
+# Running Keras
 
 * [Installation](#installation)
 * [Using Keras](#using_Keras)
