@@ -26,7 +26,7 @@ conda install cudatoolkit=7.5
 conda install cudnn=5.1
 ```
 
-After installation of cuda related packages, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
+After cuda related packages finish installation, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
 ```
 conda install tensorflow-gpu=1.0.1
 conda install keras-gpu
