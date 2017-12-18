@@ -70,3 +70,5 @@ The output should be:
 tensorflow
 ```
 If you are using Keras for the first time, [this tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/) implements and tests a simple neural network and may be a good reference for starters.
+
+If you want to run your keras model over multiple cores, you can submit your job in [batch mode](https://github.com/neu-spiral/Discovery-Cluster/wiki/batch-mode) and specify the number of cores as explained there.
