@@ -46,8 +46,8 @@ A few useful links on transferring files:
 ## Mailing Lists
 
 You may want to subscribe to the following mailing lists:
-* **[https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY-USER-FORUM](Discovery User Forum)**: This is a community-managed mailing list for discovery cluster users
-* **[https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY](Discovery)**: This is managed by the Discovery cluster system administrators; you should be added to it by default when getting an account.
+* **[Discovery User Forum](https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY-USER-FORUM)**: This is a community-managed mailing list for discovery cluster users.
+* **[Discovery Mailing List](https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY)**: This is managed by the Discovery cluster system administrators; you should be added to it by default when getting an account.
 
 
 
