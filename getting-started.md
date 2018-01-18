@@ -4,6 +4,7 @@
 * [Connecting Remotely](#connecting-remotely)
 * [Operating System](#operating-system)
 * [Transferring Files](#transferring-files)
+* [Mailing Lists](#mailing-lists)
 
 ## Getting an Account
 
@@ -42,7 +43,11 @@ A few useful links on transferring files:
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
 * Rather than using `scp`, `sftp`, and `rsync` commands, if you plan on maintaining a large piece of code that you write on your machine but execute on the cluster, it is better to use a version control system like [`git`](https://git-scm.com/) to synchronize your two code repositories.
 
+## Mailing Lists
 
+You may want to subscribe to the following mailing lists:
+* **[https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY-USER-FORUM](Discovery User Forum)**: This is a community-managed mailing list for discovery cluster users
+* **[https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY](Discovery)**: This is managed by the Discovery cluster system administrators; you should be added to it by default when getting an account.
 
 
 
