@@ -1,4 +1,4 @@
-# How To Edit this Wiki
+# Editing this Wiki
 
 * [Markdown and Tutorials](#markdown-and-tutorials)
 * [General Editing Rules](#general-editing-rules)
@@ -6,6 +6,10 @@
 If something is missing from this wiki, please add it! If something in this wiki is wrong, please fix it!  Remember that this wiki is meant to help people exactly like you, so you are the best judge of what should or should not be here, and on whether it is useful.
 
 You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
+
+
+> **Tip.** To quickly see examples of how to create headers, lists, references, code blocks, block-quotes, etc., just click on `edit` on the top right
+> of this wiki page, and inspect its markdown code.
 
 ## Markdown and Tutorials
 
@@ -30,10 +34,11 @@ This wiki is written in [markdown](https://guides.github.com/features/mastering-
               d[key] += 1 
               print 'Dictionary value after incrementing by one is:',d[key]
       ```  
-* If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Special Topics](home#special-topics), etc., make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/Discovery/wiki/_Sidebar/_edit): this is **does not** happen automatically.
-*  If something deserves to be mentioned in multiple pages, give it a home, and then point to it from other pages via [links](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links). Avoid duplication. 
+  * Use [block-quotes](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#blockquotes) to indicate interesting asides or tips such as:
+    > **Tip:** Block-quotes can highlight something
+    > that would appear better outside the normal flow of your text.
+* If you edit the [home](home) page, particularly links in [Main Topics](home#main-topics), [Lab-Specific Topics](home#lab-specific-topics), etc., make sure to reflect these changes also in the [sidebar](https://github.com/neu-spiral/SPIRAL-Handbook/wiki/_Sidebar/_edit): this is **does not** happen automatically.
+*  If something deserves to be mentioned in multiple pages, give it a home, and then point to it from other pages via [links](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links). Avoid duplication. For example, the [S Drive](computing-resources#s-drive) is mentioned in multiple pages [Getting Started](getting-started), [Writing Papers](writing-papers), but it is described in detail only in [Computing Resources](computing-resources). 
 * Finally, be concise, but write proper English sentences, with proper punctuation, syntax, etc.
 
-> **Tip.** To see an example of how to create headers, lists, references, etc., just click on `edit` on this 
-> or any page on this wiki, and inspect its markdown code.
 
