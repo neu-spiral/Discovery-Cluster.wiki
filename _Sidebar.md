@@ -19,5 +19,6 @@
 * [Running MPI](mpi)
 * [Running CUDA](cuda)
 * [Running Keras](keras)
+* [Running Pyro](pyro)
 
 
