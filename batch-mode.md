@@ -34,11 +34,7 @@ Lines in this script preceded by `#SBATCH` should be used to select certain opti
 ```
 More options can be found by typing `man sbatch`. 
 
-The sbatch script **must** load any modules it needs; your .bashrc is not automatically loaded when running this file. For example, to run a python command in the sbatch file, you need to add 
-```
-module load python-2.7.5
-```
-inside your sbatch script. Finally, the job (or jobs, if there are many jobs to be executed) can be listed at the end of the script, preceded by `srun`. For example, to run a python program called `my_program.py` you need to add:
+Finally, the job (or jobs, if there are many jobs to be executed) can be listed at the end of the script, preceded by `srun`. For example, to run a python program called `my_program.py` you need to add:
 ```
 srun python my_program.py
 ```
