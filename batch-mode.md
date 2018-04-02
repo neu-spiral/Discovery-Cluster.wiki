@@ -74,6 +74,11 @@ scancel jobid
 ```
 where `jobid` is its id.
 
+To reschedule a job "re-queued in held state:"
+```
+scontrol release <jobid>
+```
+
 >
 **Tip**: On most partitions, jobs submitted have a time limit of 24 hours. 
 >
