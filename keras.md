@@ -29,9 +29,13 @@ conda install cudnn=5.1
 After cuda related packages finish installation, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
 ```
 conda install tensorflow-gpu=1.0.1
+conda install numpy scipy
+conda install scikit-learn
+conda install pillow
+conda install h5py
 conda install keras-gpu
 ```
-You can use `conda install` to install the packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
+You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
 
 To verify you can run jobs on GPU, please reserve and log in to a GPU node (par-gpu or par-gpu-2), and type the following command:
 ```
