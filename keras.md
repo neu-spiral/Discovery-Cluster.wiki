@@ -53,13 +53,6 @@ I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library
 ``` 
 
 ## Using Keras
-First of all, you should set the backend of keras as tensorflow. Login to Discovery Cluster and open keras.json file by typing:
-```
-vim .keras/keras.json
-```
-To edit this file, press `i`. Then, set `"backend" = "tensorflow"`. You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
-To save and quit the json file: press Esc, type `:wq!` and press Enter.
-
 To test if the installation went correctly, please run the following test code. First, reserve a compute node as described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/interactive-mode). After you connect to the compute node, type:
 ```
 python
@@ -73,6 +66,14 @@ The output should be:
 ```
 tensorflow
 ```
+
+To change and set the backend of keras as tensorflow, login to Discovery Cluster and open keras.json file by typing:
+```
+vim .keras/keras.json
+```
+To edit this file, press `i`. Then, set `"backend" = "tensorflow"`. You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
+To save and quit the json file: press Esc, type `:wq!` and press Enter.
+
 If you are using Keras for the first time, [this tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/) implements and tests a simple neural network and may be a good reference for starters.
 
 If you want to run your keras model over multiple cores, you can submit your job in [batch mode](https://github.com/neu-spiral/Discovery-Cluster/wiki/batch-mode) and specify the number of cores as explained there.
