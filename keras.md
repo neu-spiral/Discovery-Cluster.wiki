@@ -22,7 +22,7 @@ You can install miniconda by typing:
 
 `Optional:` We advise you to install the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
 ```
-conda create --name myenv
+conda create --name myenv python=2.7
 ```
 by replacing `myenv` with the environment name you desire. After the installation completes, type
 ```
