@@ -28,7 +28,7 @@ by replacing `myenv` with the environment name you desire. After the installatio
 ```
 source activate myenv
 ```
-to activate the environment you created and install the following packages into this environment.
+to activate the environment you created and install the following packages into this environment.`End Optional:`
 
 You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
 ```
