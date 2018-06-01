@@ -30,7 +30,7 @@ source activate myenv
 ```
 to activate the environment you created and install the following packages into this environment.`End Optional`
 
-You can only install packages on gateways, so make sure you are not connected to a compute node before installation (please remember not to run jobs on the gateways!!!). You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
+You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
 ```
 conda install cudatoolkit=7.5
 conda install cudnn=5.1
@@ -39,7 +39,7 @@ conda install cudnn=5.1
 After cuda related packages finish installation, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
 ```
 conda install tensorflow-gpu=1.0.1
-conda install numpy scipy
+conda install scipy
 conda install scikit-learn
 conda install pillow
 conda install h5py
@@ -76,13 +76,6 @@ The output should be:
 ```
 tensorflow
 ```
-
-To change and set the backend of keras as tensorflow, login to Discovery Cluster and open keras.json file by typing:
-```
-vim .keras/keras.json
-```
-To edit this file, press `i`. Then, set `"backend" = "tensorflow"`. You can find the details about other variables in this file [here](http://faroit.github.io/keras-docs/1.2.0/backend/#kerasjson-details).
-To save and quit the json file: press Esc, type `:wq!` and press Enter.
 
 If you are using Keras for the first time, [this tutorial](https://machinelearningmastery.com/tutorial-first-neural-network-python-keras/) implements and tests a simple neural network and may be a good reference for starters.
 
