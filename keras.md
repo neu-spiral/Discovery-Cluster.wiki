@@ -20,6 +20,16 @@ You can install miniconda by typing:
 ./Miniconda2-latest-Linux-x86_64.sh
 ```
 
+`Optional:` We advise you to install the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
+```
+conda create --name myenv
+```
+by replacing `myenv` with the environment name you desire. After the installation completes, type
+```
+source activate myenv
+```
+to activate the environment you created and install the following packages into this environment.
+
 You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
 ```
 conda install cudatoolkit=7.5
