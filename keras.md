@@ -30,7 +30,7 @@ source activate myenv
 ```
 to activate the environment you created and install the following packages into this environment.`End Optional`
 
-You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
+You can only install packages on gateways, so make sure you are not connected to a compute node before installation (please remember not to run jobs on the gateways!!!). You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
 ```
 conda install cudatoolkit=7.5
 conda install cudnn=5.1
@@ -45,14 +45,14 @@ conda install pillow
 conda install h5py
 conda install keras-gpu
 ```
-You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`. Note that you can only install packages on gateways. But please remember not to run jobs on the gateways!!!
+You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`.
 
 To verify you can run jobs on GPU, please reserve and log in to a GPU node (par-gpu or par-gpu-2), and type the following command:
 ```
 python
 import tensorflow as tf
 ```
-If you observed the following libraries are successfully opened, then you can running jobs using GPU.
+If you observed the following, libraries are successfully opened, then you can running jobs using GPU.
 ```
 I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcublas.so.7.5 locally
 I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcudnn.so.5 locally
