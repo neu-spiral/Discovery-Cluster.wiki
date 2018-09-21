@@ -38,7 +38,7 @@ Check systems for availability by using the sinfo command:
 `sinfo` or
 `sinfo | grep idle | grep gpu` # To identify gpu compute nodes that are available
  
-Allocate an interactive node by using the following command. Only use the **par-gpu **or **par-gpu-2** partitions for CUDA runs:
+Allocate an interactive node by using the following command. Only use the **gpu ** partition for CUDA runs:
 ```
 salloc -N 1 --exclusive -p <partition name>
 ```
@@ -51,7 +51,11 @@ If you follow these steps correctly, you are now connected to a compute node wit
 ```
 nvidia-smi
 ```
- 
+If you are running your code in [batch](batch-mode) mode, make sure you have the following lines in your .bash file:
+```
+#SBATCH --partition=gpu
+#SBATCH --gres=gpu:1
+```
 ## Compiling the code
 The example code can be found in the directory
 ```
