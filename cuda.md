@@ -38,7 +38,7 @@ Check systems for availability by using the sinfo command:
 `sinfo` or
 `sinfo | grep idle | grep gpu` # To identify gpu compute nodes that are available
  
-Allocate an interactive node by using the following command. Only use the **gpu ** partition for CUDA runs:
+Allocate an interactive node by using the following command. Only use the **gpu** partition for CUDA runs:
 ```
 salloc -N 1 --exclusive -p <partition name>
 ```
