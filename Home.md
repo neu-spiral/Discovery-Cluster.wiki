@@ -1,8 +1,7 @@
 
 > **UNTIL FURTHER NOTICE THIS WIKI IS TO BE CONSIDERED OUTDATED**
 > **BECAUSE WE MOVED TO A NEW CLUSTER CONFIGURATION**
-> **PLEASE CONSULT [THIS GUIDE]
-(https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)**
+> **PLEASE CONSULT [THIS GUIDE](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)**
 > **AND PROCEED WITH EXTREME CAUTION**
 
 # Discovery Cluster
