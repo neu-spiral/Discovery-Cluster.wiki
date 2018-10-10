@@ -1,3 +1,9 @@
+# DISCLAIMER
+
+**_ UNTIL FURTHER NOTICE THIS WIKI IS OUTDATED BECAUSE WE MOVED TO A NEW CLUSTER CONFIGURATION _**
+**_ PLEASE CONSULT [THIS GUIDE](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing) _**
+**_ AND PROCEED WITH CAUTION _**
+
 # Discovery Cluster
 
 * [Overview](#overview)
