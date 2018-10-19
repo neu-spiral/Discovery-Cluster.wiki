@@ -3,7 +3,7 @@
 * [Installation](#installation)
 * [Using Keras](#using_Keras)
 
-On discovery cluster, you can use GPU with [tensorflow]() or [keras]() (tensorflow backend). To use either package, you need to install [tensorflow-gpu](). Currently, we are not able to use GPU with [theano]() on discovery cluster.
+On discovery cluster, you can use GPU with tensorflow or keras (tensorflow backend). To use either package, you need to install tensorflow-gpu. Currently, we are not able to use GPU with theano on discovery cluster.
 
 ## Installation
 
@@ -26,15 +26,16 @@ source activate myenv
 ```
 to activate the environment you created and install the following packages into this environment.
 
-You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to load cuda before you start installing tensorflow and keras.
+You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to load cuda before you start installing tensorflow and keras as follows:
 ```
 module load cuda/9.2
 ```
 
-Then, you can install tensorflow-gpu, please type:
+Then, you can install tensorflow-gpu by typing:
 ```
 pip install tensorflow-gpu
 ```
+This takes care of installing tensorflow-gpu, keras-gpu, as well as other dependent packages.
 You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`.
 
 To verify you can run jobs on GPU, please reserve and log in to a GPU node (gpu), and type the following command:
@@ -42,15 +43,7 @@ To verify you can run jobs on GPU, please reserve and log in to a GPU node (gpu)
 python
 import tensorflow as tf
 ```
-If you observed the following, libraries are successfully opened, then you can running jobs using GPU.
-```
-I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcublas.so.7.5 locally
-I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcudnn.so.5 locally
-I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcufft.so.7.5 locally
-I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcuda.so.1 locally
-I tensorflow/stream_executor/dso_loader.cc:135] successfully opened CUDA library libcurand.so.7.5 locally
->>> 
-``` 
+Make sure you do not observe an error before you move on.
 
 ## Using Keras
 To test if the installation went correctly, please run the following test code. First, reserve a compute node as described [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/interactive-mode). After you connect to the compute node, type:
@@ -59,12 +52,12 @@ python
 ```
 to launch the python interpreter. Then, run the following test file:
 ```
-from keras import backend
-print(backend._BACKEND)
+from tensorflow import keras
+print(keras.__version__)
 ```
-The output should be:
+The output should be something like:
 ```
-tensorflow
+2.1.4-tf
 ```
 
 If you are using Keras for the first time, [this tutorial](http://adventuresinmachinelearning.com/keras-tutorial-cnn-11-lines/) implements and tests a simple neural network and may be a good reference for starters.
