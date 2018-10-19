@@ -3,7 +3,7 @@
 * [Installation](#installation)
 * [Using Keras](#using_Keras)
 
-On discovery cluster, you can use GPU with [tensorflow](https://www.tensorflow.org/) or [keras](https://keras.io/) (tensorflow backend). To use either package, you need to install [tensorflow-gpu (version 1.0.1)](https://www.tensorflow.org/). Currently, we are not able to use GPU with [theano](http://deeplearning.net/software/theano/) on discovery cluster.
+On discovery cluster, you can use GPU with [tensorflow]() or [keras]() (tensorflow backend). To use either package, you need to install [tensorflow-gpu](). Currently, we are not able to use GPU with [theano]() on discovery cluster.
 
 ## Installation
 
