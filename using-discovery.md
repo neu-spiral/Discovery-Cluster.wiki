@@ -55,7 +55,7 @@ A few useful commands:
 * `sstat`: Report accounting information about currently running jobs and job steps
 (more detailed than sacct)
 * `sreport`: Report resources usage by cluster, partition, user, account, etc.
-* `srun`: If you would prefer to work interactively on a node, you may launch and interactive session with srun
+* `srun`: If you would prefer to work interactively on a node, you may launch and interactive session with srun.
 * `sview`: Show graphic indicating cluster usage/reservations etc. (requires X11 forwarding).
 
 
@@ -73,7 +73,7 @@ Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage gui
 
 ### Q: What are `salloc`,`srun`, and `sbatch`, and how do they interact with each other?
 
-A:  In a nutshell, `sbatch` and `salloc` allocate resources to the job, while `srun` launches parallel tasks across those resources.  When invoked within a job allocation, `srun` will launch parallel tasks across some or all of the allocated resources.  In that case, `srun` inherits by default the pertinent options of the `sbatch` or `salloc` which it runs under.  You can then (usually) provide `srun` different options which will override what it receives by default.  Each invocation of `srun` within a job is known as a job step.
+A: First, you should not use `salloc` anymore. For users of old discovery, `srun` calls `salloc` to allocate a node, and `ssh`s into it, so you should use `srun`. In a nutshell, `sbatch` allocates resources to the job, while `srun` launches parallel tasks across those resources.  When invoked within a job allocation, `srun` will launch parallel tasks across some or all of the allocated resources.  In that case, `srun` inherits by default the pertinent options of the `sbatch` which it runs under.  You can then (usually) provide `srun` different options which will override what it receives by default.  Each invocation of `srun` within a job is known as a job step.
 
 `srun` can also be invoked outside of a job allocation.  In that case, `srun` requests resources, and when those resources are granted, launches tasks across those resources as a single job and job step. [(source)](https://groups.google.com/forum/#!msg/slurm-devel/wKaUEOzuQq4/oTTjHPWiybgJ)
 
@@ -105,7 +105,7 @@ A:  All the parameters  such as `--ntasks`, `--nodes`, `--cpus-per-task`, `--nta
 
 ### Q: How do `sbatch` and `srun` interact with each other, and what is the "canonical" use case for each?
 
-A:  You typically use `sbatch` to submit a job and `srun` in the submission script to create job steps as SLURM calls them. `srun` is used to launch the processes. If your program is a parallel MPI program,  `srun` takes care of creating all the MPI processes. If not, `srun` will run your program as many times as specified by the `--ntasks` option. There are many use cases depending on whether your program is paralleled or not, has a long running time or not, is composed of a single executable or not, etc. Unless otherwise specified, `srun` inherits by default the pertinent options of the `sbatch` or `salloc` which it runs under. [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters)
+A:  You typically use `sbatch` to submit a job and `srun` in the submission script to create job steps as SLURM calls them. `srun` is used to launch the processes. If your program is a parallel MPI program,  `srun` takes care of creating all the MPI processes. If not, `srun` will run your program as many times as specified by the `--ntasks` option. There are many use cases depending on whether your program is paralleled or not, has a long running time or not, is composed of a single executable or not, etc. Unless otherwise specified, `srun` inherits by default the pertinent options of the `sbatch` which it runs under. [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters)
 
 ### Q: Would I ever use `srun` by itself?
 
