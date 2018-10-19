@@ -71,3 +71,11 @@ Once you are done, you can  exit by typing  `exit` or pressing `Ctr-D`. After ex
 > default `.bashrc` file, provided [here](bashrc-spark-localmode). Installing this file will allow you to call these 
 > commands faster (e.g., `scancel` is the same as `sc`).
 
+## Additional Options
+
+Use the `--nodes 1 --exclusive` option if you want to reserve an entire machine interactively. 
+```
+srun --pty --export=ALL --partition general --nodes 1 --exclusive --mem=10Gb --time=00:30:00 /bin/bash
+
+```
+** You should avoid doing this. ** If you intend to use all CPUs in a node, you are probably trying to do something that is better done in [batch-mode](batch-mode).
