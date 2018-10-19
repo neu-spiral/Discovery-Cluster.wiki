@@ -28,18 +28,15 @@ Lines in this script preceded by `#SBATCH` should be used to select certain opti
 #SBATCH --nodes=5                                 (reserves 5 machines)
 #SBATCH --tasks-per-node=2                        (sets 2 tasks for each machine)
 #SBATCH --cpus-per-task=1                         (sets 1 core for each task)
-#SBATCH -w   compute-0-033                        (reserves a specific machine)
 #SBATCH --mem=100Gb                               (reserves 100 GB memory)
 #SBATCH --partition=my_partition                  (requests that the job is executed in partition my partition)
-#SBATCH -time=4:00:00                             (reserves machines/cores for 4 hours.)
+#SBATCH --time=4:00:00                             (reserves machines/cores for 4 hours.)
 #SBATCH --output=my_nice_job.%j.out               (sets the standard output to be stored in file my_nice_job.%j.out, where %j is the job id)
 #SBATCH --error=my_nice_job.%j.err                (sets the standard error to be stored in file my_nice_job.%j.err, where %j is the job id)
 #SBATCH --exclude=c0100                           (excluding node c0100)
 #SBATCH --gres=gpu:1                              (reserves 1 gpu per machine)
 #SBATCH --constraint=“E5-2690v3@2.60GHz”          (only consider reserving the machines that has Intel E5-2690v3 chip)
-#SBATCH --nodelist=c0[100-200]                    (only consider reserving the mahcines c0100-c0200)
-
-
+#SBATCH --nodelist=c0[100-200]                    (only consider reserving the machines c0100-c0200)
 ```
 More options can be found by typing `man sbatch`. 
 
@@ -55,16 +52,16 @@ Once you have created your script, you can run it by calling
 sbatch myscript
 ```
 
-This submits your script to the default partition (or the partition specified in the script through an `#SBATCH -p` setting. Any parameter that can be set inside the script can also be set by passing it directly to `sbatch`. For example:
+This submits your script to the default partition (or the partition specified in the script through an `#SBATCH --partition` setting. Any parameter that can be set inside the script can also be set by passing it directly to `sbatch`. For example:
 
 ```
-sbatch -p ser-par-10g-3 -w compute-0-097 -n 1 myscript
+sbatch --partition=general  --nodelist=c0100 --cpus-per-task=1 myscript
 ```   
-executes the script on compute-0-097, reserving only one core, while 
+executes the script on c0100, reserving only one core, while 
 ```
-sbatch -p ser-par-10g-3 -w compute-0-097 --exclusive myscript
+sbatch --partition=general --nodelist=c0100 --exclusive myscript
 ```  
-reserves the node for exclusive use (no other job can be submitted in the same time at compute-0-097).
+reserves the node for exclusive use (no other job can be submitted in the same time at c0100).
 
 > 
 **Tip**: The examples above illustrate that options specified in an sbatch script can also be passed outside the script when calling `sbatch`.  If you expect that all executions of the script will use the  same parameter (e.g., partition, name, number of cores etc), write these directly in the script. If you expect these to vary from one execution to the next, leave 
@@ -87,10 +84,16 @@ To reschedule a job "re-queued in held state:"
 ```
 scontrol release <jobid>
 ```
+To monitor the computational efficiency of your job, you can run:
+```
+seff <job id>
+```
 
 >
 **Tip**: On most partitions, jobs submitted have a time limit of 24 hours. 
 >
+
+
 
 
 
