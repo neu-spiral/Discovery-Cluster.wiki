@@ -35,29 +35,29 @@ The text below describes how to configure your environment in Discovery to launc
 
 To be able to launch a standalone cluster on Discovery, you fist need to complete the following preparation steps. It is best to do all three from an [interactive node](interactive-mode) (i.e., after reserving a machine and logging into it), rather than from a gateway. Make sure that you have followed these steps below before you attempt to launch a cluster.
 
-### Create a personal folder under your username in `/gss_gpfs_scratch`.
+### Create a personal folder under your username in `/scratch`.
 
-The first step is to create an empty folder named the same way as your username in `/gss_gpfs_scratch`. You can do so by typing:
+The first step is to create an empty folder named the same way as your username in `/scratch`. You can do so by typing:
 ```
-mkdir /gss_gpfs_scratch/$USER
+mkdir /scratch/$USER
 ```
 on the command prompt. To confirm that this worked, type
 ```
-ls /gss_gpfs_scratch/
+ls /scratch/
 ```
 You should see a list of folders, including one named after you.
 
 ### Copy configuration files and scripts
 
-The second step is to copy the configuration files from '/gss_gpfs_scratch/spark' to your newly created directory. You can do this by typing
+The second step is to copy the configuration files from '/scratch/spark_v2' to your newly created directory. You can do this by typing
 ```
- cp -r /gss_gpfs_scratch/spark /gss_gpfs_scratch/$USER
+ cp -r /scratch/spark_v2 /scratch/$USER
 ```
 on the command prompt. To confirm that this worked, type 
 ```
-ls /gss_gpfs_scratch/$USER
+ls /scratch/$USER
 ```
-You should see a directory called `spark`.
+You should see a directory called `spark_v2`.
 
 ### Modify your `.bashrc` file
 
@@ -65,7 +65,7 @@ After your have completed the above two steps, you need to modify your `.bashrc`
 * Make sure your `.bashrc` file contains all the commands necessary to run spark in local mode: the corresponding `.bashrc` file can be found [here](https://gitlab.com/DNAL/Computing-Resources/wikis/bashrc-spark-localmode)
 * Uncomment the following line in this example `.bashrc` file, right below the line `source spark-config.sh`:
 ```
-source /gss_gpfs_scratch/$USER/spark/conf/spark-env.sh
+source /scratch/$USER/spark/conf/spark-env.sh
 ``` 
 
 
