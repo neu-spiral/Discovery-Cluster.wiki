@@ -3,6 +3,7 @@
 * [Getting an Account](#getting-an-account)
 * [Connecting Remotely](#connecting-remotely)
 * [Operating System](#operating-system)
+* [Using Scratch](#using-scratch)
 * [Transferring Files](#transferring-files)
 * [Mailing Lists](#mailing-lists)
 
