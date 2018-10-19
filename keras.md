@@ -39,7 +39,7 @@ This takes care of installing tensorflow-gpu, keras-gpu, as well as other depend
 You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`.
 
 To verify you can run jobs on GPU, please reserve and log in to a GPU node (gpu), and type the following command:
-```
+```python
 python
 import tensorflow as tf
 ```
