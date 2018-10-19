@@ -1,7 +1,11 @@
 # Getting Help
 
-* Self-Serve Portal 
-
+* [Self-Serve Portal](#self-serve-portal) 
+* [Online Guide](#online-guide)
+* [Man Pages](#man-pages)
+* [In Person Consultation](#in-person-consultation)
+* [Training Workshops](#training-workshops)
+* [Discuss With Other Users](#discuss-with-other-users)
 
 ## Self-Serve Portal
 As of September 2018, there is a Self-Service portal available to file Research-Computing-Specific help requests. Since this will be a trackable system, it is the preferred mechanism for obtaining RC assistance.  You may file a ticket at : https://northeastern.service-now.com/research
@@ -14,7 +18,7 @@ As of September 2018, there is a Self-Service portal available to file Research-
 
 For more complete listings of options, check the man pages (e.g. issue “man sbatch” on the command line)
 
-## In-person consultation
+## In-Person Consultation
 
 You can always stop by the RC office in 2 Ell Hall to discuss issues you may be having, or to elicit advice.
 
