@@ -7,20 +7,16 @@ On discovery cluster, you can use GPU with [tensorflow]() or [keras]() (tensorfl
 
 ## Installation
 
-Please download linux version miniconda installer from [here](https://conda.io/miniconda.html), and upload the installer to discovery cluster.
-
-Log in to discovery cluster, and change the current directory to the folder containing miniconda installer that you upload to.
-
-To make the installer executable, type:
+You should first install the Anaconda module, with the version you want to use. You can see available Anaconda modules by typing:
 ```
-chmod +x Miniconda2-latest-Linux-x86_64.sh
+module avail
 ```
-You can install miniconda by typing:
+You can install Anaconda2/2.7 by typing:
 ```
-./Miniconda2-latest-Linux-x86_64.sh
+module load anaconda2/2.7
 ```
 
-`Optional:` We advise you to install the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
+We advise you to install the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
 ```
 conda create --name myenv python=2.7
 ```
