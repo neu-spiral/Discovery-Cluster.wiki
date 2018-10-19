@@ -38,7 +38,16 @@ The operating system on the cluster is Linux. If you are unfamiliar with Unix-li
 ## Transferring Files
 To transfer files to and from the cluster you can use `scp` or `rsync`. Type `man scp` and `man rsync` for command usage. 
 
-A few useful links on transferring files:
+Use `xfer.discovery.neu.edu` as the destination machine for copying files. For example to copy a file called `testfile` to your `scratch` directory, type:
+```
+scp testfile <username>@xfer.discovery.neu.edu:/scratch/<username> 
+```
+To synch a local directory with a remote copy on discovery, type:
+```
+rsync -auv <local directory> <username>@xfer.discovery.neu.edu:<remote directory>
+```
+
+A few useful links on tools for transferring files:
 * [SCP](http://www.hypexr.org/linux_scp_help.php) examples, [SCP](https://en.wikipedia.org/wiki/Secure_copy) and [RSYNC](https://en.wikipedia.org/wiki/Rsync) overview.
 * [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) is also an alternative. Most ssh clients, including [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/) come with some version of SFTP or SCP, with a graphical interface included. An SFTP graphical interface is also included in some IDEs, like [PyCharm](python#editing-files-remotely-using-pycharm).
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
