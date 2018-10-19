@@ -58,7 +58,7 @@ This indicates that the machine allocated to you is `c0139`, which is indeed one
 Once you are done, you can  exit by typing  `exit` or pressing `Ctr-D`. After exiting you should no longer see the allocated bash job when you type `squeue`, and your prompt should revert to something like:
 
 ```
-username@login-01 ~]
+[username@login-01 ~]
 ```
 
 
