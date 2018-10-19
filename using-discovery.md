@@ -6,12 +6,14 @@
 
 ## Software Modules
 
-Software on the Discovery cluster comes in modules. For example, to use the python module you can execute: 
-
+Software on the Discovery cluster comes in modules. To load a module and use the executables, please execute:
 ```
-module load python-2.7.5 
+module load <module name>
 ```
-
+For example, to use the python 2.7 module you can execute: 
+```
+module load python/2.7.15
+```
 and python will be available from the command prompt. To see all modules available, type: 
 
 ```
