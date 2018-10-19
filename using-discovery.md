@@ -48,7 +48,6 @@ Each of these are described in detail in the above links. In [interactive-mode](
 
 A few useful commands:
 * `sinfo`: shows the partitions in the cluster and their usage. This is particularly useful to find compute nodes that are idle, and can therefore be used to run your jobs.
-* `salloc`: allocates a machine to run jobs in interactive mode, described in detail [here](interactive-mode).
 * `sbatch`: runs a slurm script in [batch mode](batch-mode).
 * `scancel`: kills running jobs.
 * `squeue`: shows all jobs running in the cluster. 
@@ -56,6 +55,7 @@ A few useful commands:
 * `sstat`: Report accounting information about currently running jobs and job steps
 (more detailed than sacct)
 * `sreport`: Report resources usage by cluster, partition, user, account, etc.
+* `srun`: If you would prefer to work interactively on a node, you may launch and interactive session with srun
 * `sview`: Show graphic indicating cluster usage/reservations etc. (requires X11 forwarding).
 
 
