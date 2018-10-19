@@ -51,7 +51,7 @@ To test if the installation went correctly, please run the following test code. 
 python
 ```
 to launch the python interpreter. Then, run the following test file:
-```
+```python
 from tensorflow import keras
 print(keras.__version__)
 ```
