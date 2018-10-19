@@ -49,15 +49,15 @@ You should see a list of folders, including one named after you.
 
 ### Copy configuration files and scripts
 
-The second step is to copy the configuration files from '/scratch/spark_v2' to your newly created directory. You can do this by typing
+The second step is to copy the configuration files from '/scratch/spark' to your newly created directory. You can do this by typing
 ```
- cp -r /scratch/spark_v2 /scratch/$USER
+ cp -r /scratch/spark /scratch/$USER
 ```
 on the command prompt. To confirm that this worked, type 
 ```
 ls /scratch/$USER
 ```
-You should see a directory called `spark_v2`.
+You should see a directory called `spark`.
 
 ### Modify your `.bashrc` file
 
