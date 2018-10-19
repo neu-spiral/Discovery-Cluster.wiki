@@ -7,7 +7,7 @@
 
 ## Home directories 
 
- Home directories under `/home/` are backed up, so that their contents can be recovered in case of hardware failure. On account of this, they are (a) slow to access and (b) their use is limited to a quota 20GBytes per user. If you are running jobs with heavy disk I/O, you may experience delays or even failures when reading and writing to your home directories. 
+Each account is associated with a `/home` directory. The home directories are intended for storing executables and small persistent files (e.g. general config files, source code, etc). These directories under `/home/` are backed up, so that their contents can be recovered in case of hardware failure. On account of this, they are (a) slow to access and (b) their use is limited to a quota 100Gb per user. NEVER launch a job from your /home directory. In accordance with cluster policies, jobs launched from /home will be terminated without notice.
 
 ## Scratch
 For very large files, but also when running jobs with heavy disk I/O,  a better alternative to home directories is to use the `/gss_gpfs_scratch/` directory: this is globally accessible from all machines, does not have a quota limit, and is much faster than home directories. It is less likely to suffer from failures on delays if you are running jobs with high disk I/O. To use this, create a folder under  `/gss_gpfs_scratch/` named after your user name (`$USER`), and direct the output of your programs to this directory. This is also a good location to store large datasets that do not fit in your home directory.
