@@ -6,18 +6,18 @@
 * [Additional Resources](#additional-resources)
 
 ## Including the Python Module
-To load the python [module](using-discovery#software-modules) for python 2.7.5, type 
+To load the python [module](using-discovery#software-modules) for python 2.7.15, type 
 ``` 
-module load python-2.7.5
+module load python/2.7.15
 ```
 You can find all the available modules by typing:
 ```
 module avail
 ```
-For example, beyond 2.7.5, other available python variants are:
+For example, beyond 2.7.15, other available python variants are:
 ```
-python-3.3.2
-python-3.5.2
+python/3.6.6
+python/3.7.0
 ``` 
 You can also add the appropriate module load command in your [bashrc](Bashrc-spark-localmode) file.
 
