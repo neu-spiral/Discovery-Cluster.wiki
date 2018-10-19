@@ -1,8 +1,7 @@
 
-> **UNTIL FURTHER NOTICE THIS WIKI IS TO BE CONSIDERED OUTDATED**
-> **BECAUSE WE MOVED TO A NEW CLUSTER CONFIGURATION**
-> **PLEASE CONSULT [THIS GUIDE](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)**
-> **AND PROCEED WITH EXTREME CAUTION**
+> ** This is an unofficial wiki maintained by Discovery users **
+> ** Please consult [this guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)**
+> **as well as the [Research Computing](https://its.northeastern.edu/researchcomputing/) website for up-to-date.**
 
 # Discovery Cluster
 
@@ -14,7 +13,7 @@
 ## Overview
 
 
-The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](http://nuweb12.neu.edu/rc/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. 
+The Discovery Cluster is a cluster of machines managed by the [NEU Information Technology Services](https://its.northeastern.edu/researchcomputing/). The cluster is physically located at the Massachusetts Green High Performance Computing Center ([MGHPCC](http://www.mghpcc.org/)), a state-of-the art computing facility in Holyoke, MA. 
 
 This wiki provides useful information on how to use the cluster. Use the links below or the menu on the right to navigate it.
 
