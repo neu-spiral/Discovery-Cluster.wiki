@@ -36,8 +36,6 @@ This wiki provides useful information on how to use the cluster. Use the links b
 
 * [Running Python](python) 
 * [Running Spark](spark) 
-* [Running MPI](mpi)
-* [Running CUDA](cuda)
 * [Running Keras](keras)
 * [Running Pyro](pyro)
 
