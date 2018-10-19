@@ -9,6 +9,7 @@
 * [Disk Storage](disks)
 * [VPN Access](vpn)
 * [Best Practices](best-practices)
+* [Getting Help](getting-help)
 * [Additional Resources](additional-resources)
 * [How To Edit This Wiki](edit)
 
