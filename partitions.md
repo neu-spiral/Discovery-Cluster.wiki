@@ -5,16 +5,24 @@
 
 ## General Purpose Partitions
 
-Information on Discovery Cluster partitions can be found [here](http://www.northestern.edu/rc/?page_id=14). Current usage and node availability can be displayed by typing `sinfo`. A summary of a few commonly used partitions is below:
+Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`. We can find the name range in the Nodelist. A summary of a few commonly used partitions is below:
 
 
 
-|  **Partition Name**          |   **Machines** |  **Name Range**   |  **IP Range**  | **CPUs per Machine** |  **RAM**  | **CPU** |  
-| :------ | :------: | :--------: | :------:|:---:|:---:|:------|
-| *ser-par-10g* | 59|`compute-0-001` to `compute-0-003` and `compute-0-008` to `compute-0-063` | 10.100.8.41-10.100.8.43 and 10.100.8.48-10.100.8.103|? | 128GB |?|
-|  *ser-par-10g-2* |  29 | `compute-0-066` to `compute-0-095`| 10.100.8.234-10.100.9.29 | 40| 64GB| Intel Xeon CPU E5-2680 2.8GHz|
-| *ser-par-10g-3*|48| `compute-0-096` to `compute-0-143`|10.100.9.53-10.100.9.100|40|128GB|Intel Xeon CPU E5-2680 2.8GHz|
-| *ser-par-10g-4*|184| `compute-0-144` to `compute-0-327`|10.100.10.47-10.100.10.230|48|128GB|Intel Xeon CPU E5-2690 v3 2.6GHz|
+|  **Partition Name**          |   **Old Name** | 
+| :------ | :------: | 
+| *general* | ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
+
+Current Node Configurations Available:
+
+|  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** |  
+| :------ | :------: | :--------: |:------|
+| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|
+| *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|
+| *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|
+
+
+
 
 ## Dedicated Access Partitions
 
