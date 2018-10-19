@@ -15,10 +15,10 @@ To get an account on the discovery cluster, you need to fill out the form provid
 Once you have gotten an account, you can connect to the discovery cluster using `ssh` from a Linux-like environment, e.g., by executing the command: 
 
 ```
-ssh myNEUid@discovery2.neu.edu 
+ssh -X myNEUid@login.discovery.neu.edu
 ```
 
-where `myNEUid` is your myNEU id (not your ECE id). This will connect you to gateway `discovery2`. An other gateway you can use is `discovery4`.  For more advanced login instructions see [here](http://www.northeastern.edu/rc/?page_id=75). 
+where `myNEUid` is your myNEU id (not your ECE id). For more advanced login instructions see [here](http://www.northeastern.edu/rc/?page_id=75). 
 
 The secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`.
 
@@ -48,6 +48,5 @@ A few useful links on transferring files:
 You may want to subscribe to the following mailing lists:
 * **[Discovery User Forum](https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY-USER-FORUM)**: This is a community-managed mailing list for discovery cluster users.
 * **[Discovery Mailing List](https://listserv.neu.edu/cgi-bin/wa?A0=DISCOVERY)**: This is managed by the Discovery cluster system administrators; you should be added to it by default when getting an account.
-
 
 
