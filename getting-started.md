@@ -34,6 +34,9 @@ The operating system on the cluster is Linux. If you are unfamiliar with Unix-li
 * [Linux Tutorial](https://www.tutorialspoint.com/listtutorials/linux/1): A more detailed tutorial for Linux.
 * [Code Academy: Learn the Command Line](https://www.codecademy.com/learn/learn-the-command-line)
  
+## Using Scratch
+
+Make sure that you create a [scratch directory](disks#scratch) under your name. You should be using this, rather than your home directory, as your main workspace.
 
 ## Transferring Files
 To transfer files to and from the cluster you can use `scp` or `rsync`. Type `man scp` and `man rsync` for command usage. 
