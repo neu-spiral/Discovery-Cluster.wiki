@@ -27,13 +27,16 @@ By launching a standalone cluster, you can run your jobs over multiple machines 
 
 ## Spark GUI
 
-Both local and standalone modes in spark offer a graphical user interface (GUI), from which you can monitor execution. You can see the IP address of the machine hosting the GUI (typically, the one running your client) in the initial messages shown when you execute spark. Look for the line that looks like:
-
+Both local and standalone modes in spark offer a graphical user interface (GUI), from which you can monitor execution. In order to access this GUI first you need to find the IP address of the machine in which the driver of spark application is running. Find this machine (e.g., c3096) via `squeue`, then type:
 ```
-17/10/03 13:17:32 INFO SparkUI: Started SparkUI at http://129.10.0.27:4040
+traceroute c3096
 ```
-
-Cutting and pasting the URL (here, `http://129.10.0.27:4040`) to a web browser will show you the webpage containing the GUI. You need to either be within Northeastern's network to access this. Alternatively, if you are off-campus, you can set up a [VPN](vpn) to access the webpage containing the GUI. 
+The following will be printed
+```
+traceroute to c3096 (10.99.252.65), 30 hops max, 60 byte packets
+``` 
+This means that the IP address of `c3096` machine is `10.99.252.65`. 
+Cutting and pasting the URL (here, `http://10.99.252.65:4040`) to a web browser will show you the webpage containing the GUI. You need to either be within Northeastern's network to access this. Alternatively, if you are off-campus, you can set up a [VPN](vpn) to access the webpage containing the GUI. 
 
 
 ## Additional Resources
