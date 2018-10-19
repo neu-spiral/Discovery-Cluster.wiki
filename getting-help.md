@@ -28,7 +28,7 @@ ITS/RC organizes introductory workshops for new users to Discovery.  Check the R
 
 ## Discuss with other users
 
-There is a Discovery discussion listserv open to all NU members.  You can sign up for “discovery-user-forum” at listserv.neu.edu. 
+There is a [Discovery discussion listserv open to all NU members](getting-started#mailing-lists).  You can sign up for the “discovery-user-forum” at listserv.neu.edu. 
 
 ## Email 
 
