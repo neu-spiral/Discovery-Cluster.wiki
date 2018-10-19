@@ -24,7 +24,7 @@ while the command:
 ```
 module list
 ``` 
-will show you the currently loaded modules.
+will list the modules that you have loaded.
 
 Use `module whatis <module name>` to see information about a specific module, including additional prerequisites.
 
