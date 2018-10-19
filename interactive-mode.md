@@ -1,6 +1,7 @@
 # Interactive Mode
 
-
+* [Using `srun`](#using-srun)
+* [Additional Options](#additional-options)
 
 ## Using `srun`
 If you prefer to run a job interactively, you may request a session on a compute node.  To do this, you need to 
@@ -79,3 +80,7 @@ srun --pty --export=ALL --partition general --nodes 1 --exclusive --mem=10Gb --t
 
 ```
 ** You should avoid doing this. ** If you intend to use all CPUs in a node, you are probably trying to do something that is better done in [batch-mode](batch-mode).
+
+If you wish to login to a specific node, you can use the `--nodelist` or `-w` command line argument (you still need to specify a partition when doing so).
+
+Most command line arguments used in [sbatch](batch-mode) also work on `srun` and vice-versa, so `srun` can be further customized as necessary.
