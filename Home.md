@@ -29,8 +29,8 @@ This wiki provides useful information on how to use the cluster. Use the links b
 * [Disk Storage](disks)
 * [VPN Access](vpn)
 * [Best Practices](best-practices)
-* [Additional Resources](additional-resources)
 * [Getting Help](getting-help)
+* [Additional Resources](additional-resources)
 * [How To Edit This Wiki](edit)
 
 ## Special Topics
