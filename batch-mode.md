@@ -24,13 +24,22 @@ srun (...run main job in the script)
 Lines in this script preceded by `#SBATCH` should be used to select certain options that will always be run with this script.  Examples include
 ``` bash
 #SBATCH --job-name=my_nice_job                    (sets the job name)
-#SBATCH --exclusive                                                  (reserves a machine for exclusive use)
-#SBATCH -n 3                                                                 (reserves 3 cores)
-#SBATCH -N 5                                                                (reserves 5 machines)
-#SBATCH -w   compute-0-033                                 (reserves a specific machine)
-#SBATCH -p my_partition                                        (requests that the job is executed in partition my partition)
-#SBATCH --output=my_nice_job.%j.out           (sets the standard output to be stored in file my_nice_job.%j.out, where %j is the job id)
+#SBATCH --exclusive                               (reserves a machine for exclusive use)
+#SBATCH --nodes=5                                 (reserves 5 machines)
+#SBATCH --tasks-per-node=2                        (sets 2 tasks for each machine)
+#SBATCH --cpus-per-task=1                         (sets 1 core for each task)
+#SBATCH -w   compute-0-033                        (reserves a specific machine)
+#SBATCH --mem=100Gb                               (reserves 100 GB memory)
+#SBATCH --partition=my_partition                  (requests that the job is executed in partition my partition)
+#SBATCH -time=4:00:00                             (reserves machines/cores for 4 hours.)
+#SBATCH --output=my_nice_job.%j.out               (sets the standard output to be stored in file my_nice_job.%j.out, where %j is the job id)
 #SBATCH --error=my_nice_job.%j.err                (sets the standard error to be stored in file my_nice_job.%j.err, where %j is the job id)
+#SBATCH --exclude=c0100                           (excluding node c0100)
+#SBATCH --gres=gpu:1                              (reserves 1 gpu per machine)
+#SBATCH --constraint=“E5-2690v3@2.60GHz”          (only consider reserving the machines that has Intel E5-2690v3 chip)
+#SBATCH --nodelist=c0[100-200]                    (only consider reserving the mahcines c0100-c0200)
+
+
 ```
 More options can be found by typing `man sbatch`. 
 
