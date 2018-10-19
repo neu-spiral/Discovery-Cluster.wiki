@@ -7,16 +7,16 @@ On discovery cluster, you can use GPU with [tensorflow]() or [keras]() (tensorfl
 
 ## Installation
 
-You should first install the Anaconda module, with the version you want to use. You can see available Anaconda modules by typing:
+You should first load the Anaconda module, with the version you want to use. You can see available Anaconda modules by typing:
 ```
 module avail
 ```
-You can install Anaconda2/2.7 by typing:
+You can load Anaconda2/2.7 by typing:
 ```
 module load anaconda2/2.7
 ```
 
-We advise you to install the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
+We advise you to load the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
 ```
 conda create --name myenv python=2.7
 ```
@@ -24,26 +24,20 @@ by replacing `myenv` with the environment name you desire. After the installatio
 ```
 source activate myenv
 ```
-to activate the environment you created and install the following packages into this environment.`End Optional`
+to activate the environment you created and install the following packages into this environment.
 
-You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to install cudatoolkit (version 7.5) and cudnn (version 5.1) before you start installing tensorflow and keras.
+You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to load cuda before you start installing tensorflow and keras.
 ```
-conda install cudatoolkit=7.5
-conda install cudnn=5.1
+module load cuda/9.2
 ```
 
-After cuda related packages finish installation, you can install tensorflow-gpu (version 1.0.1) and keras-gpu, please type:
+Then, you can install tensorflow-gpu, please type:
 ```
-conda install tensorflow-gpu=1.0.1
-conda install scipy
-conda install scikit-learn
-conda install pillow
-conda install h5py
-conda install keras-gpu
+pip install tensorflow-gpu
 ```
 You can use `conda install` to install other packages that you need. For example, you can install [scikit-learn](http://scikit-learn.org/stable/install.html) by typing `conda install scikit-learn`.
 
-To verify you can run jobs on GPU, please reserve and log in to a GPU node (par-gpu or par-gpu-2), and type the following command:
+To verify you can run jobs on GPU, please reserve and log in to a GPU node (gpu), and type the following command:
 ```
 python
 import tensorflow as tf
