@@ -16,8 +16,6 @@
 
 * [Running Python](python) 
 * [Running Spark](spark) 
-* [Running MPI](mpi)
-* [Running CUDA](cuda)
 * [Running Keras](keras)
 * [Running Pyro](pyro)
 
