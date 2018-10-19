@@ -1,7 +1,7 @@
 
 > This is an unofficial wiki maintained by Discovery users.
 > Please consult [this guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)
-> as well as the [Research Computing](https://its.northeastern.edu/researchcomputing/) website for up-to-date.
+> as well as the [Research Computing](https://its.northeastern.edu/researchcomputing/) website for additional information.
 
 # Discovery Cluster
 
