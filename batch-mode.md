@@ -177,7 +177,7 @@ module load python-2.7.5
 
 python main.py $1 $2 $3
 ```
-According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (ser-par-10g-4 etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
+According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (general etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
 For public node, the execution time limit is 24 hours. For the private faculty node there is no time limit. 
 
 An example python file `main.py` is:
@@ -204,6 +204,3 @@ You can submit these batch jobs by running:
 ## Additional Resources
 
 More examples can be found [here](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit#slide=id.g412dc120e5_7_12). To learn more about general bash scripts you can have a look at this [tutorial](http://www.shellscript.sh/). More on `sbatch` can be found [here](http://slurm.schedmd.com/quickstart.html).
-.
-## Links
-[Back](home) to the Discovery Cluster page
