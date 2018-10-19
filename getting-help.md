@@ -1,0 +1,31 @@
+# Getting Help
+
+* Self-Serve Portal 
+
+
+## Self-Serve Portal
+As of September 2018, there is a Self-Service portal available to file Research-Computing-Specific help requests. Since this will be a trackable system, it is the preferred mechanism for obtaining RC assistance.  You may file a ticket at : https://northeastern.service-now.com/research
+
+## Online Guide
+
+[This guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas) provides a few examples of each command.
+
+## Man Pages
+
+For more complete listings of options, check the man pages (e.g. issue “man sbatch” on the command line)
+
+## In-person consultation
+
+You can always stop by the RC office in 2 Ell Hall to discuss issues you may be having, or to elicit advice.
+
+## Training workshops
+
+ITS/RC organizes introductory workshops for new users to Discovery.  Check the RC page for upcoming events.
+
+## Discuss with other users
+
+There is a Discovery discussion listserv open to all NU members.  You can sign up for “discovery-user-forum” at listserv.neu.edu. 
+
+## Email 
+
+You may also email the RC computing staff directly at: researchcomputing@northeastern.edu
