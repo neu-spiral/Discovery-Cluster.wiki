@@ -10,7 +10,7 @@ Software on the Discovery cluster comes in modules. To load a module and use the
 ```
 module load <module name>
 ```
-For example, to use the python 2.7 module you can execute: 
+For example, to use the python 2.7 module, you can execute: 
 ```
 module load python/2.7.15
 ```
@@ -25,7 +25,7 @@ module list
 ``` 
 will show you the currently loaded modules.
 
-Use `man module`, as well as the information [here](http://www.northeastern.edu/rc/?page_id=16) to see information about specific modules.
+Use `module whatis <module name>` to see information about a specific module, including additional prerequisites.
 
 You can also install programs directly to your home directory in a gateway server (e.g., you can install your own `python` or `spark` distribution if you want). These home directories are shared with compute servers, and any software or data you have stored there will be immediately be available to an interactive job.
 
