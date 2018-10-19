@@ -30,7 +30,7 @@ Lines in this script preceded by `#SBATCH` should be used to select certain opti
 #SBATCH --cpus-per-task=1                         (sets 1 core for each task)
 #SBATCH --mem=100Gb                               (reserves 100 GB memory)
 #SBATCH --partition=my_partition                  (requests that the job is executed in partition my partition)
-#SBATCH --time=4:00:00                             (reserves machines/cores for 4 hours.)
+#SBATCH --time=4:00:00                            (reserves machines/cores for 4 hours.)
 #SBATCH --output=my_nice_job.%j.out               (sets the standard output to be stored in file my_nice_job.%j.out, where %j is the job id)
 #SBATCH --error=my_nice_job.%j.err                (sets the standard error to be stored in file my_nice_job.%j.err, where %j is the job id)
 #SBATCH --exclude=c0100                           (excluding node c0100)
@@ -101,36 +101,37 @@ seff <job id>
 
 ### Example 1 
 
-Suppose that you have written a python program called `my_program.py`that reads a text file  (say `myfile`) provided by the command line, removes all  spaces, and prints it in the standard output. Normally (e.g., in interactive mode) you would execute this as:
+Suppose that you have written a python program called `my_program.py`that reads a text file  (say `myfile`) provided by the command line, removes all spaces, and prints it in the standard output. Normally (e.g., in interactive mode) you would execute this as:
 
 ```
-python  my_program.py myfile
+srun --partition=my_partition  --mem=10Gb my_program.py myfile
  ```
 
 and the result would be printed right below.
 
-You have 100 files in a  directory called `input/`, and would like all of them to be processed  by this program *in parallel*. To do so, you can create the following script, called, e.g. `my_script` 
+You have 100 files in a  directory called `input/`, and would like all of them to be processed by this program *in parallel*. To do so, you can create the following script, called, e.g. `my_script` 
 ``` bash
 #!/bin/bash
 #SBATCH --job-name=my_script
-#SBATCH -n 1
+#SBATCH --cpus-per-task=1
+#SBATCH --mem=10Gb
 #SBATCH --output=my_script.%j.out
 #SBATCH --error=my_script.%j.err
 
 module load python-2.7.5
 
-srun python  my-program.py $1
+srun python my-program.py $1
 ```
 The `$1` above refers to the first [command line argument](http://www.shellscript.sh/variables2.html) passed to the script. Then, calling:
 ```
-sbatch -p partition my_script my_file
+sbatch --partition=my_partition my_script my_file
 ```
-will execute `my_script` over `my_file` on a machine on partition `partition`. This will occupy exactly one core (due to the `-n 1` option), and any output printed in either the standard error and standard output will be appropriately directed to the files specified in the batch comments. In particular, if the job created by this is 27773, the text without spaces will be stored in `my_script.27773.out`.
+will execute `my_script` over `my_file` on a machine on partition `my_partition`. This will occupy exactly one core (due to the `--cpus-per-task=1` option), and any output printed in either the standard error and standard output will be appropriately directed to the files specified in the batch comments. In particular, if the job created by this is 27773, the text without spaces will be stored in `my_script.27773.out`.
 
 Processing all files in directory `input` in parallel can be done by using a [bash for loop](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_01.html) as follows:
 
 ```
-for file in `ls input`; do sbatch -p partition my_script $file; done
+for file in `ls input`; do sbatch -partition=my_partition my_script $file; done
 ```
 
 ### Example 2
@@ -165,10 +166,12 @@ done
 #time you think you need: default is one day 
 #in minutes in this case, hh:mm:ss
 #SBATCH --time=24:00:00
-#number of tasks you are requesting 
-#SBATCH -n 1
+#number of cores you are requesting 
+#SBATCH --cpus-per-task=1
+#memory you are requesting
+#SBATCH --mem=10Gb
 #partition to use 
-#SBATCH --partition=ser-par-10g-4
+#SBATCH --partition=general
 
 module load python-2.7.5
 
@@ -200,7 +203,7 @@ You can submit these batch jobs by running:
 
 ## Additional Resources
 
-To learn more about general bash scripts you can have a look at this [tutorial](http://www.shellscript.sh/). More on `sbatch` can be found [here](http://slurm.schedmd.com/quickstart.html).
+More examples can be found [here](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit#slide=id.g412dc120e5_7_12). To learn more about general bash scripts you can have a look at this [tutorial](http://www.shellscript.sh/). More on `sbatch` can be found [here](http://slurm.schedmd.com/quickstart.html).
 .
 ## Links
 [Back](home) to the Discovery Cluster page
