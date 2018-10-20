@@ -12,7 +12,7 @@ As of September 2018, there is a Self-Service portal available to file Research-
 
 ## Online Guide
 
-[This guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas) provides a few examples of each command.
+[This guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas) is an informational document organized in collaboration between ITS, NU faculty and staff.
 
 ## Man Pages
 
