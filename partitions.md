@@ -36,12 +36,7 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 | | 8 | `c[3120-3127]`|ioannidis2 | 56| 500GB| Intel Xeon CPU E5-2680v4 2.8GHz|
 |  *danabrooks* |  1 | `c[4021]` |danabrooks  | 96| 256GB| Intel Xeon CPU E7-4830v3 2.8GHz |
 
-## Retrieving a Node's Hardware Configuration
 
-To get the CPU, memory, etc., configuration of a node, log in to it in [interactive mode](interactive-mode) and type:
-```
-grep Feature /shared/centos7/etc/slurm/nodes.conf 
-```
 
 ## Using Constraints
 
@@ -67,3 +62,10 @@ Appropriate constraints are listed in the tables above. Note that an alternative
 This is useful if you are trying to ensure that your experiments run on the same machine. 
 
  > **Tip.** See also `--nodelist` option for submitting jobs to multiple machines.
+
+## Retrieving a Node's Hardware Configuration
+
+To get the CPU, memory, etc., configuration of a node, log in to it in [interactive mode](interactive-mode) and type:
+```
+grep Feature /shared/centos7/etc/slurm/nodes.conf 
+```
