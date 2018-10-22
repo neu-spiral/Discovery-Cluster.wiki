@@ -2,8 +2,8 @@
 
 * [General Purpose Partitions](#general-purpose-partitions)
 * [Dedicated Access Partitions](#dedicated-access-partitions) 
-* [All Node Information](#all-node-information)
 * [Using Constraints](#using-constraints) 
+* [Retrieving a Node's Hardware Configuration](#retrieving-a-node-s-hardware-configuration)
 
 ## General Purpose Partitions
 
@@ -36,12 +36,12 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 | | 8 | `c[3120-3127]`|ioannidis2 | 56| 500GB| Intel Xeon CPU E5-2680v4 2.8GHz|
 |  *danabrooks* |  1 | `c[4021]` |danabrooks  | 96| 256GB| Intel Xeon CPU E7-4830v3 2.8GHz |
 
-## All Node Information
+## Retrieving a Node's Hardware Configuration
+
+To get the CPU, memory, etc., configuration of a node, log in to it and type:
 ```
 grep Feature /shared/centos7/etc/slurm/nodes.conf 
 ```
-  
-This command will returns all the nodes cpu information.
 
 ## Using Constraints
 
