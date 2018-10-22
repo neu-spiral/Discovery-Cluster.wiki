@@ -59,8 +59,11 @@ As another example, if you want to use nodes in the old `ioannidis1` partition, 
 #SBATCH --constraint=E5-2680v2@2.80GHz
 ```
 
-Appropriate constraints are listed in the tables above. Note that an alternative way of getting access to specific nodes is through their name range. For example, submitting a job to specific node `c3096` in the `ioannidis1` partition can be done via:
+Appropriate constraints are listed in the tables above. Note that an alternative way of getting access to specific nodes is through their name range. For example, submitting a job to specific node `c3096` in the `ioannidis1` partition (presuming `c3096` is idle) can be done via:
 ```
 #SBATCH --partition=ioannidis
 #SBATCH -w c3096
 ```
+This is useful if you are trying to ensure that your experiments run on the same machine. 
+
+ > **Tip.** See also `--nodelist` option for submitting jobs to multiple machines.
