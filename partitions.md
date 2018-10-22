@@ -38,7 +38,7 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 
 ## Retrieving a Node's Hardware Configuration
 
-To get the CPU, memory, etc., configuration of a node, log in to it and type:
+To get the CPU, memory, etc., configuration of a node, log in to it in [interactive mode](interactive-mode) and type:
 ```
 grep Feature /shared/centos7/etc/slurm/nodes.conf 
 ```
