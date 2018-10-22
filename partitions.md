@@ -3,7 +3,7 @@
 * [General Purpose Partitions](#general-purpose-partitions)
 * [Dedicated Access Partitions](#dedicated-access-partitions) 
 * [Using Constraints](#using-constraints) 
-* [Retrieving a Node's Hardware Configuration](#retrieving-a-node-s-hardware-configuration)
+* [Retrieving a Node's Hardware Configuration](#retrieving-a-nodes-hardware-configuration)
 
 ## General Purpose Partitions
 
