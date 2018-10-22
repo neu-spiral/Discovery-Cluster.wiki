@@ -3,11 +3,11 @@
 * [General Purpose Partitions](#general-purpose-partitions)
 * [Dedicated Access Partitions](#dedicated-access-partitions) 
 * [All Node Information](#all-node-information)
-* [Use Specific Nodes in Batch Mode](#use-specific-nodes-in-batch-mode) 
+* [Using Constraints](#using-constraints) 
 
 ## General Purpose Partitions
 
-Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`. We can find the name range in the Nodelist. A summary of a few commonly used partitions is below:
+Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. A summary of a few commonly used partitions is below:
 
 
 
@@ -15,7 +15,7 @@ Information on Discovery Cluster partitions can be found [here](https://its.nort
 | :------ | :------: | 
 | *general* | ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
 
-Current Node Configurations Available:
+The general queue contains several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints):
 
 |  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** |  
 | :------ | :------: | :--------: |:------|
@@ -43,12 +43,24 @@ grep Feature /shared/centos7/etc/slurm/nodes.conf
   
 This command will returns all the nodes cpu information.
 
-## Use Specific Nodes in Batch Mode
+## Using Constraints
 
-There are many different CPU configurations in a partition, The following command is an example for how to use a specific kind of nodes:
+As there are many different CPU configurations in a partition, additional arguments need to be passed to use specific machines under either `sbatch` (i.e., in [batch-mode](batch-mode)) or `srun` (i.e., in [interactive mode](#interactive-mode).
 
-If you want to use old ioannidis1 node, you can do:
+For example, to submit a job to a Dual Intel Xeon E5-2650 machine from the `general` partition, you should evoke `sbatch` with the following arguments:
+```
+#SBATCH --partition=ioannidis
+#SBATCH --constraint=E5-2650@2.00GHz
+```
+
+As another example, if you want to use nodes in the old `ioannidis1` partition, you should add the following constraints:
 ```
 #SBATCH --partition=ioannidis
 #SBATCH --constraint=E5-2680v2@2.80GHz
+```
+
+Appropriate constraints are listed in the tables above. Note that an alternative way of getting access to specific nodes is through their name range. For example, submitting jobs to the former `ioannidis1` partition can also be done via:
+```
+#SBATCH --partition=ioannidis
+#SBATCH --nodelist=c[3096-3103]
 ```
