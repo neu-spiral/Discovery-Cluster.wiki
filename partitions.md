@@ -40,7 +40,7 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 
 ## Using Constraints
 
-As there are many different CPU configurations in a partition, additional arguments need to be passed to use specific machines under either `sbatch` (i.e., in [batch-mode](batch-mode)) or `srun` (i.e., in [interactive mode](#interactive-mode).
+As there are many different CPU configurations in a partition, additional arguments need to be passed to use specific machines under either `sbatch` (i.e., in [batch-mode](batch-mode)) or `srun` (i.e., in [interactive mode](#interactive-mode)).
 
 For example, to submit a job to a Dual Intel Xeon E5-2650 machine from the `general` partition, you should evoke `sbatch` with the following arguments:
 ```
