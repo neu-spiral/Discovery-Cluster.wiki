@@ -130,7 +130,7 @@ will execute `my_script` over `my_file` on a machine on partition `my_partition`
 
 Processing all files in directory `input` in parallel can be done by using a [bash for loop](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/sect_09_01.html) as follows:
 
-```
+```bash
 for file in `ls input`; do sbatch -partition=my_partition my_script $file; done
 ```
 
