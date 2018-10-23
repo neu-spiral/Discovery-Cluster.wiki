@@ -87,7 +87,7 @@ This will launch a new master node in partition `general`. To confirm this, type
 
 |  JOBID   | PARTITION |  NAME   |    USER    |   ST   |    TIME    | NODES| NODELIST(REASON)            |
 | :------: | :------: | :------: | :-----:  |  :---: |  :---: | :---:| :---:  |
-| 843438 |general|      master | userid |  R |      3:16 |     1   |          c0072|
+| 1440338 |general|      master | userid |  R |      3:16 |     1   |          c0072|
 
 The last column indicates the compute node to which the master has been launched. To further confirm that the master is running, type:
 ```
@@ -181,8 +181,8 @@ Again, the IP address of the master can be found through traceroute; the web int
 
 To terminate a cluster, use `scancel`. In particular, in the above example, you would terminate the worker jobs first and then the master job by typing:
 ```
-scancel 843444
-scancel 843441
+scancel 1440338
+scancel 1440847
 scancel 843438
 ```
 The numbers next to the `scancel` commands are the SLURM job ids, listed in `sinfo`. It would be good to confirm on the web interface that the workers have been terminated before terminating the master.
