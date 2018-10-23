@@ -142,14 +142,14 @@ You can confirm this succeeded by typing `squeue -u $USER` as above, but also by
 ![master_with_two_workers](https://github.com/neu-spiral/Discovery-Cluster/blob/master/2workers.png)
 ---
 
-To add another 9 nodes from partition `general` you can type:
+To add another 5 nodes from partition `general` you can type:
 ```
-sbatch -N 9 -p general spark-workers.slurm spark://10.99.249.11:7077
+sbatch -N 5 -p general spark-workers.slurm spark://10.99.249.11:7077
 ```
 which will make the master interface look like this:
 
 ---
-![master_with_11_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
+![master_with_11_workers](https://github.com/neu-spiral/Discovery-Cluster/blob/master/7workers.png)
 ---
 
 
@@ -167,9 +167,9 @@ At any point in time, you should be able to see the master  and worker nodes you
 
 |  JOBID   | PARTITION |  NAME   |    USER    |   ST   |    TIME    | NODES| NODELIST(REASON)            |
 | :------: | :------: | :------: | :-----:  |  :---: |  :---: | :---:| :---:  |
-|  843444  | ser-par-1    |workers   |username  |  R     |     9:39    |   9         |  compute-0-[098,100-107]    |
-|  843441  | ser-par-1    |workers   |username  |  R     |    19:15   |  2         |   compute-0-[020-021]           |
-|  843438  | ser-par-1    |master     |username  |  R     |     37:57  |   1        |      compute-0-012                 |
+|  1441103  | general    |workers   |username  |  R     |     9:39    |   5         |  c[0181,0277-0278,0288,0318]|    
+|  1440847  | general   |workers   |username  |  R     |    19:15   |  2         |   c[0081,0220]          |
+|  1440338  | general    |master     |username  |  R     |     37:57  |   1        |      c0072                 |
 
 The row with name `master` indicates the master node, while rows with name `workers` indicate the compute nodes used as workers. The same information can be found by accessing the web interface of the master, which in this case looks like this:
 
@@ -183,7 +183,7 @@ To terminate a cluster, use `scancel`. In particular, in the above example, you 
 ```
 scancel 1440338
 scancel 1440847
-scancel 843438
+scancel 1441103
 ```
 The numbers next to the `scancel` commands are the SLURM job ids, listed in `sinfo`. It would be good to confirm on the web interface that the workers have been terminated before terminating the master.
 
