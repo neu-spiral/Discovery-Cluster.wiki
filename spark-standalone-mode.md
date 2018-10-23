@@ -28,7 +28,7 @@ The text below describes how to configure your environment in Discovery to launc
 > **Tip.** You can ssh to discovery and launch a cluster from home, but the master's graphical user interface (GUI) is only accessible when you 
 > are logged within Northeastern's university network. If you want to access the web interface from home, 
 > you can do so by connecting to NEU through a VPN. Instructions on how to do so 
->can be found [here](vpn).
+>can be found [here](wiki/vpn).
 
 
 ## Configuration
@@ -62,8 +62,8 @@ You should see a directory called `spark`.
 ### Modify your `.bashrc` file
 
 After your have completed the above two steps, you need to modify your `.bashrc` file. In particular:
-* Make sure your `.bashrc` file contains all the commands necessary to run spark in local mode: the corresponding `.bashrc` file can be found [here](https://gitlab.com/DNAL/Computing-Resources/wikis/bashrc-spark-localmode)
-* Uncomment the following line in this example `.bashrc` file, right below the line `source spark-config.sh`:
+* Make sure your `.bashrc` file contains all the commands necessary to run spark in local mode: the corresponding `.bashrc` file can be found [here](https://github.com/neu-spiral/Discovery-Cluster/wiki/bashrc-spark-localmode)
+* Uncomment the following line in this example `.bashrc` file:
 ```
 source /scratch/$USER/spark/conf/spark-env.sh
 ``` 
@@ -71,32 +71,32 @@ source /scratch/$USER/spark/conf/spark-env.sh
 
 ## Launching a Cluster
 
-Launching a cluster consists of two steps: launching a master node, and launching workers that connect to this master node. All of the instructions below should be done from an interactive node (i.e., reserve a node in [interactive mode](interactive-mode), `ssh` to it, and launch your master and workers from there).
+Launching a cluster consists of two steps: launching a master node, and launching workers that connect to this master node. 
 
 ### Launching a master node
 
-To launch a master node, go to your `spark` directory on `/gss_gpfs_scratch` :
+To launch a master node, go to your `spark` directory on `/scratch` :
 ```
-cd /gss_gpfs_scratch/$USER/spark/
+cd /scratch/$USER/spark/
 ```
 and then type the following command:
 ```
 sbatch spark-master.slurm
 ```
-This will launch a new master node in partition `ser-par-1`. To confirm this, type `squeue -u $USER`; this should show you something like:
+This will launch a new master node in partition `general`. To confirm this, type `squeue -u $USER`; this should show you something like:
 
 |  JOBID   | PARTITION |  NAME   |    USER    |   ST   |    TIME    | NODES| NODELIST(REASON)            |
 | :------: | :------: | :------: | :-----:  |  :---: |  :---: | :---:| :---:  |
-| 843438 |ser-par-1|      master | userid |  R |      3:16 |     1   |          compute-0-012|
+| 843438 |general|      master | userid |  R |      3:16 |     1   |          c0072|
 
 The last column indicates the compute node to which the master has been launched. To further confirm that the master is running, type:
 ```
-traceroute compute-0-012
+traceroute c0072
 ```
 which should show you something like:
 ```
-traceroute to compute-0-012 (10.100.8.52), 30 hops max, 60 byte packets
- 1  compute-0-012 (10.100.8.52)  0.190 ms  0.198 ms  0.186 ms
+traceroute to c0072 (10.99.249.11), 30 hops max, 60 byte packets
+1  c0072.discovery.neu.edu (10.99.249.11)  0.134 ms  0.139 ms  0.136 ms
 ```
 The parentheses next to the node name contain the node's IP address. If you within the northeastern network, you can paste the IP address (here, `10.100.8.52`) to your browser along with the port number 8080-that is, paste `10.100.8.52:8080` to the URL field of your browser, with `10.100.8.52` replaced by the IP address of the machine on which you launched the master. If you are within Northeastern's network, you should be able to see something like the image below indicating that the master is ready to receive workers. If you are off-campus, you should use a [VPN](vpn).
 
@@ -110,9 +110,9 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 > **Tip.** You can launch the master on a specific machine (provided it is idle) by typing
 > ` sbatch -p PARTITION -w COMPUTE_NODE_NAME spark-master.slurm`, where
-> `PARTITION` is the partiton of the machine (e.g., `ser-par-10g-3`), and `COMPUTE_NODE_NAME` is 
-> the node's name (e.g., `compute-0-098`). Beware that the web interface may be blocked from some 
-> partitions, so it is better to use the default partition (`ser-par-10g`) for master nodes.
+> `PARTITION` is the partiton of the machine (e.g., `general`), and `COMPUTE_NODE_NAME` is 
+> the node's name (e.g., `c0072`). Beware that the web interface may be blocked from some 
+> partitions, so it is better to use the default partition (`general`) for master nodes.
 
 
 
@@ -132,19 +132,19 @@ where:
 * `PARTITION` is the Discovery partition from which compute nodes are to be taken, and
 * `IPADDRESS` is the IP address of the master node to which the worker nodes are to attach.
 
-For example, to launch 2 workers from the default partition and to the master node at `compute-0-012`, which has  `10.100.8.52`, run:
+For example, to launch 2 workers from the default partition and to the master node at `c0072`, which has  `10.99.249.11`, run:
 ```
-sbatch -N 2 spark-workers.slurm spark://10.100.8.52:7077
+sbatch -N 2 spark-workers.slurm spark://10.99.249.11:7077
 ```
-You can confirm this succeeded by typing `squeue -u $USER` as above, but also by going to the web interface of the master at  ``10.100.8.52:8080`, which will now look like this:
+You can confirm this succeeded by typing `squeue -u $USER` as above, but also by going to the web interface of the master at  ``10.99.249.11:8080`, which will now look like this:
 
 ---
 ![master_with_two_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/7c716a04b855557bab376fd9734cf57f/master_with_two_workers.png)
 ---
 
-To add another 9 nodes from partition `ser-par-10g-3` you can type:
+To add another 9 nodes from partition `general` you can type:
 ```
-sbatch -N 9 -p ser-par-10g-3 spark-workers.slurm spark://10.100.8.52:7077
+sbatch -N 9 -p general spark-workers.slurm spark://10.99.249.11:7077
 ```
 which will make the master interface look like this:
 
