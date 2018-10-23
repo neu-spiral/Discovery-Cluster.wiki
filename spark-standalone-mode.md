@@ -33,7 +33,7 @@ The text below describes how to configure your environment in Discovery to launc
 
 ## Configuration
 
-To be able to launch a standalone cluster on Discovery, you fist need to complete the following preparation steps. It is best to do all three from an [interactive node](interactive-mode) (i.e., after reserving a machine and logging into it), rather than from a gateway. Make sure that you have followed these steps below before you attempt to launch a cluster.
+To be able to launch a standalone cluster on Discovery, you first need to complete the following preparation steps. It is best to do all three from an [interactive node](interactive-mode) (i.e., after reserving a machine and logging into it), rather than from a gateway. Make sure that you have followed these steps below before you attempt to launch a cluster.
 
 ### Create a personal folder under your username in `/scratch`.
 
