@@ -118,7 +118,7 @@ You have 100 files in a  directory called `input/`, and would like all of them t
 #SBATCH --output=my_script.%j.out
 #SBATCH --error=my_script.%j.err
 
-module load python-2.7.5
+module load python/2.7.15
 
 srun python my-program.py $1
 ```
@@ -147,7 +147,7 @@ do
     do 
         for gamma in `seq 0 1 10`
         do
-            work=/gss_gpfs_scratch/username/file/
+            work=/scratch/username/file/
             cd $work
             sbatch execute.bash $alpha $beta $gamma
         done
