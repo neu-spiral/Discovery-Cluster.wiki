@@ -174,7 +174,7 @@ At any point in time, you should be able to see the master  and worker nodes you
 The row with name `master` indicates the master node, while rows with name `workers` indicate the compute nodes used as workers. The same information can be found by accessing the web interface of the master, which in this case looks like this:
 
 ---
-![master_with_11_workers](https://gitlab.com/DNAL/Computing-Resources/uploads/470d6dd528e39215fefea673a83b2ece/master_with_11_workers.png)
+![master_with_11_workers](https://github.com/neu-spiral/Discovery-Cluster/blob/master/7workers.png)
 ---
 
 Again, the IP address of the master can be found through traceroute; the web interface is, by default, at port 8080.
@@ -241,9 +241,9 @@ if __name__ == '__main__':
                 .sortBy(lambda (x,y):y, ascending=False) \
          .saveAsTextFile(sys.argv[2])                     
 ``` 
-To run it on a cluster whose master has IP address  10.100.8.52, with input the file `WarAndPeace.txt`  and output the file `output.txt`,  we can type (on an interactive node):
+To run it on a cluster whose master has IP address  10.99.249.11, with input the file `WarAndPeace.txt`  and output the file `output.txt`,  we can type (on an interactive node):
 ```
-spark-submit --master spark://10.100.8.52:7077   WordCounter.py WarAndPeace.txt ouput.txt
+spark-submit --master spark://10.99.249.11:7077   WordCounter.py WarAndPeace.txt ouput.txt
 ``` 
 The *exact same program* can be run in [local mode](spark-local-mode), using 10 processors, by typing:
 ```
