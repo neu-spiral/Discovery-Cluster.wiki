@@ -7,7 +7,17 @@
 
 ## General Purpose Partitions
 
-Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. A summary of a few commonly used partitions is below:
+In the Discovery environment, collections of compute nodes are organized into “partitions”. Always submit jobs to specific partitions using sbatch, or srun.
+Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. The names of the public partitions are: 
+```
+-general
+-gpu
+-fullnode
+-multigpu
+-infiniband
+-phi
+```
+A summary of a few commonly used partitions is below:
 
 
 
@@ -17,12 +27,17 @@ Information on Discovery Cluster partitions can be found [here](https://its.nort
 
 The general queue contains several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
-|  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** |  
-| :------ | :------: | :--------: |:------|
-| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|
-| *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|
-| *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|
+|**Partition Name**|  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**| 
+|:--------:| :------ | :------: | :--------: |:------|:------|
+|general| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|| *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|E5-2680v2@2.80GHz|
+|| *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
+
+|**Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint** | 
+|:--------:| :------ | :------: | :--------: |:------|:------:|
+|gpu| *Dual Intel Xeon E5-2650+ one K20 NVIDIA GPGPU (32nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|| *Dual Intel Xeon E5-2690+ one K40m NVIDIA GPGPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
 
 
@@ -30,11 +45,11 @@ The general queue contains several different types of machines, accessible via a
 
 Several partitions are owned by ECE faculty, and access to them is restricted: their use is permitted only after obtaining explicit access from the respective owners. Information on these partitions can be found below:
 
-|  **Partition Name**          |   **Machines** |  **Name Range**   |  **Old Name**  | **CPUs per Machine** |  **RAM**  | **CPU** |  
-| :------ | :------: | :-------- | :------|:---:|:---:|:------|
-|  *ioannidis* |  8 | `c[3096-3103]` |ioannidis1  | 40| 128GB| Intel Xeon CPU E5-2680v2 2.8GHz |
-| | 8 | `c[3120-3127]`|ioannidis2 | 56| 500GB| Intel Xeon CPU E5-2680v4 2.8GHz|
-|  *danabrooks* |  1 | `c[4021]` |danabrooks  | 96| 256GB| Intel Xeon CPU E7-4830v3 2.8GHz |
+|  **Partition Name**          |   **Machines** |  **Name Range**   |  **Old Name**  | **CPUs per Machine** |  **RAM**  | **CPU** | **Constraint** | 
+| :------ | :------: | :-------- | :------|:---:|:---:|:------|:-------:|
+|  *ioannidis* |  8 | `c[3096-3103]` |ioannidis1  | 40| 128GB| Intel Xeon CPU E5-2680v2 2.8GHz |E5-2680v2@2.8GHz|
+| | 8 | `c[3120-3127]`|ioannidis2 | 56| 500GB| Intel Xeon CPU E5-2680v4 2.8GHz|E5-2680v4@2.8GHz|
+|  *danabrooks* |  1 | `c[4021]` |danabrooks  | 96| 256GB| Intel Xeon CPU E7-4830v3 2.8GHz |E7-4830v3@2.8GHz|
 
 
 
@@ -44,7 +59,7 @@ As there are many different CPU configurations in a partition, additional argume
 
 For example, to submit a job to a Dual Intel Xeon E5-2650 machine from the `general` partition, you should evoke `sbatch` with the following arguments:
 ```
-#SBATCH --partition=ioannidis
+#SBATCH --partition=general
 #SBATCH --constraint=E5-2650@2.00GHz
 ```
 
