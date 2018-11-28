@@ -15,8 +15,12 @@ You can load Anaconda2/2.7 by typing:
 ```
 module load anaconda2/2.7
 ```
+For anaconda module to be loaded automatically everytime you login to the cluster, add this command, along with the following one to your .bashrc file:
+```
+export PATH="$HOME/anaconda2/2.7/bin:$PATH"
+```
 
-We advise you to load the packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
+We advise you to install packages mentioned below in an environment (i.e. a separate directory for a specific set of packages). By doing so, if you make further installations and updates in future, previous versions will be easier to recover. To create an environment, please type:
 ```
 conda create --name myenv python=2.7
 ```
@@ -24,7 +28,7 @@ by replacing `myenv` with the environment name you desire. After the installatio
 ```
 source activate myenv
 ```
-to activate the environment you created and install the following packages into this environment.
+to activate the environment you created and install the following packages into this environment. For this environment to automatically activate everytime you login to the cluster, add this command to your .bashrc file.
 
 You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to load cuda before you start installing tensorflow and keras as follows:
 ```
