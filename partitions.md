@@ -70,7 +70,7 @@ As another example, if you want to use nodes in the old `ioannidis1` partition, 
 ```
 
 Appropriate constraints are listed in the tables above. Note that an alternative way of getting access to specific nodes is through their name. For example, submitting a job to specific node `c3096` in the `ioannidis1` partition (presuming `c3096` is idle) can be done via:
-```
+```bash
 #SBATCH --partition=ioannidis
 #SBATCH -w c3096
 ```
@@ -80,7 +80,13 @@ This is useful if you are trying to ensure that your experiments run on the same
 
 ## Retrieving a Node's Hardware Configuration
 
-To get the CPU, memory, etc., configuration of a node, log in to it in [interactive mode](interactive-mode) and type:
-```
+To get the CPU, memory, etc., configuration of a node, type
+``` bash
 grep Feature /shared/centos7/etc/slurm/nodes.conf 
+```
+from any node, including the gateway.
+
+Alternatively, log in to a node in [interactive mode](interactive-mode) and type:
+``` bash
+lscpu
 ```
