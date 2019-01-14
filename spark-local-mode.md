@@ -34,7 +34,9 @@ To run the `pyspark` interpreter in local mode from an interactive node, type:
 ```
 pyspark --master local[N]
 ```
-where `N` is the number or cores you want to use. For example `local[10]` uses 10 cores, `local[40]` reserves 40 cores, etc.  This launches the `pyspark` interpreter, automatically creating a `SparkContext` variable called `sc` that you can evoke in commands you type. You can exit the interpreter by typing `Ctrl-D`.
+where `N` is the number or cores you want to use. For example `local[10]` uses 10 cores, `local[40]` reserves 40 cores, etc.  Use [these instructions](partitions#retrieving-a-nodes-hardware-configuration) to find out how many cores are available in the machine you have reserved.
+
+The above command launches the `pyspark` interpreter, automatically creating a `SparkContext` variable called `sc` that you can evoke in commands you type. You can exit the interpreter by typing `Ctrl-D`. 
 
 ### Running a program using `python`
 
