@@ -38,7 +38,7 @@ Lines in this script preceded by `#SBATCH` should be used to select certain opti
 #SBATCH --constraint=“E5-2690v3@2.60GHz”          (only consider reserving the machines that has Intel E5-2690v3 chip)
 #SBATCH --nodelist=c0[100-200]                    (only consider reserving the machines c0100-c0200)
 ```
-More options can be found by typing `man sbatch`. 
+**Caution:** always set `mem`, note that even if you take a node exclusively but yor job consumes more then the `mem` value (which is by default only few megabytes) SLURM kills your job. More options can be found by typing `man sbatch`. 
 
 Finally, the job (or jobs, if there are many jobs to be executed) can be listed at the end of the script, preceded by `srun`. For example, to run a python program called `my_program.py` you need to add:
 ```
