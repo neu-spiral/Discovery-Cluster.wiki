@@ -125,11 +125,12 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 To add workers to your cluster, type (from your `spark` directory):
 ```
-sbatch -N NUM -p PARTITION spark-workers.slurm spark://IPADDRESS:7077
+sbatch -N NUM -p PARTITION -mem MEM spark-workers.slurm spark://IPADDRESS:7077
 ``` 
 where:
 * `NUM` is the number of workers you want to add, 
-* `PARTITION` is the Discovery partition from which compute nodes are to be taken, and
+* `PARTITION` is the Discovery partition from which compute nodes are to be taken,
+* `MEM` is the memory to be used by each worker, and
 * `IPADDRESS` is the IP address of the master node to which the worker nodes are to attach.
 
 For example, to launch 2 workers from the default partition and to the master node at `c0072`, which has  `10.99.249.11`, run:
