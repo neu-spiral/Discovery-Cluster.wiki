@@ -109,7 +109,7 @@ The parentheses next to the node name contain the node's IP address. If you with
  
 
 > **Tip.** You can launch the master on a specific machine (provided it is idle) by typing
-> ` sbatch -p PARTITION -w COMPUTE_NODE_NAME spark-master.slurm`, where
+> ` sbatch -p PARTITION -w COMPUTE_NODE_NAME --mem MEM  spark-master.slurm`, where
 > `PARTITION` is the partiton of the machine (e.g., `general`), and `COMPUTE_NODE_NAME` is 
 > the node's name (e.g., `c0072`). Beware that the web interface may be blocked from some 
 > partitions, so it is better to use the default partition (`general`) for master nodes.
@@ -125,7 +125,7 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 To add workers to your cluster, type (from your `spark` directory):
 ```
-sbatch -N NUM -p PARTITION -mem MEM spark-workers.slurm spark://IPADDRESS:7077
+sbatch -N NUM -p PARTITION --mem MEM spark-workers.slurm spark://IPADDRESS:7077
 ``` 
 where:
 * `NUM` is the number of workers you want to add, 
@@ -145,7 +145,7 @@ You can confirm this succeeded by typing `squeue -u $USER` as above, but also by
 
 To add another 5 nodes from partition `general` you can type:
 ```
-sbatch -N 5 -p general spark-workers.slurm spark://10.99.249.11:7077
+sbatch -N 5 -p general --mem 50Gb spark-workers.slurm spark://10.99.249.11:7077
 ```
 which will make the master interface look like this:
 
