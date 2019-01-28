@@ -135,7 +135,7 @@ where:
 
 For example, to launch 2 workers from the default partition and to the master node at `c0072`, which has  `10.99.249.11`, run:
 ```
-sbatch -N 2 spark-workers.slurm spark://10.99.249.11:7077
+sbatch -N 2 spark-workers.slurm --mem 40Gb spark://10.99.249.11:7077
 ```
 You can confirm this succeeded by typing `squeue -u $USER` as above, but also by going to the web interface of the master at  ``10.99.249.11:8080`, which will now look like this:
 
