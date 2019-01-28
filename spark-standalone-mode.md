@@ -133,7 +133,7 @@ where:
 * `MEM` is the memory to be used by each worker, and
 * `IPADDRESS` is the IP address of the master node to which the worker nodes are to attach.
 
-For example, to launch 2 workers from the default partition and to the master node at `c0072`, which has  `10.99.249.11`, run:
+For example, to launch 2 workers with 40Gb RAM each from the default partition and connect them to the master node at `c0072`, which has IP address `10.99.249.11`, run:
 ```
 sbatch -N 2 spark-workers.slurm --mem 40Gb spark://10.99.249.11:7077
 ```
