@@ -80,7 +80,7 @@ This is useful if you are trying to ensure that your experiments run on the same
 
 ## Retrieving a Node's Hardware Configuration
 
-To get the CPU, memory, etc., configuration of a node, type
+To get the CPU, memory, etc., configuration of **all nodes** with a single command, type
 ``` bash
 grep Feature /shared/centos7/etc/slurm/nodes.conf 
 ```
@@ -90,3 +90,4 @@ Alternatively, log in to a node in [interactive mode](interactive-mode) and type
 ``` bash
 lscpu
 ```
+This will show you information about that node specifically.
