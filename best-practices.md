@@ -6,7 +6,7 @@
 
 ## Do NOT Run Jobs on the Gateways!!!
 
- **Never** run jobs on the gateways (`discovery2`,`discovery4`). Always either reserve an interactive node, or submit your jobs through batch scripts, as described [here](using-discovery#running-jobs).
+ **Never** run jobs on the gateway. Always either reserve an interactive node, or submit your jobs through batch scripts, as described [here](using-discovery#running-jobs).
 
 ## Storage
 
