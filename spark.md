@@ -36,7 +36,7 @@ The following will be printed
 traceroute to c3096 (10.99.252.65), 30 hops max, 60 byte packets
 ``` 
 This means that the IP address of `c3096` machine is `10.99.252.65`. 
-Cutting and pasting the URL (here, `http://10.99.252.65:4040`) to a web browser will show you the webpage containing the GUI. **You need to  be within Northeastern's network to access the GUI**. Alternatively, if you are off-campus, you can set up a [VPN](vpn) to access the webpage containing the GUI. 
+Cutting and pasting the URL (here, `http://10.99.252.65:4040`) to a web browser will show you the webpage containing the GUI. **You need to  be within Northeastern's network to access the GUI**. If you are off-campus, you need to first set up a [VPN](vpn) to access the GUI. 
 
 
 ## Additional Resources
