@@ -31,11 +31,13 @@ Make sure you run your scripts on compute nodes only, either in [interactive](in
 
 ## Package Management
 
-If you need a package/module that is not already installed by default, you can use `pip install xxx --user` to install it. For example
+If you need a package/module that is not already installed by default, you can use `pip install` with the `--user` to install it locally. For example
 ```bash
 pip install cvxopt --user
 ```
-installs package [`cvxopt`](https://cvxopt.org/) to your (loaded) python distribution.  
+installs package [`cvxopt`](https://cvxopt.org/) to your python distribution. 
+
+Alternatively, to install this across the cluster, you need to issue a [software request](https://its.northeastern.edu/researchcomputing/service-now-ticket/) with the ITS ticketing system. 
 
 ## Editing Files Remotely Using PyCharm
 
