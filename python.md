@@ -31,7 +31,7 @@ Make sure you run your scripts on compute nodes only, either in [interactive](in
 
 ## Package Management
 
-If you need a package/module that is not already installed by default, you can use `pip install` with the `--user` to install it locally. For example
+If you need a package/module that is not already installed by default, you can use `pip install` with the `--user` option to install it locally (i.e., for your account only). For example
 ```bash
 pip install cvxopt --user
 ```
