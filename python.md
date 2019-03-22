@@ -2,6 +2,7 @@
 
 * [Including the Python Module](#including-the-python-Module)
 * [Launching the Interpreter & Running a Script](#launching-the-interpreter--running-a-script)
+* [Package Management](#package-management)
 * [Editing Files Remotely Using PyCharm](#editing-files-remotely-using-pycharm)
 * [Additional Resources](#additional-resources)
 
@@ -27,6 +28,14 @@ You can also add the appropriate module load command in your [bashrc](Bashrc-spa
 python main.py
 ```
 Make sure you run your scripts on compute nodes only, either in [interactive](interactive-mode) or [batch](batch-mode) mode.
+
+## Package Management
+
+If you need a package/module that is not already installed by default, you can use `pip install xxx --user` to install it. For example
+```bash
+pip install cvxopt --user
+```
+installs package [`cvxopt`](https://cvxopt.org/) to your (loaded) python distribution.  
 
 ## Editing Files Remotely Using PyCharm
 
