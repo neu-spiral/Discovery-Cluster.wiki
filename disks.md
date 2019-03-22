@@ -1,7 +1,7 @@
 # Disk Storage
 
 * [Home Directory](#home-directories)
-* [Scratch Directory](#scratch)
+* [Scratch Directory](#scratch-directory)
 * [Temporary Folder](#temporary-folder)
 
 ## Home Directory
