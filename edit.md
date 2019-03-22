@@ -7,6 +7,8 @@ If something is missing from this wiki, please add it! If something in this wiki
 
 You can edit everything by clicking on the various `edit` buttons. GitHub will immediately display an editor, including a summary of markdown rules on the very top of the page. This contains most of the markdown syntax you will ever need while editing this wiki.
 
+If you are a member of the NU community and would like to contribute to this wiki, please email [Prof. Ioannidis](mailto:ioannidis@ece.neu.edu) introducing yourself, including also your github username (not your email). 
+
 
 > **Tip.** To quickly see examples of how to create headers, lists, references, code blocks, block-quotes, etc., just click on `edit` on the top right
 > of this wiki page, and inspect its markdown code.
