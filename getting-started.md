@@ -23,7 +23,7 @@ where `myNEUid` is your myNEU id (not your ECE id). For more advanced login inst
 
 The secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`.
 
-You can set up a password-less connection using a public SSH key. Instructions on how to do so can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/).
+You can set up a password-less connection using a public SSH key. Instructions on how to do so from a unix-like system (including a Mac) can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/).
 
 To learn more about ssh, have a look at:
 * [SSH](http://www.openssh.com/manual.html) manual.
