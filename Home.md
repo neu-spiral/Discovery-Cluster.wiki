@@ -38,6 +38,6 @@ This wiki provides useful information on how to use the cluster. Use the links b
 * [Running Spark](spark) 
 * [Running Keras](keras)
 * [Running Pyro](pyro)
-* [Common Problems](Common Problems)
+* [Common Problems](Common-Problems)
 
 
