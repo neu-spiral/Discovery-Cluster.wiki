@@ -9,9 +9,10 @@ We assume that you know how to allocate gpu and run a task. If not please refer 
 After loading the module CUDA9.2 or CUDA9.0, NVIDIA driver on cluster suppose to be compatible. Why driver insufficient? 
 
 **Reason**: 
-When we create our own working virtual environment via conda, the default tensorflow version will evolve from time to time. Furthermore, new version always comes with own dependencies for example, tf 1.13 will favor CUDA10. Conda will automatically install these dependencies virtual environment including CUDA. To find this, you can ran command, `conda list` and will find `cudatoolkit 10`.  
+When we create our own working virtual environment via conda, the default tensorflow version evolves from time to time. Furthermore, new version always comes with own dependencies for example, tf 1.13 favors CUDA10. Conda will automatically install these dependencies in virtual environment including CUDA. To find this, you can ran command, `conda list` and will find `cudatoolkit 10` which overrides the module provided on cluster. 
 
 **Solution**:
-Current NVIDIA driver on cluster can only support to CUDA9.2. So accordingly, when you install tensorflow, specify the version under 1.12 which is 
+Current NVIDIA driver on cluster can only support up to CUDA9.2. So accordingly, when you install tensorflow, specify the version under 1.13 which is 
 `conda install tensorflow-gpu=1.12`
+
 
