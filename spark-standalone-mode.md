@@ -160,7 +160,7 @@ which will make the master interface look like this:
 
 
 > **Tip.** Not using the default partition for *worker* nodes is generally a good idea. Machines in other partitions are more powerful 
-> (have more cores, memory, and faster CPUs). The specifications of different partitions can be found [here](http://nuweb12.neu.edu/rc/?page_id=14).
+> (have more cores, memory, and faster CPUs). The hardware and memory specifications of different compute nodes can be found via the instructions appearing [here](partitions#retrieving-a-nodes-hardware-configuration).
  
 
 ### Monitoring and terminating your cluster
