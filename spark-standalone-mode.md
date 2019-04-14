@@ -159,8 +159,7 @@ which will make the master interface look like this:
 > There is an upper limit (usually 10) of nodes per partition you can use at a time. 
 
 
-> **Tip.** Not using the default partition for *worker* nodes is generally a good idea. Machines in other partitions are more powerful 
-> (have more cores, memory, and faster CPUs). The hardware and memory specifications of different compute nodes can be found via the instructions appearing [here](partitions#retrieving-a-nodes-hardware-configuration).
+> **Tip.** The hardware and memory specifications of different compute nodes can be found via the instructions appearing [here](partitions#retrieving-a-nodes-hardware-configuration).
  
 
 ### Monitoring and terminating your cluster
