@@ -107,6 +107,7 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 > **Tip.** You can find the ip address of any compute node by typing `traceroute COMPUTE_NODE_NAME`.
  
+> **Tip.** To find the amount of memory available at different compute nodes, see [this](partitions#retrieving-a-nodes-hardware-configuration). 
 
 > **Tip.** You can launch the master on a specific machine (provided it is idle) by typing
 > ` sbatch -p PARTITION -w COMPUTE_NODE_NAME --mem MEM  spark-master.slurm`, where
