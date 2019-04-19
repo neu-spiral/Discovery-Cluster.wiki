@@ -2,6 +2,8 @@
 
 * [Home Directory](#home-directories)
 * [Scratch Directory](#scratch-directory)
+  *  [Creating a Directory](#creating-a-directory)
+  *  [Scratch Properties](#scratch-properties)
 * [Temporary Folder](#temporary-folder)
 
 ## Home Directory
