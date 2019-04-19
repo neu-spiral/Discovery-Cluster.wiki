@@ -1,6 +1,9 @@
 # Interactive Mode
 
 * [Using `srun`](#using-srun)
+  *  [Step 1: Finding a Compute Node](#step-1-finding-a-compute-node)
+  *  [Step 2: Reserving and Connecting to a Compute Node](#step-2-reserving-and-connecting-to-a-compute-node)
+  *  [Step 3: Terminating Your Session](#step-3-terminating-your-session) 
 * [Additional Options](#additional-options)
 
 ## Using `srun`
@@ -11,7 +14,7 @@ If you prefer to run a job interactively, you may request a session on a compute
 
 Each of these steps are described in detail below.
 
-### Step 1
+### Step 1: Finding a Compute Node
 
 To find a machine, you first find a partition (i.e., group of machines) that contains an idle machine by typing
 
@@ -31,9 +34,9 @@ ioannidis     up   infinite     15   idle c[3097-3103,3120-3127]
 ```
 This indicates that, e.g., the partition `test` contains 3 idle machines. 
 
-### Step 2
+### Step 2: Reserving and Connecting to a Compute Node
 
-Once you know a partition contains idle machines,  you can connect to one by typing
+Once you know a partition that contains idle machines,  you can connect to one of these machines by typing
 ```
 srun --pty --export=ALL --partition general --tasks-per-node 1 --nodes 1 --mem=10Gb --time=00:30:00 /bin/bash
 
@@ -55,7 +58,7 @@ which should give you something like:
 This indicates that the machine allocated to you is `c0139`, which is indeed one of the machines in partition `general`.
 
 
-### Step 3
+### Step 3: Terminating Your Session
 Once you are done, you can  exit by typing  `exit` or pressing `Ctr-D`. After exiting you should no longer see the allocated bash job when you type `squeue`, and your prompt should revert to something like:
 
 ```
