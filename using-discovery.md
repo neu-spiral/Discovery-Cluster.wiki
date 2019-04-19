@@ -2,6 +2,8 @@
 
 * [Software Modules](#software-modules)
 * [Running Jobs](#running-jobs)
+  *  [Submitting Jobs To Slurm](#submitting-jobs-to-slurm)
+  *  [Useful Slurm Commands](#useful-slurm-commands)
 * [SLURM FAQ](#slurm-faq)
 
 ## Software Modules
