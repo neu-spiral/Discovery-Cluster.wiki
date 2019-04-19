@@ -8,9 +8,9 @@
 
 ## Using `srun`
 If you prefer to run a job interactively, you may request a session on a compute node.  To do this, you need to 
-1. **[Step 1](#step-1):** Find an idle machine.
-2.  **[Step 2](#step-2):** Ask for it to be allocated to you via `srun`.
-3. **[Step 3](#step-3):** Finally, release it back to the common pool.
+1. **[Step 1](#step-1-finding-a-compute-node):** Find an idle machine.
+2.  **[Step 2](#step-2-reserving-and-connecting-to-a-compute-node):** Ask for it to be allocated to you via `srun`.
+3. **[Step 3](#step-3-terminating-your-session):** Finally, release it back to the common pool.
 
 Each of these steps are described in detail below.
 
