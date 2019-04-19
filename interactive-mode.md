@@ -57,6 +57,8 @@ which should give you something like:
 ```
 This indicates that the machine allocated to you is `c0139`, which is indeed one of the machines in partition `general`.
 
+> **Tip.** You can connect to a specific machine (e.g., `c0100`) by adding 
+> `--nodelist=c0100` or `-w c0100` to your `srun` call. 
 
 ### Step 3: Terminating Your Session
 Once you are done, you can  exit by typing  `exit` or pressing `Ctr-D`. After exiting you should no longer see the allocated bash job when you type `squeue`, and your prompt should revert to something like:
