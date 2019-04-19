@@ -38,7 +38,7 @@ You should **never run jobs** on the login nodes (`login.discovery.neu.edu`). Al
 
 Machine reservation and job submission to compute nodes is managed by the Simple Linux Utility for Resource Management (a.k.a. [SLURM](http://slurm.schedmd.com/)). In short, jobs you submit to the cluster can (and must) reserve available resources-in particular, CPU cores-from specific compute nodes. These resources are taken from cluster [partitions](partitions), namely, groups of machines with similar hardware. 
 
-
+### Submitting Jobs To SLURM
 
 There are two main ways for submitting jobs to the discovery cluster:
 * In **[interactive mode](interactive-mode)**, and 
@@ -46,7 +46,10 @@ There are two main ways for submitting jobs to the discovery cluster:
 
 Each of these are described in detail in the above links. In [interactive-mode](interactive-mode), you can reserve a compute node, connect to it, and run your jobs interactively, by typing appropriate commands. [Batch mode](batch-mode) allows you to submit and execute scripts non interactively, without logging in to machines first.
 
-A few useful commands:
+All jobs you submit should **read and write to a `/scratch` directory, not your home directory.** For that reason, you should [create a scratch directory](disks#scratch) and launch your jobs from this directory.   
+
+### Useful SLURM Commands 
+
 * `sinfo`: shows the partitions in the cluster and their usage. This is particularly useful to find compute nodes that are idle, and can therefore be used to run your jobs.
 * `sbatch`: runs a slurm script in [batch mode](batch-mode).
 * `scancel`: kills running jobs.
