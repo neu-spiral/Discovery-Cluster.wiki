@@ -9,7 +9,7 @@
 Each account is associated with a `/home` directory. The `/home` directory is intended for storing executables and small persistent files (e.g. general config files, source code, etc.). The directories under `/home` are backed up, so that their contents can be recovered in case of hardware failure. On account of this, they are (a) slow to access and (b) their use is limited to a quota 100Gb per user. NEVER launch a job from your `/home` directory. In accordance with cluster policies, jobs launched from `/home` will be terminated without notice.
 
 ## Scratch Directory
-ALWAYS launch submitted jobs from `/scratch`. `/scratch` is a 1+ PB parallel file server which is globally accessible from all machines. Every user should create a subdirectory on `/scratch` and direct the output of their programs to this directory. To create a `/scratch` directory, you may use the command: 
+ALWAYS launch submitted jobs from `/scratch`: **all disk I/O your jobs execute should be written on `/scratch`, not your home folder.** `/scratch` is a 1+ PB parallel file server which is globally accessible from all machines. Every user should create a subdirectory on `/scratch` and direct the output of their programs to this directory. To create a `/scratch` directory, you may use the command: 
 ```
 mkdir /scratch/`whoami`
 ```
