@@ -47,7 +47,7 @@ Several partitions are owned by ECE faculty, and access to them is restricted: t
 
 |  **Partition Name**          |   **Machines** |  **Name Range**   |  **Old Name**  | **CPUs per Machine** |  **RAM**  | **CPU** | **Constraint** | 
 | :------ | :------: | :-------- | :------|:---:|:---:|:------|:-------:|
-|  *ioannidis* |  8 | `c[3096-3103]` |ioannidis1  | 40| 128GB| Intel Xeon CPU E5-2680v2 2.8GHz |E5-2680v2@2.8GHz|
+|  *ioannidis* |  8 | `c[3096-3103]` |ioannidis1  | 40| 128GB| Intel Xeon CPU E5-2680v2 2.8GHz |E5-2680v2@2.80GHz|
 | | 8 | `c[3120-3127]`|ioannidis2 | 56| 500GB| Intel Xeon CPU E5-2680v4 2.4GHz|E5-2680v4@2.40GHz|
 |  *danabrooks* |  1 | `c[4021]` |danabrooks  | 96| 256GB| Intel Xeon CPU E7-4830v3 2.8GHz |E7-4830v3@2.8GHz|
 
