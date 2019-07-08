@@ -2,7 +2,7 @@
 
 * [Installation](#installation)
 * [Using Keras](#using_Keras)
-
+* [Common Problems](#common-problems)
 On discovery cluster, you can use GPU with tensorflow or keras (tensorflow backend). To use either package, you need to install tensorflow-gpu. Currently, we are not able to use GPU with theano on discovery cluster.
 
 ## Installation
@@ -67,3 +67,17 @@ The output should be something like:
 If you are using Keras for the first time, [this tutorial](http://adventuresinmachinelearning.com/keras-tutorial-cnn-11-lines/) implements and tests a simple neural network and may be a good reference for starters.
 
 If you want to run your keras model over multiple cores, you can submit your job in [batch mode](https://github.com/neu-spiral/Discovery-Cluster/wiki/batch-mode) and specify the number of cores as explained there.
+
+##  Common Problems 
+
+###   The NVIDIA driver on the cluster is incompatible with the module CUDA9.2 or CUDA9.0
+We assume that you know how to allocate GPUs and run a task via slurm. If not please refer to this [tutorial](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit#slide=id.g412dc120e5_0_35) first.
+
+**Reason for Incompatibility**: 
+When we create our own working virtual environment via conda, the default tensorflow version evolves from time to time. Furthermore, new version always comes with own dependencies for example, tf 1.13 favors CUDA10. Conda will automatically install these dependencies in virtual environment including CUDA. To find this, you can ran command, `conda list` and will find `cudatoolkit 10` which overrides the module provided on cluster. 
+
+**Solution**:
+Current NVIDIA driver on cluster can only support up to CUDA9.2. So accordingly, when you install tensorflow, specify the version under 1.13 which is 
+`conda install tensorflow-gpu=1.12`
+
+
