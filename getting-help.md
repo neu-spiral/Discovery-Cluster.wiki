@@ -24,7 +24,7 @@ You can always stop by the RC office in 2 Ell Hall to discuss issues you may be 
 
 ## Training workshops
 
-ITS/RC organizes introductory workshops for new users to Discovery.  Check the RC page for upcoming events.
+ITS/RC organizes introductory workshops for new users to Discovery.  Check the [Research Computing](https://rc.northeastern.edu/) site for upcoming events.
 
 ## Discuss with other users
 
