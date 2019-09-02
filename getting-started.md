@@ -9,7 +9,7 @@
 
 ## Getting an Account
 
-To get an account on the discovery cluster, you need to fill out the form provided [here](https://its.northeastern.edu/researchcomputing/request-an-account/). If you are a student, give your advisor/course instructor as a sponsor. If your advisor's group owns a partition on this cluster, you can also use this form to request access to it.
+To get an account on the discovery cluster, you need to fill out the form provided [here](https://service.northeastern.edu/tech?id=sc_cat_item&sys_id=0ae24596db535fc075892f17d496199c). If you are a student, give your advisor/course instructor as a sponsor. If your advisor's group owns a partition on this cluster, you can also use this form to request access to it.
 
 ## Connecting Remotely
 
