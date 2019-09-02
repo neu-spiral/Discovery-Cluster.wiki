@@ -8,7 +8,7 @@
 * [Discuss With Other Users](#discuss-with-other-users)
 
 ## Self-Serve Portal
-As of September 2018, there is a Self-Service portal available to file Research-Computing-Specific help requests. Since this will be a trackable system, it is the preferred mechanism for obtaining RC assistance.  You may file a ticket at : https://northeastern.service-now.com/research
+You can request assistance from the research computing team by creating a ticket at the [self-service portal](https://northeastern.service-now.com/research). Since this is a trackable system, it is the preferred mechanism for getting help. You can also email requests to `rchelp@northeastern.edu`, that should automatically generate a ticket for you on the self-service portal.
 
 ## Online Guide
 
