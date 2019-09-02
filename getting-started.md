@@ -19,7 +19,7 @@ Once you have gotten an account, you can connect to the discovery cluster using 
 ssh -X myNEUid@login.discovery.neu.edu
 ```
 
-where `myNEUid` is your myNEU id (not your ECE id). For more advanced login instructions see [here](http://www.northeastern.edu/rc/?page_id=75). 
+where `myNEUid` is your myNEU id (not your ECE id). For more advanced login instructions see [here](best-practices#advanced-ssh-login). 
 
 The secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`.
 
