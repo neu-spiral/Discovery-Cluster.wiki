@@ -1,14 +1,14 @@
 # Getting Help
 
-* [Self-Serve Portal](#self-serve-portal) 
+* [Service Portal](#service-portal) 
 * [Online Guide](#online-guide)
 * [Man Pages](#man-pages)
 * [In Person Consultation](#in-person-consultation)
 * [Training Workshops](#training-workshops)
 * [Discuss With Other Users](#discuss-with-other-users)
 
-## Self-Serve Portal
-You can request assistance from the research computing team by creating a ticket at the [self-service portal](https://northeastern.service-now.com/research). Since this is a trackable system, it is the preferred mechanism for getting help. You can also email requests to `rchelp@northeastern.edu`, that should automatically generate a ticket for you on the self-service portal.
+## Service Portal
+You can request assistance from the research computing team by creating a ticket at the [service portal](https://northeastern.service-now.com/research). Since this is a trackable system, it is the preferred mechanism for getting help. You can also email requests to `rchelp@northeastern.edu`, that should automatically generate a ticket for you on the service portal.
 
 ## Online Guide
 
