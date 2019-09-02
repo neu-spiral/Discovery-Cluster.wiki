@@ -6,6 +6,7 @@
 * [In Person Consultation](#in-person-consultation)
 * [Training Workshops](#training-workshops)
 * [Discuss With Other Users](#discuss-with-other-users)
+* [Email](#email)
 
 ## Service Portal
 You can request assistance from the research computing team by creating a ticket at the [service portal](https://northeastern.service-now.com/research). Since this is a trackable system, it is the preferred mechanism for getting help. You can also email requests to `rchelp@northeastern.edu`, that should automatically generate a ticket for you on the service portal.
@@ -32,4 +33,4 @@ There is a [Discovery discussion listserv open to all NU members](getting-starte
 
 ## Email 
 
-You may also email the RC computing staff directly at: researchcomputing@northeastern.edu
+You may email the RC computing staff at `rchelp@northeastern.edu`; the `researchcomputing@northeastern.edu` email address is being phased out.
