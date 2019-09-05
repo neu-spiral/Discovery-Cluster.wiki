@@ -39,7 +39,7 @@ The operating system on the cluster is Linux. If you are unfamiliar with Unix-li
  
 ## Using Scratch
 
-Make sure that a [`/scratch` directory](disks#scratch) has been created under your name. You should be using this, rather than your home directory, as your main workspace. If a directory for you has not been created on `/scratch`, reach out to the research computing staff via [email or the service portal](getting-help#service-portal) so that they create one for you.
+Make sure that a [`/scratch` directory](disks#scratch) has been created under your name. You should be using this, rather than your home directory, as your main workspace. If a directory has not been created on `/scratch` for you, reach out to the research computing staff via [email or the service portal](getting-help#service-portal) and ask them to create one for you ASAP.
 
 ## Transferring Files
 To transfer files to and from the cluster you can use `scp` or `rsync`. Type `man scp` and `man rsync` for command usage. 
