@@ -14,7 +14,7 @@ Each account is associated with a `/home` directory. The `/home` directory is in
 ALWAYS launch submitted jobs from `/scratch`: **all disk I/O your jobs execute should be on `/scratch`, not your home folder.** `/scratch` is a 1+ PB parallel file server which is globally accessible from all machines. Every user should create a subdirectory on `/scratch` and direct the output of their programs to this directory. 
 
 ### Creating A Directory
-A `/scratch' directory should have been created for you when your account was created. For example, if your login name is `john`, then your `/scratch` directory would be named `/scratch/john`. You can accessing by typing
+A `/scratch` directory should have been created for you when your account was created. For example, if your login name is `john`, then your `/scratch` directory would be named `/scratch/john`. You can accessing by typing
 ```
 cd /scratch/`whoami`
 ```
