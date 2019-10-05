@@ -35,7 +35,6 @@ The operating system on the cluster is Linux. If you are unfamiliar with Unix-li
 * [Single-Page Cheatsheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
 * Unix Bootcamps: [UCDavis](http://korflab.ucdavis.edu/bootcamp.html), [CMU](http://www.cs.cmu.edu/afs/cs/academic/class/15213-s16/www/recitations/linux_boot_camp_f15.pdf).
 * [Unix Tutorial](https://www.tutorialspoint.com/unix/): A good tutorial for Unix/Linux beginners.
-* [Linux Tutorial](https://www.tutorialspoint.com/listtutorials/linux/1): A more detailed tutorial for Linux.
 * [Code Academy: Learn the Command Line](https://www.codecademy.com/learn/learn-the-command-line)
  
 ## Using Scratch
