@@ -111,3 +111,10 @@ A:  You typically use `sbatch` to submit a job and `srun` in the submission scri
 ### Q: Would I ever use `srun` by itself?
 
 A: Other than for small tests, no. A common use is `srun --pty bash` to get a shell on a compute node. [(source)](https://stackoverflow.com/questions/43767866/slurm-srun-vs-sbatch-and-their-parameters) 
+
+## Additional Resources
+
+SLURM [main website](http://slurm.schedmd.com/), including [tutorials](https://slurm.schedmd.com/tutorials.html), [documentation](https://slurm.schedmd.com/documentation.html), and [FAQ](https://slurm.schedmd.com/faq.html). See also:
+   * [Harvard Odyssey Cluster](https://rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/)
+   * [CECI Cluster](http://www.ceci-hpc.be/slurm_tutorial.html)
+   * [HPC2N Cluster](https://www.hpc2n.umu.se/documentation/guides/quick-start)
