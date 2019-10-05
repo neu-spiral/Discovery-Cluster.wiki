@@ -76,11 +76,7 @@ Type, e.g., `man scancel`, `man squeue`, etc., to see more options and usage gui
 
 ## SLURM FAQ
 
-### Q: What are `salloc`,`srun`, and `sbatch`, and how do they interact with each other?
-
-A: First, you should not use `salloc` anymore. For users of old discovery, `srun` calls `salloc` to allocate a node, and `ssh`s into it, so you should use `srun`. In a nutshell, `sbatch` allocates resources to the job, while `srun` launches parallel tasks across those resources.  When invoked within a job allocation, `srun` will launch parallel tasks across some or all of the allocated resources.  In that case, `srun` inherits by default the pertinent options of the `sbatch` which it runs under.  You can then (usually) provide `srun` different options which will override what it receives by default.  Each invocation of `srun` within a job is known as a job step.
-
-`srun` can also be invoked outside of a job allocation.  In that case, `srun` requests resources, and when those resources are granted, launches tasks across those resources as a single job and job step. [(source)](https://groups.google.com/forum/#!msg/slurm-devel/wKaUEOzuQq4/oTTjHPWiybgJ)
+See also this [FAQ](https://slurm.schedmd.com/faq.html) for an extended version.
 
 ### Q: What is the difference between `srun` and `sbatch`?
 
