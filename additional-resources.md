@@ -8,12 +8,9 @@
 * [SCP](http://www.hypexr.org/linux_scp_help.php) examples, [SCP](https://en.wikipedia.org/wiki/Secure_copy) and [RSYNC](https://en.wikipedia.org/wiki/Rsync) overview.
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
 * Rather than using `scp` or `rsync` commands, if you plan on maintaining a large piece of code that you write on your machine but execute on the cluster, it is better to use a version control system like [`git`](https://git-scm.com/) to synchronize your two code repositories.
-* SLURM [main website](http://slurm.schedmd.com/). See also:
-   * [Harvard Odyssey Cluster](https://rc.fas.harvard.edu/resources/documentation/convenient-slurm-commands/)
-   * [CECI Cluster](http://www.ceci-hpc.be/slurm_tutorial.html)
-   * [HPC2N Cluster](https://www.hpc2n.umu.se/documentation/guides/quick-start)
 * Bash and Bash scripts: 
    * http://www.shellscript.sh/ 
    * http://www.tldp.org/LDP/Bash-Beginners-Guide/html/
+* [SLURM Resources](using-discovery#additional-resources)
 * [Python Resources](python#additional-resources)
 * [Spark Resources](spark#additional-resources)
