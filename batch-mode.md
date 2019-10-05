@@ -64,7 +64,7 @@ sbatch --partition=general --nodelist=c0100 --exclusive myscript
 reserves the node for exclusive use (no other job can be submitted in the same time at c0100).
 
 > 
-**Tip**: The examples above illustrate that options specified in an sbatch script can also be passed outside the script when calling `sbatch`.  If you expect that all executions of the script will use the  same parameter (e.g., partition, name, number of cores etc), write these directly in the script. If you expect these to vary from one execution to the next, leave 
+> **Tip**: The examples above illustrate that options specified in an sbatch script can also be passed outside the > script when calling `sbatch`.  If you expect that all executions of the script will use the  same parameter > >> (e.g., partition, name, number of cores etc), write these directly in the script. If you expect these to vary from one execution to the next, leave 
 these to be determined outside the script, once you run `sbatch`. In any case, options passed to `sbatch` from the command line override options inside the `sbatch` script.
 >
 
