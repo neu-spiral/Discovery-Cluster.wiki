@@ -46,7 +46,7 @@ There are two main ways for submitting jobs to the discovery cluster:
 * In **[interactive mode](interactive-mode)**, and 
 * in **[batch mode](batch-mode)**. 
 
-Each of these are described in detail in the above links. In [interactive-mode](interactive-mode), you can reserve a compute node, connect to it, and run your jobs interactively, by typing appropriate commands. [Batch mode](batch-mode) allows you to submit and execute scripts non-interactively, without logging in to machines first. The typical use of interactive-mode is to run small experiments and troubleshooting; if you intend to run many jobs, especially in parallel, you should be submitting batch jobs instead.
+Each of these are described in detail in the above links. In [interactive mode](interactive-mode), you can reserve a compute node, connect to it, and run your jobs interactively, by typing appropriate commands. [Batch mode](batch-mode) allows you to submit and execute scripts non-interactively, without logging in to machines first. The typical use of interactive mode is to run small experiments and to troubleshoot your code; if you intend to run many jobs, especially in parallel, you should be submitting batch jobs instead.
 
 All jobs you submit should **read and write to a `/scratch` directory, not your home directory.** For that reason, you should [create a scratch directory](disks#scratch) and launch your jobs from this directory.   
 
