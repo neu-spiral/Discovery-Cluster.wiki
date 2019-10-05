@@ -90,7 +90,7 @@ seff <job id>
 ```
 
 >
-**Tip**: On most partitions, jobs submitted have a time limit of 24 hours. 
+> **Tip**: On most partitions, jobs submitted have a time limit of 24 hours. 
 >
 
 
