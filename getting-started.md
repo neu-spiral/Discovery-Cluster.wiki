@@ -55,7 +55,7 @@ rsync -auv <local directory> <username>@xfer.discovery.neu.edu:<remote directory
 
 A few useful links on tools for transferring files:
 * [SCP](http://www.hypexr.org/linux_scp_help.php) examples, [SCP](https://en.wikipedia.org/wiki/Secure_copy) and [RSYNC](https://en.wikipedia.org/wiki/Rsync) overview.
-* [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) is also an alternative. Popular graphical interfaces for sftp include, e.g., [Filezilla](https://filezilla-project.org/). Most ssh clients, including [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/) come with some version of SFTP or SCP, with a graphical interface included. An SFTP graphical interface is also included in some IDEs, like [PyCharm](python#editing-files-remotely-using-pycharm).
+* [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) is also an alternative. Popular graphical interfaces for sftp include, e.g., [Filezilla](https://filezilla-project.org/) and [WinSCP](https://winscp.net/). Most ssh clients, including [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/) come with some version of SFTP or SCP, with a graphical interface included. An SFTP graphical interface is also included in some IDEs, like [PyCharm](python#editing-files-remotely-using-pycharm).
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
 * Rather than using `scp`, `sftp`, and `rsync` commands, if you plan on maintaining a large piece of code that you write on your machine but execute on the cluster, it is better to use a version control system like [`git`](https://git-scm.com/) to synchronize your two code repositories.
 
