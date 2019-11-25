@@ -34,7 +34,7 @@ to activate the environment you created and install the following packages into 
 
 You can only install packages on gateways, so make sure you are not connected to a compute node before installation (but please remember not to run jobs on the gateways!!!). You need to load cuda before you start installing tensorflow and keras as follows:
 ```
-module load cuda/9.2
+module load cuda/9.0
 ```
 
 Then, you can install tensorflow-gpu by typing:
@@ -79,7 +79,7 @@ We assume that you know how to allocate GPUs and run a task via slurm. If not pl
 When we create our own working virtual environment via conda, the default tensorflow version evolves from time to time. Furthermore, new version always comes with own dependencies for example, tf 1.13 favors CUDA10. Conda will automatically install these dependencies in virtual environment including CUDA. To find this, you can ran command, `conda list` and will find `cudatoolkit 10` which overrides the module provided on cluster. 
 
 **Solution**:
-Current NVIDIA driver on cluster can only support up to CUDA9.2. So accordingly, when you install tensorflow, specify the version under 1.13 which is 
+Current NVIDIA driver on cluster can only support up to CUDA9.0. So accordingly, when you install tensorflow, specify the version under 1.13 which is 
 `conda install tensorflow-gpu=1.12`
 
 
