@@ -1,6 +1,7 @@
 # Discovery Cluster Partitions 
 
 * [General Purpose Partitions](#general-purpose-partitions)
+* [Approval Access Partitions](#approval-access-partitions) 
 * [Dedicated Access Partitions](#dedicated-access-partitions) 
 * [Using Constraints](#using-constraints) 
 * [Retrieving a Node's Hardware Configuration](#retrieving-a-nodes-hardware-configuration)
@@ -42,15 +43,16 @@ Constraints of gpu partition is as follows:
 Timing, memory, and core limits for commonly used partitions are as follows:
 
 |  **Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | |**Running Jobs (default/max)** |**Submitted Jobs (default/max)** | 
-|  :--------:| :------: | :------: | :--------: |:------:|
+|  :--------:| :------: | :------: | :--------: |:------:|:------:|:------:|
 |debug|No|20min/20min|128|256GB|10/25|25/100|
 |express|No|30min/1h|2048|25TB|50/250|250/1000|
 |short|No|4h/24h|1024|25TB|50/500|100/1000|
 |long|Yes|1day/5days|1024|25TB|25/250|50/500|
 |large|Yes|6h/6h|N/A|N/A|100/100|100/1000|
-|gpu |No|4h/8h|N/A|N/A|25/250|50/1000|
+|gpu|No|4h/8h|N/A|N/A|25/250|50/1000|
 
 ## Approval Access Partitions
+
 In order to ensure fair distribution of resources, access to the *long*, *large*, and *multigpu* partitions is restricted to researchers who have demonstrated their need to use these partitions.
 
 To request access to the *long* partition, open a general Research Computing ServiceNow ticket, detailing your requirements for needing access to the *long* partition. We will be in contact with you and will require that you meet with a member of our staff for a consultation. Be prepared to share your code and an example of previous jobs that you’ve attempted to run. Note that if your code is easily check pointed, you are not a good candidate for using the long partition.
