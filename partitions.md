@@ -24,7 +24,7 @@ A summary of a few commonly used partitions is below:
 
 |  **Partition Name**          |   **Old Name** | 
 | :------ | :------: | 
-| *-debug, express, short, long * | general, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
+| *debug, express, short, long* | general, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
 
 The general queue contains several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
