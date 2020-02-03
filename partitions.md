@@ -19,28 +19,33 @@ Information on Discovery Cluster partitions can be found [here](https://its.nort
 -large
 ```
 A summary of a few commonly used partitions is below:
-
-
-
 |  **Partition Name**          |   **Old Name** | 
 | :------ | :------: | 
-| *debug, express, short, long* | general, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
+| debug, express, short, long, large | general, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
 
-The general queue contains several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
+These partitions contain several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
 |**Partition Name**|  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**| 
 |:--------:| :------ | :------: | :--------: |:------|:------|
-|general| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|debug, express, short, long, large| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
 || *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|E5-2680v2@2.80GHz|
 || *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
-
+Constraints of gpu partition is as follows:
 |**Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint** | 
 |:--------:| :------ | :------: | :--------: |:------|:------:|
 |gpu| *Dual Intel Xeon E5-2650+ one K20 NVIDIA GPGPU (32nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
 || *Dual Intel Xeon E5-2690+ one K40m NVIDIA GPGPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
-
+Timing, memory, and core limits for commonly used partitions are as follows:
+|**Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | 
+|:--------:| :------ | :------: | :--------: |:------|
+|debug|No|20min/20min|128|256GB|
+|express|No|30min/1h|2048|25TB|
+|short|No|4h/24h|1024|25TB|
+|long|Yes|1day/5days|1024|25TB|
+|large|Yes|6h/6h|N/A|N/A|
+|gpu |No|4h/8h|N/A|N/A|
 
 ## Dedicated Access Partitions
 
