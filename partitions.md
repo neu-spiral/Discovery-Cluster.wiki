@@ -25,21 +25,21 @@ A summary of a few commonly used partitions is below:
 
 These partitions contain several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
-|**Partition Name**|  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**| 
-|:--------:| :------ | :------: | :--------: |:------|:------|
-|debug, express, short, long, large| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|  **Partition Name**  |  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**  | 
+|  :--------:| :------ | :------: | :--------: |:------|:------|
+|  debug, express, short, long, large| *Dual Intel Xeon E5-2650* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
 || *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|E5-2680v2@2.80GHz|
 || *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
 Constraints of gpu partition is as follows:
-|**Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint** | 
-|:--------:| :------ | :------: | :--------: |:------|:------:|
-|gpu| *Dual Intel Xeon E5-2650+ one K20 NVIDIA GPGPU (32nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
-|| *Dual Intel Xeon E5-2690+ one K40m NVIDIA GPGPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
+|  **Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint** | 
+|  :--------:| :------ | :------: | :--------: |:------|:------:|
+|  gpu| *Dual Intel Xeon E5-2650+ one K20 NVIDIA GPGPU (32nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|  | *Dual Intel Xeon E5-2690+ one K40m NVIDIA GPGPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
 Timing, memory, and core limits for commonly used partitions are as follows:
-|**Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | 
-|:--------:| :------ | :------: | :--------: |:------|
+|  **Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | 
+|  :--------:| :------ | :------: | :--------: |:------|
 |debug|No|20min/20min|128|256GB|
 |express|No|30min/1h|2048|25TB|
 |short|No|4h/24h|1024|25TB|
