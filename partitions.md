@@ -42,7 +42,7 @@ Constraints of gpu partition is as follows:
 Timing, memory, and core limits for commonly used partitions are as follows:
 
 |  **Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | 
-|  :--------:| :------ | :------: | :--------: |:------|
+|  :--------:| :------: | :------: | :--------: |:------:|
 |debug|No|20min/20min|128|256GB|
 |express|No|30min/1h|2048|25TB|
 |short|No|4h/24h|1024|25TB|
