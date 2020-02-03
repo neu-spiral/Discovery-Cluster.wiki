@@ -10,12 +10,13 @@
 In the Discovery environment, collections of compute nodes are organized into “partitions”. Always submit jobs to specific partitions using sbatch, or srun.
 Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. The names of the public partitions are: 
 ```
--general
+-debug 
+-express 
+-short 
+-long 
 -gpu
--fullnode
 -multigpu
--infiniband
--phi
+-large
 ```
 A summary of a few commonly used partitions is below:
 
@@ -23,7 +24,7 @@ A summary of a few commonly used partitions is below:
 
 |  **Partition Name**          |   **Old Name** | 
 | :------ | :------: | 
-| *general* | ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
+| *-debug, express, short, long * | general, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
 
 The general queue contains several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
