@@ -50,7 +50,8 @@ Timing, memory, and core limits for commonly used partitions are as follows:
 |long|Yes|1day/5days|1024|25TB|25/250|50/500|
 |large|Yes|6h/6h|N/A|N/A|100/100|100/1000|
 |gpu|No|4h/8h|N/A|N/A|25/250|50/1000|
-Number of jobs per user is also restricted as 50.
+
+`Number of jobs per user is also restricted as 50.`
 
 ## Approval Access Partitions
 
