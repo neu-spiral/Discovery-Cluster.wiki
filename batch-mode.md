@@ -55,11 +55,11 @@ sbatch myscript
 This submits your script to the default partition (or the partition specified in the script through an `#SBATCH --partition` setting. Any parameter that can be set inside the script can also be set by passing it directly to `sbatch`. For example:
 
 ```
-sbatch --partition=general  --nodelist=c0100 --cpus-per-task=1 myscript
+sbatch --partition=short --nodelist=c0172 --cpus-per-task=1 myscript
 ```   
 executes the script on c0100, reserving only one core, while 
 ```
-sbatch --partition=general --nodelist=c0100 --exclusive myscript
+sbatch --partition=short --nodelist=c0172 --exclusive myscript
 ```  
 reserves the node for exclusive use (no other job can be submitted in the same time at c0100).
 
@@ -171,13 +171,13 @@ done
 #memory you are requesting
 #SBATCH --mem=10Gb
 #partition to use 
-#SBATCH --partition=general
+#SBATCH --partition=short
 
 module load python-2.7.5
 
 srun python main.py $1 $2 $3
 ```
-According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (general etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
+According to the discovery cluster usage policy, total number of jobs per user each time on one public partition (short etc.) is 100, you should not exceed the job limit. But there is no limit on private faculty partition.
 For public node, the execution time limit is 24 hours. For the private faculty node there is no time limit. 
 
 An example python file `main.py` is:
