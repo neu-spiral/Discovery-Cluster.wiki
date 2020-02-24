@@ -37,8 +37,12 @@ Constraints of gpu partition is as follows:
 
 |  **Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**| 
 |  :--------:| :------ | :------: | :--------: |:------|:------:|
-|  gpu| *Dual Intel Xeon E5-2650+ one K20 NVIDIA GPGPU (32nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
-|  | *Dual Intel Xeon E5-2690+ one K40m NVIDIA GPGPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
+|  gpu| *Dual Intel Xeon E5-2650+ one K20m NVIDIA GPU (23 nodes)* | 2.00GHz | 16 | 128GB|E5-2650@2.00GHz|
+|  | *Dual Intel Xeon E5-2690v3+ one K40m NVIDIA GPU (16 nodes)* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
+|  | *Dual Intel Xeon E5-2680v4+ 8 k80 NVIDIA GPU (8 nodes)* | 2.40GHz | 28| 256GB|E5-2680v4@2.40GHz|
+|  | *Dual Intel Xeon E5-2680v4+ 4 p100 NVIDIA GPU (12 nodes)* | 2.40GHz | 28| 256GB|E5-2680v4@2.40GHz|
+|  | *Intel Gold 6132 + 4 v100-sxm2 NVIDIA GPU (24 nodes)* | 2.60GHz | N/A| N/A|N/A|
+
 
 Timing, memory, and core limits for commonly used partitions are as follows:
 
