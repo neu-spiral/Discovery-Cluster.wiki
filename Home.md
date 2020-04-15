@@ -1,7 +1,7 @@
 
 **Disclaimer:** This is an unofficial wiki maintained by Discovery users.
 Please consult the [official documentation](https://rc-docs.northeastern.edu/),  [this guide](https://docs.google.com/presentation/d/1aKZzL3o5kf_RVm23YTuOLj1LI2DZFlzitA2g9w6axas/edit?usp=sharing)
-as well as the [Research Computing](https://rc.northeastern.edu/) website for additional information. **We are *not* affiliated with the Research Computing IT team; if you require support,  contact [IT support](https://rc.northeastern.edu/support/).**
+as well as the [Research Computing](https://rc.northeastern.edu/) website for additional information on the cluster. **We are *not* affiliated with the Research Computing IT team; if you require support,  contact [IT support](https://rc.northeastern.edu/support/).**
 
 # Discovery Cluster
 
