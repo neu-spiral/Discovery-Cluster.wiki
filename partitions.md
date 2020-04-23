@@ -9,7 +9,7 @@
 ## General Purpose Partitions
 
 In the Discovery environment, collections of compute nodes are organized into “partitions”. Always submit jobs to specific partitions using sbatch, or srun.
-Information on Discovery Cluster partitions can be found [here](https://its.northeastern.edu/researchcomputing/). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. The names of the public partitions are: 
+Information on Discovery Cluster partitions can be found [here](https://rc-docs.northeastern.edu/en/latest/hardware/hardware_overview.html). Current usage and node availability can be displayed by typing `sinfo`: the `NODELIST` column in `sinfo` indicates the names of corresponding machines. The names of the public partitions are: 
 ```
 -debug 
 -express 
