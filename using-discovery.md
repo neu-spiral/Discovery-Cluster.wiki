@@ -8,7 +8,7 @@
 
 ## Software Modules
 
-Software on the Discovery cluster comes in modules. If you would you like to use pre-built code, rather than compile your own software, you will need to use the “module” command. The basic idea is that, by loading the appropriate modules you will be able to call executables from the command line with minimal effort (e.g. the commands will be in your path, and libraries will be loaded). 
+Software on the Discovery cluster comes in modules. If you would you like to use pre-built code, rather than compile your own software, you will need to use the “module” command. The basic idea is that, by loading the appropriate modules, you will be able to call executables from the command line with minimal effort (e.g. the commands will be in your path, and libraries will be loaded). 
 
 To load a module, please execute:
 ```
