@@ -22,7 +22,6 @@ The Discovery Cluster is a cluster of machines managed by the [NEU Information T
 
 This wiki provides useful information on how to use the cluster. Use the links below or the menu on the right to navigate it.
 
-![MGHPCC](https://www.mghpcc.org/wp-content/uploads/2014/09/dt-common-streams-streamserver-cls_.jpg)
 
 ## Main Topics
 
