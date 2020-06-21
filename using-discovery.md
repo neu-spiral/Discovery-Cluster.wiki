@@ -68,6 +68,7 @@ All jobs you submit should **read and write to a `/scratch` directory, not your 
 > your user id to see only your own jobs. You can use 
 > this to find which compute nodes you have currently reserved.
 
+> **Tip** To cancel jobs in a certain range, use `scancel {jobID1..jobID2}`. For example, using `scancel {1001..1005}` will cancel all your jobs between jobID 1001 and 1005.
 
 > **Tip.** Useful short names (i.e., aliases) for several of the above SLURM commands are provided in the 
 > default  [`.bashrc`](bashrc-spark-localmode) file.
