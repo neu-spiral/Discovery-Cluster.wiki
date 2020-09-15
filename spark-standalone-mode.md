@@ -83,11 +83,11 @@ and then type the following command:
 ```
 sbatch spark-master.slurm
 ```
-This will launch a new master node in partition `general`. To confirm this, type `squeue -u $USER`; this should show you something like:
+This will launch a new master node in partition `short`. To confirm this, type `squeue -u $USER`; this should show you something like:
 
 |  JOBID   | PARTITION |  NAME   |    USER    |   ST   |    TIME    | NODES| NODELIST(REASON)            |
 | :------: | :------: | :------: | :-----:  |  :---: |  :---: | :---:| :---:  |
-| 1440338 |general|      master | userid |  R |      3:16 |     1   |          c0072|
+| 1440338 |short|      master | userid |  R |      3:16 |     1   |          c0072|
 
 The last column indicates the compute node to which the master has been launched. To further confirm that the master is running, type:
 ```
@@ -111,9 +111,9 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 > **Tip.** You can launch the master on a specific machine (provided it is idle) by typing
 > ` sbatch -p PARTITION -w COMPUTE_NODE_NAME --mem MEM  spark-master.slurm`, where
-> `PARTITION` is the partiton of the machine (e.g., `general`), and `COMPUTE_NODE_NAME` is 
+> `PARTITION` is the partiton of the machine (e.g., `short`), and `COMPUTE_NODE_NAME` is 
 > the node's name (e.g., `c0072`). Beware that the web interface may be blocked from some 
-> partitions, so it is better to use the default partition (`general`) for master nodes.
+> partitions, so it is better to use the default partition (`short`) for master nodes.
 
 
 
