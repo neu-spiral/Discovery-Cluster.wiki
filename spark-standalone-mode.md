@@ -168,9 +168,9 @@ At any point in time, you should be able to see the master  and worker nodes you
 
 |  JOBID   | PARTITION |  NAME   |    USER    |   ST   |    TIME    | NODES| NODELIST(REASON)            |
 | :------: | :------: | :------: | :-----:  |  :---: |  :---: | :---:| :---:  |
-|  1441103  | general    |workers   |username  |  R     |     9:39    |   5         |  c[0181,0277-0278,0288,0318]|    
-|  1440847  | general   |workers   |username  |  R     |    19:15   |  2         |   c[0081,0220]          |
-|  1440338  | general    |master     |username  |  R     |     37:57  |   1        |      c0072                 |
+|  1441103  | express    |workers   |username  |  R     |     9:39    |   5         |  c[0181,0277-0278,0288,0318]|    
+|  1440847  | short   |workers   |username  |  R     |    19:15   |  2         |   c[0081,0220]          |
+|  1440338  | short    |master     |username  |  R     |     37:57  |   1        |      c0072                 |
 
 The row with name `master` indicates the master node, while rows with name `workers` indicate the compute nodes used as workers. The same information can be found by accessing the web interface of the master, which in this case looks like this:
 
