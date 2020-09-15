@@ -156,7 +156,7 @@ which will make the master interface look like this:
 
 
 > **Tip.** You can see idle compute nodes in different partitions by typing `sinfo`. 
-> There is an upper limit (usually 10) of nodes per partition you can use at a time. 
+> There is an upper limit (usually 10) of nodes per partition you can use at a time. The upper limit of nodes per partition is 2 for |short.
 
 
 > **Tip.** The hardware and memory specifications of different compute nodes can be found via the instructions appearing [here](partitions#retrieving-a-nodes-hardware-configuration).
