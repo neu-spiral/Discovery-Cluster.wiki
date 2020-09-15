@@ -144,9 +144,9 @@ You can confirm this succeeded by typing `squeue -u $USER` as above, but also by
 ![master_with_two_workers](https://github.com/neu-spiral/Discovery-Cluster/blob/master/2workers.png)
 ---
 
-To add another 5 nodes from partition `general` you can type:
+To add another 5 nodes from partition `express` you can type:
 ```
-sbatch -N 5 -p general --mem 50Gb spark-workers.slurm spark://10.99.249.11:7077
+sbatch -N 5 -p express --mem 50Gb spark-workers.slurm spark://10.99.249.11:7077
 ```
 which will make the master interface look like this:
 
