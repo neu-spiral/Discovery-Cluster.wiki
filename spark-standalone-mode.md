@@ -124,7 +124,7 @@ The parentheses next to the node name contain the node's IP address. If you with
 
 ### Adding workers to your cluster
 
-To add workers to your cluster, type (from your `spark` directory):
+To add workers to your cluster, type this from a gateway (from your `spark` directory):
 ```
 sbatch -N NUM -p PARTITION --mem MEM spark-workers.slurm spark://IPADDRESS:7077
 ``` 
