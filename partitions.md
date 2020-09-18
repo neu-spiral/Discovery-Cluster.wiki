@@ -36,7 +36,7 @@ Timing, memory, and core limits for commonly used partitions are as follows:
 |large|Yes|6h/6h|N/A|N/A|100/100|100/1000|
 |gpu|No|4h/8h|N/A|N/A|25/250|50/1000|
 
-`Number of jobs per user is also restricted as 50.`
+
 
 
 These partitions contain several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
