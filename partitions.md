@@ -47,7 +47,7 @@ These partitions contain several different types of machines, accessible via app
 || *Dual Intel Xeon E5-2680 v2* | 2.80GHz | 20 | 128GB|E5-2680v2@2.80GHz|
 || *Dual Intel Xeon E5-2690 v3* | 2.60GHz | 24 | 128GB|E5-2690v3@2.60GHz|
 
-Constraints of gpu partition is as follows:
+Constraints of the gpu partition are as follows:
 
 |  **Partition Name**|  **CPU+GPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**| 
 |  :--------:| :------ | :------: | :--------: |:------|:------:|
