@@ -16,7 +16,7 @@ To get an account on the discovery cluster, you need to fill out the form provid
 Once you have gotten an account, you can connect to the discovery cluster using `ssh` from a Linux-like environment, e.g., by executing the command: 
 
 ```
-ssh -X myNEUid@login.discovery.neu.edu
+ssh myNEUid@login.discovery.neu.edu
 ```
 
 where `myNEUid` is your myNEU id (not your ECE id). For more advanced login instructions see [here](best-practices#advanced-ssh-login). 
