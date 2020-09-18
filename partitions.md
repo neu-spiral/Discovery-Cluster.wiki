@@ -64,7 +64,7 @@ Constraints of the gpu partition are as follows:
 
 In order to ensure fair distribution of resources, access to the *long*, *large*, and *multigpu* partitions is restricted to researchers who have demonstrated their need to use these partitions.
 
-To request access to the *long* partition, open a general Research Computing ServiceNow ticket, detailing your requirements for needing access to the *long* partition. We will be in contact with you and will require that you meet with a member of our staff for a consultation. Be prepared to share your code and an example of previous jobs that you’ve attempted to run. Note that if your code is easily check pointed, you are not a good candidate for using the long partition.
+To request access to the *long* partition, open a general Research Computing ServiceNow ticket, detailing your requirements for needing access to the *long* partition. IT will be in contact with you and will require that you meet with a member of our staff for a consultation. Be prepared to share your code and an example of previous jobs that you’ve attempted to run. Note that if your code is easily check pointed, you are not a good candidate for using the long partition.
 
 To request access to the *multigpu* partition, download and complete all parts of the *multigpu* access form located [here](rc.northeastern.edu/policies). Attach this form to a general Research Computing ServiceNow ticket. Your request will be reviewed by two faculty members, and you will be notified of your application’s acceptance or rejection through the ServiceNow ticket that you submitted.
 
