@@ -25,6 +25,20 @@ A summary of a few commonly used partitions is below:
 | :------ | :------: | 
 | debug, express, short, long, large | general, infiniband, ser-par-10g-2,  ser-par-10g-3, ser-par-10g-4,  ht-10g, largemem-10g, interactive-10g|
 
+Timing, memory, and core limits for commonly used partitions are as follows:
+
+|  **Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | **Running Jobs (default/max)** |**Submitted Jobs (default/max)** | 
+|  :--------:| :------: | :------: | :--------: |:------:|:------:|:------:|
+|debug|No|20min/20min|128|256GB|10/25|25/100|
+|express|No|30min/1h|2048|25TB|50/250|250/1000|
+|short|No|4h/24h|1024|25TB|50/500|100/1000|
+|long|Yes|1day/5days|1024|25TB|25/250|50/500|
+|large|Yes|6h/6h|N/A|N/A|100/100|100/1000|
+|gpu|No|4h/8h|N/A|N/A|25/250|50/1000|
+
+`Number of jobs per user is also restricted as 50.`
+
+
 These partitions contain several different types of machines, accessible via appropriate `--constraint` calls (see [Using Constraints](#using-constraints)):
 
 |  **Partition Name**  |  **CPU**       |   **Frequency** |  **Core Number**    | **Memory Available** | **Constraint**  | 
@@ -44,18 +58,7 @@ Constraints of gpu partition is as follows:
 |  | *Intel Gold 6132 + 4 v100-sxm2 NVIDIA GPU (24 nodes)* | 2.60GHz | N/A| N/A|N/A|
 
 
-Timing, memory, and core limits for commonly used partitions are as follows:
 
-|  **Partition Name**|  **Requires Approval?**  |   **Time Limit (default/max)** |  **Core Limit**    | **RAM Limit** | **Running Jobs (default/max)** |**Submitted Jobs (default/max)** | 
-|  :--------:| :------: | :------: | :--------: |:------:|:------:|:------:|
-|debug|No|20min/20min|128|256GB|10/25|25/100|
-|express|No|30min/1h|2048|25TB|50/250|250/1000|
-|short|No|4h/24h|1024|25TB|50/500|100/1000|
-|long|Yes|1day/5days|1024|25TB|25/250|50/500|
-|large|Yes|6h/6h|N/A|N/A|100/100|100/1000|
-|gpu|No|4h/8h|N/A|N/A|25/250|50/1000|
-
-`Number of jobs per user is also restricted as 50.`
 
 ## Approval Access Partitions
 
