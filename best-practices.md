@@ -27,9 +27,12 @@ alias si="sinfo -Nle"
 ```   
 More examples of useful aliases can be found in this [.bashrc file example](bashrc-spark-localmode). 
 
-## Advanced SSH Login
+## Advanced SSH Login 
 
+### Password-less Login
 To avoid entering your password every time you connect to Discovery, you can generate an SSH key and use it for authentication during your connection. Instructions on how to do so can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/).
+
+### Hostname aliases
 
 You can also create an alias for Discovery and declare your username by editing your SSH configuration file. In particular, by adding these lines
 ```bash
@@ -41,7 +44,7 @@ Host discovery
     HostName login.discovery.neu.edu
     User YOURUSERNAME
 ```
-to your `.ssh/config` file, you can subsequently log in to discovery by typing:
+to your (local) `.ssh/config` file. After these aliases are set up, you can subsequently log in to discovery by typing:
 ```
 ssh discovery
 ```
