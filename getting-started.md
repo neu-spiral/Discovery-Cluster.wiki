@@ -19,11 +19,11 @@ Once you have gotten an account, you can connect to the discovery cluster using 
 ssh myNEUid@login.discovery.neu.edu
 ```
 
-where `myNEUid` is your myNEU id (not your ECE id). For more advanced login instructions see [here](best-practices#advanced-ssh-login). 
+where `myNEUid` is your myNEU id (not your ECE id). 
 
 The secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`.
 
-You can set up a password-less connection using a public SSH key. Instructions on how to do so from a Unix-like system (including a Mac) can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/).
+You can set up a password-less connection using a public SSH key. Instructions on how to do so from a Unix-like system (including a Mac) can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/); see also  [this](best-practices#advanced-ssh-login) for additional advanced login instructions, including creating hostname aliases.
 
 To learn more about ssh, have a look at:
 * [SSH](http://www.openssh.com/manual.html) manual.
