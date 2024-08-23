@@ -22,7 +22,7 @@ Once you have gotten an account, you can connect to the discovery cluster using 
 ssh myNEUid@login.discovery.neu.edu
 ```
 
-where `myNEUid` is your myNEU id (not your ECE id). Detailed instructions on how to connect to the cluster from different operating systems can be found [here](https://rc-docs.northeastern.edu/en/latest/gettingstarted/connectingtocluster/index.html). Alternatively, you can also use [Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood). This will allow you to launch a terminal within your web browser without needing a separate terminal program.
+where `myNEUid` is your myNEU id (not your ECE id). Detailed instructions on how to connect to the cluster from different operating systems can be found [here](https://rc-docs.northeastern.edu/en/latest/gettingstarted/connectingtocluster/index.html). Alternatively, you can also use [Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood). This will allow you to launch a terminal within your web browser.
 
 Note that the secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another Windows solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`, or use [OOD](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood), which works with all operating systems. 
 
