@@ -32,7 +32,7 @@ You can set up a password-less connection using a public SSH key. Instructions o
 Additional resources:
 * [SSH](http://www.openssh.com/manual.html) manual.
 * Connection instructions from [Research Computing](https://rc-docs.northeastern.edu/en/latest/gettingstarted/connectingtocluster/index.html), that include password-less login.
-* [Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood)
+* [Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood) through Research Computing.
 
 
 ## Operating System
