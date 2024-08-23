@@ -13,20 +13,26 @@ To get an account on the discovery cluster, you need to fill out the form provid
 
 ## Connecting Remotely
 
+
+
+
 Once you have gotten an account, you can connect to the discovery cluster using `ssh` from a Linux-like environment, e.g., by executing the command: 
 
 ```
 ssh myNEUid@login.discovery.neu.edu
 ```
 
-where `myNEUid` is your myNEU id (not your ECE id). 
+where `myNEUid` is your myNEU id (not your ECE id). Detailed instructions on how to connect to the cluster from different operating systems can be found [here](https://rc-docs.northeastern.edu/en/latest/gettingstarted/connectingtocluster/index.html). Alternatively, you can also use  
+[Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood). This will allow you to launch a terminal within your web browser without needing a separate terminal program.
 
-The secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`.
+Note that the secure shell `ssh` comes preinstalled with all Unix-like and Mac systems. If you are using a Windows machine, you can use an `ssh` client like [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/). Another Windows solution is to install [Cygwin](https://www.cygwin.com/): this ports to Windows a lot of software and tools found on a Linux distribution, including `ssh`, or use [OOD](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood), which works with all operating systems. 
 
 You can set up a password-less connection using a public SSH key. Instructions on how to do so from a Unix-like system (including a Mac) can be found [here](https://linuxize.com/post/how-to-setup-passwordless-ssh-login/); see also  [this](best-practices#advanced-ssh-login) for additional advanced login instructions, including creating hostname aliases.
 
-To learn more about ssh, have a look at:
+Additional resources:
 * [SSH](http://www.openssh.com/manual.html) manual.
+* Connection instructions from [Research Computing](https://rc-docs.northeastern.edu/en/latest/gettingstarted/connectingtocluster/index.html), that include password-less login.
+* [Open OnDemand (OOD)](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood)
 
 
 ## Operating System
