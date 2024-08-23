@@ -47,7 +47,10 @@ The operating system on the cluster is Linux. If you are unfamiliar with Unix-li
 Make sure that a [`/scratch` directory](disks#scratch) has been created under your name. You should be using this, rather than your home directory, as your main workspace. If a directory has not been created on `/scratch` for you, reach out to the research computing staff via [email or the service portal](getting-help#service-portal) and ask them to create one for you ASAP.
 
 ## Transferring Files
-To transfer files to and from the cluster you can use `scp` or `rsync`. Type `man scp` and `man rsync` for command usage. 
+
+Detailed instructions on how to transfer files to and from the cluster can be found [here](https://rc-docs.northeastern.edu/en/latest/datamanagement/transferringdata.html). In short, you can use command-line programs from Mac/Linux-like environments, GUIs on Windows machines, but also the file system interface on [OOD](https://rc-docs.northeastern.edu/en/latest/using-ood/introduction.html#using-ood).
+
+To transfer files to and from the cluster from a Mac/Linux-like environment you can use `scp` or `rsync`. Type `man scp` and `man rsync` for command usage. 
 
 Use `xfer.discovery.neu.edu` as the destination machine for copying files. For example to copy a file called `testfile` to your `scratch` directory, type:
 ```
@@ -59,6 +62,7 @@ rsync -auv <local directory> <username>@xfer.discovery.neu.edu:<remote directory
 ```
 
 A few useful links on tools for transferring files:
+* File transfer instructions from [Research Computing](https://rc-docs.northeastern.edu/en/latest/datamanagement/transferringdata.html).
 * [SCP](http://www.hypexr.org/linux_scp_help.php) examples, [SCP](https://en.wikipedia.org/wiki/Secure_copy) and [RSYNC](https://en.wikipedia.org/wiki/Rsync) overview.
 * [SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) is also an alternative. Popular graphical interfaces for sftp include, e.g., [Filezilla](https://filezilla-project.org/) and [WinSCP](https://winscp.net/). Most ssh clients, including [MobaXterm](http://mobaxterm.mobatek.net/) or [putty](http://www.putty.org/) come with some version of SFTP or SCP, with a graphical interface included. An SFTP graphical interface is also included in some IDEs, like [PyCharm](python#editing-files-remotely-using-pycharm).
 * [WGET](https://en.wikipedia.org/wiki/Wget) can be used to download a file from the internet directly to the cluster.
